@@ -1,0 +1,280 @@
+{
+ "active_on_night": {
+  "sky text / time / unit / pills (on night)": 13.3,
+  "in-range number + arrow #3EE8C8 (on night)": 10.39,
+  "STALE / HIGH number Pale Sky #F8EAB0 (on night)": 13.3,
+  "HIGH / stale Pale Sky #F8EAB0 (on night)": 13.3,
+  "LOW exact #FF6B6B (on night) \u2014 contrast below 7:1": 5.79,
+  "URGENT-LOW ruby #D0234D digits on white #FFFFFF": 5.21,
+  "URGENT-LOW Ruby digits on night (arrow)": 3.08,
+  "curve RiverTeal #1F92B1 (on night)": 4.44,
+  "curve Rose #EB5A71 (on night)": 4.77,
+  "curve Ruby #D0234D (on night)": 3.08,
+  "curve AmberGold #FAA826 (on night)": 8.18,
+  "DeepRiver band #0E3C61 (on night) \u2014 graphic fill, translucent": 1.41,
+  "rose #EB5A71 HR ring (unchanged, on night)": 4.77,
+  "gold steps ring (on night)": 8.18,
+  "warmup progress ring aqua (on night track)": 9.46
+ },
+ "aod_on_black": {
+  "AOD cream text/outline (x0.74)": 9.34,
+  "AOD in-range number #3EE8C8 (exact, on black)": 13.58,
+  "AOD aqua IOB / progress (x0.78)": 7.55,
+  "AOD aqua progress ring (x0.85)": 8.87,
+  "AOD stale / high number Pale Sky (on black)": 17.39,
+  "AOD LOW exact #FF6B6B (on black)": 7.57,
+  "AOD URGENT-LOW ruby digits on white capsule": 5.21,
+  "AOD URGENT-LOW white capsule on black": 21.0,
+  "AOD URGENT-LOW ruby arrow on black (undimmed)": 4.03,
+  "AOD curve RiverTeal dim 0.88 (on black)": 4.61,
+  "AOD curve RiverTeal dim 0.90 now-dot (on black)": 4.8,
+  "AOD curve Rose dim 0.88 (on black)": 4.95,
+  "AOD curve Ruby dim 0.88 (on black)": 3.29,
+  "AOD curve AmberGold dim 0.88 (on black)": 8.3,
+  "AOD heart ring/glyph, blush tint (x0.85)": 7.85,
+  "AOD steps ring/glyph, pale gold": 8.03,
+  "AOD chip label, cream": 9.34,
+  "AOD age tag cream (same as typography)": 9.34,
+  "AOD EXAMPLE DATA (sky x0.52) [unchanged, mockup-only]": 4.87
+ },
+ "low_safety": {
+  "LOW exact #FF6B6B on night (5.79, contrast below 7:1)": 5.79,
+  "LOW exact #FF6B6B on black": 7.57,
+  "URGENT-LOW ruby #D0234D on white #FFFFFF": 5.21,
+  "URGENT-LOW Ruby #D0234D on night (arrow)": 3.08,
+  "URGENT-LOW Ruby #D0234D on black": 4.03,
+  "URGENT-LOW white capsule on black": 21.0
+ },
+ "rendered_number_checks": {
+  "high-250": {
+   "glucose_kind": "high",
+   "fill_hex": "#F8EAB0",
+   "fill_pixels": 4911,
+   "night_stroke_pixels": 1387,
+   "fill_vs_night_stroke": 13.3,
+   "landscape_ground_median_rgb": [
+    151,
+    32,
+    78
+   ],
+   "fill_vs_landscape_ground_(stroke_ignored)": 6.6
+  },
+  "low-58": {
+   "glucose_kind": "low",
+   "fill_hex": "#FF6B6B",
+   "fill_pixels": 3441,
+   "night_stroke_pixels": 985,
+   "fill_vs_night_stroke": 5.79,
+   "landscape_ground_median_rgb": [
+    144,
+    31,
+    77
+   ],
+   "fill_vs_landscape_ground_(stroke_ignored)": 3.04
+  },
+  "high-word": {
+   "glucose_kind": "high",
+   "fill_hex": "#F8EAB0",
+   "fill_pixels": 6589,
+   "night_stroke_pixels": 1744,
+   "fill_vs_night_stroke": 13.3,
+   "landscape_ground_median_rgb": [
+    124,
+    32,
+    78
+   ],
+   "fill_vs_landscape_ground_(stroke_ignored)": 8.0
+  },
+  "low-word": {
+   "glucose_kind": "low",
+   "fill_hex": "#FF6B6B",
+   "fill_pixels": 5802,
+   "night_stroke_pixels": 1200,
+   "fill_vs_night_stroke": 5.79,
+   "landscape_ground_median_rgb": [
+    157,
+    31,
+    78
+   ],
+   "fill_vs_landscape_ground_(stroke_ignored)": 2.76
+  },
+  "stale": {
+   "glucose_kind": "stale",
+   "fill_hex": "#F8EAB0",
+   "fill_pixels": 3262,
+   "night_stroke_pixels": 337,
+   "fill_vs_night_stroke": 13.3,
+   "landscape_ground_median_rgb": [
+    168,
+    32,
+    78
+   ],
+   "fill_vs_landscape_ground_(stroke_ignored)": 5.83
+  },
+  "in-range-132": {
+   "glucose_kind": "in-range",
+   "fill_hex": "#3EE8C8",
+   "fill_pixels": 3747,
+   "night_stroke_pixels": 431,
+   "fill_vs_night_stroke": 10.39,
+   "landscape_ground_median_rgb": [
+    153,
+    32,
+    77
+   ],
+   "fill_vs_landscape_ground_(stroke_ignored)": 5.09
+  },
+  "in-range-98-down": {
+   "glucose_kind": "in-range",
+   "fill_hex": "#3EE8C8",
+   "fill_pixels": 3364,
+   "night_stroke_pixels": 311,
+   "fill_vs_night_stroke": 10.39,
+   "landscape_ground_median_rgb": [
+    147,
+    32,
+    78
+   ],
+   "fill_vs_landscape_ground_(stroke_ignored)": 5.31
+  },
+  "urgent-low-example": {
+   "glucose_kind": "urgent-low",
+   "fill_hex": "#D0234D",
+   "fill_pixels": 3075,
+   "night_stroke_pixels": 158,
+   "fill_vs_night_stroke": 3.08,
+   "landscape_ground_median_rgb": [
+    255,
+    255,
+    255
+   ],
+   "fill_vs_landscape_ground_(stroke_ignored)": 5.21
+  },
+  "normal": {
+   "glucose_kind": "tiedye",
+   "note": "tie-dye or neutral gradient; no solid fill check"
+  }
+ },
+ "geometry_issues": [],
+ "aod_lit": {
+  "no-data": {
+   "pixels_lit_percent": 10.61,
+   "mean_value_percent": 3.77
+  },
+  "stale": {
+   "pixels_lit_percent": 12.21,
+   "mean_value_percent": 4.7
+  },
+  "stale-replaced": {
+   "pixels_lit_percent": 11.41,
+   "mean_value_percent": 4.15
+  },
+  "phone-disconnected": {
+   "pixels_lit_percent": 10.58,
+   "mean_value_percent": 3.75
+  },
+  "warmup": {
+   "pixels_lit_percent": 12.06,
+   "mean_value_percent": 4.98
+  },
+  "low-word": {
+   "pixels_lit_percent": 12.92,
+   "mean_value_percent": 4.58
+  },
+  "high-word": {
+   "pixels_lit_percent": 13.76,
+   "mean_value_percent": 5.53
+  },
+  "high-250": {
+   "pixels_lit_percent": 12.92,
+   "mean_value_percent": 5.16
+  },
+  "high-450": {
+   "pixels_lit_percent": 12.76,
+   "mean_value_percent": 5.1
+  },
+  "low-58": {
+   "pixels_lit_percent": 12.31,
+   "mean_value_percent": 4.33
+  },
+  "in-range-132": {
+   "pixels_lit_percent": 12.52,
+   "mean_value_percent": 4.68
+  },
+  "in-range-98-down": {
+   "pixels_lit_percent": 12.22,
+   "mean_value_percent": 4.49
+  },
+  "urgent-low-example": {
+   "pixels_lit_percent": 14.75,
+   "mean_value_percent": 5.83
+  },
+  "window-peak-250": {
+   "pixels_lit_percent": 12.4,
+   "mean_value_percent": 4.68
+  },
+  "window-dip-40": {
+   "pixels_lit_percent": 12.24,
+   "mean_value_percent": 4.53
+  },
+  "large-font": {
+   "pixels_lit_percent": 12.28,
+   "mean_value_percent": 4.58
+  }
+ },
+ "urgent_low_pill_spec": {
+  "digits": "#D0234D",
+  "capsule_fill": "#FFFFFF",
+  "ruby_on_white_contrast": 5.21,
+  "font_px_at_450": 78,
+  "font_weight": 850,
+  "digit_cap_height_px_at_450": 58.75,
+  "pad_x_px_at_450": 6.0,
+  "pad_y_px_at_450": 5.0,
+  "pad_x_over_cap": 0.102,
+  "pad_y_over_cap": 0.085,
+  "corner_radius": "stadium: half of pill height = 0.5 * (ink_height + 2 * pad_y)",
+  "example_45_pill_radius_px_at_450": 33.88,
+  "example_45_pill_box_px_at_450": [
+   170.5,
+   85.12,
+   279.5,
+   152.88
+  ],
+  "active_outline_px": 1.8,
+  "active_outline_color": "#1C1951",
+  "arrow": "Ruby #D0234D with night keyline (active); ruby stroke on AOD, kept undimmed",
+  "aod_chosen": "fill-dim",
+  "aod_chosen_why": "Solid white capsule alone is 15.08% lit, just over the 15% cap. Option (a): same solid white capsule, rest of the AOD face dimmed x0.85 (capsule, digits, and arrow kept at full brightness) is 14.75% lit.",
+  "aod_options_tried": {
+   "solid white capsule, no dim": {
+    "lit_percent": 15.08,
+    "mean_value_percent": 6.39,
+    "fits": false
+   },
+   "a: solid white capsule, rest dimmed x0.85": {
+    "lit_percent": 14.75,
+    "mean_value_percent": 5.83,
+    "fits": true,
+    "chosen": true
+   },
+   "a extra: solid white, rest dimmed x0.75 (not used, heavier than slight)": {
+    "lit_percent": 14.63,
+    "mean_value_percent": 5.45,
+    "fits": true,
+    "chosen": false
+   },
+   "b: 2.5px white outline capsule, ruby digits + 1.5px white keyline": {
+    "lit_percent": 14.22,
+    "mean_value_percent": 5.3,
+    "fits": true,
+    "chosen": false
+   }
+  },
+  "aod_lit_percent": 14.75,
+  "aod_mean_value_percent": 5.83,
+  "aod_dim_factor": 0.85,
+  "cutoff": null,
+  "example_value_mgdl": 45
+ }
+}

@@ -1,0 +1,22 @@
+diff --git a/android/app/src/main/java/io/insulinriver/cairn/test/ui/SettingsScreen.kt b/android/app/src/main/java/io/insulinriver/cairn/test/ui/SettingsScreen.kt
+index a4d23d3..eb445df 100644
+--- a/android/app/src/main/java/io/insulinriver/cairn/test/ui/SettingsScreen.kt
++++ b/android/app/src/main/java/io/insulinriver/cairn/test/ui/SettingsScreen.kt
+@@ -157,7 +157,7 @@ fun SettingsScreen(
+ @Composable
+ fun BrandSplash(onContinue: () -> Unit) {
+     Column(
+-        Modifier.fillMaxSize().background(Night).padding(24.dp),
++        Modifier.fillMaxSize().background(Paper).padding(24.dp),
+         verticalArrangement = Arrangement.Center,
+     ) {
+         Text(stringResource(R.string.full_name), style = BrandStyle.copy(color = LongboardColors.PaleSky))
+@@ -176,7 +176,7 @@ fun AboutScreen(onClose: () -> Unit, info: AboutInfo? = null) {
+     Column(
+         Modifier
+             .fillMaxSize()
+-            .background(Night)
++            .background(Paper)
+             .windowInsetsPadding(
+                 WindowInsets.statusBars
+                     .union(WindowInsets.navigationBars)

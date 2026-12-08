@@ -1,0 +1,957 @@
+{
+ "sonic_2026_09_pdf": {
+  "chain": "sonic",
+  "url": "https://assets.ctfassets.net/whnlxz6bna9d/665Hn9SdgyT53pJgF9cmkK/090ae5fe05d8cd9643fb98fcde32ef1a/61667-1_FEE_0926_NUTBRO_SEPTEMBER_FA_rg_WCAG.pdf",
+  "retrieved": "2026-10-26"
+ },
+ "bk_2022_11_pdf": {
+  "chain": "burger_king",
+  "url": "https://bk-use1-prod.sites.rbictg.com/nutrition/nutrition.pdf",
+  "retrieved": "2026-10-26"
+ },
+ "cfa_nutrition_allergens": {
+  "chain": "chick_fil_a",
+  "url": "https://www.chick-fil-a.com/nutrition-allergens",
+  "retrieved": "2026-10-26"
+ },
+ "sbux_iced_caffe_latte": {
+  "chain": "starbucks",
+  "url": "https://www.starbucks.com/menu/product/407/iced/nutrition",
+  "retrieved": "2026-10-26"
+ },
+ "mcd_mcdouble": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/mcdouble.html",
+  "retrieved": "2026-10-26"
+ },
+ "mcd_chicken-mcnuggets-10-piece": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/chicken-mcnuggets-10-piece.html",
+  "retrieved": "2026-10-26"
+ },
+ "mcd_chicken-mcnuggets-20-piece": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/chicken-mcnuggets-20-piece.html",
+  "retrieved": "2026-10-26"
+ },
+ "mcd_spicy-chicken-mcnuggets-20-piece": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/spicy-chicken-mcnuggets-20-piece.html",
+  "retrieved": "2026-10-26"
+ },
+ "mcd_small-french-fries": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/small-french-fries.html",
+  "retrieved": "2026-10-26"
+ },
+ "mcd_medium-french-fries": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/medium-french-fries.html",
+  "retrieved": "2026-10-26"
+ },
+ "mcd_large-french-fries": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/large-french-fries.html",
+  "retrieved": "2026-10-26"
+ },
+ "mcd_diet-coke-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/diet-coke-large.html",
+  "retrieved": "2026-10-26"
+ },
+ "mcd_tangy-barbeque-sauce": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/tangy-barbeque-sauce.html",
+  "retrieved": "2026-10-26"
+ },
+ "mcd_quarter-pounder-with-cheese": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/quarter-pounder-with-cheese.html",
+  "retrieved": "2026-10-26"
+ },
+ "mcd_1-low-fat-milk-jug": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/1-low-fat-milk-jug.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_baked-hot-apple-pie": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/baked-hot-apple-pie.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_blackberry-passionfruit-refresher-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/blackberry-passionfruit-refresher-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_blackberry-passionfruit-refresher-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/blackberry-passionfruit-refresher-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_blackberry-passionfruit-refresher-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/blackberry-passionfruit-refresher-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_cappuccino-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/cappuccino-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_cappuccino-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/cappuccino-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_cappuccino-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/cappuccino-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_caramel-cappuccino-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/caramel-cappuccino-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_caramel-cappuccino-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/caramel-cappuccino-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_caramel-cappuccino-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/caramel-cappuccino-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_caramel-macchiato-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/caramel-macchiato-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_caramel-macchiato-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/caramel-macchiato-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_caramel-macchiato-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/caramel-macchiato-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_chocolate-chip-cookie": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/chocolate-chip-cookie.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_chocolate-shake-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/chocolate-shake-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_chocolate-shake-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/chocolate-shake-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_chocolate-shake-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/chocolate-shake-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_coca-cola-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/coca-cola-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_coca-cola-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/coca-cola-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_coca-cola-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/coca-cola-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_coca-cola-zero-sugar-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/coca-cola-zero-sugar-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_coca-cola-zero-sugar-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/coca-cola-zero-sugar-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_coca-cola-zero-sugar-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/coca-cola-zero-sugar-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_coffee-decaf-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/coffee-decaf-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_coffee-decaf-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/coffee-decaf-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_coffee-decaf-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/coffee-decaf-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_coffee-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/coffee-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_coffee-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/coffee-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_coffee-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/coffee-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_cookie-butter-frappe-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/cookie-butter-frappe-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_cookie-butter-frappe-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/cookie-butter-frappe-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_cookie-butter-frappe-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/cookie-butter-frappe-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_cookie-butter-iced-coffee-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/cookie-butter-iced-coffee-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_cookie-butter-iced-coffee-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/cookie-butter-iced-coffee-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_cookie-butter-iced-coffee-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/cookie-butter-iced-coffee-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_cookie-butter-iced-latte-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/cookie-butter-iced-latte-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_cookie-butter-iced-latte-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/cookie-butter-iced-latte-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_cookie-butter-iced-latte-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/cookie-butter-iced-latte-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_cookie-butter-latte-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/cookie-butter-latte-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_cookie-butter-latte-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/cookie-butter-latte-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_cookie-butter-latte-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/cookie-butter-latte-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_dasani-water": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/dasani-water.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_diet-coke-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/diet-coke-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_diet-coke-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/diet-coke-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_dirty-dr-pepper-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/dirty-dr-pepper-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_dirty-dr-pepper-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/dirty-dr-pepper-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_dirty-dr-pepper-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/dirty-dr-pepper-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_dr-pepper-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/dr-pepper-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_dr-pepper-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/dr-pepper-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_dr-pepper-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/dr-pepper-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_espresso-americano-coffee-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/espresso-americano-coffee-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_espresso-americano-coffee-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/espresso-americano-coffee-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_espresso-americano-coffee-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/espresso-americano-coffee-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_frappe-caramel-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/frappe-caramel-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_frappe-caramel-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/frappe-caramel-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_frappe-caramel-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/frappe-caramel-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_frappe-mocha-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/frappe-mocha-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_frappe-mocha-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/frappe-mocha-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_frappe-mocha-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/frappe-mocha-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_french-vanilla-cappuccino-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/french-vanilla-cappuccino-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_french-vanilla-cappuccino-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/french-vanilla-cappuccino-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_french-vanilla-cappuccino-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/french-vanilla-cappuccino-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_frosted-cranberry-splash-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/frosted-cranberry-splash-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_frosted-cranberry-splash-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/frosted-cranberry-splash-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_frosted-cranberry-splash-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/frosted-cranberry-splash-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_frozen-coke-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/frozen-coke-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_frozen-coke-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/frozen-coke-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_frozen-coke-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/frozen-coke-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_frozen-fanta-blue-raspberry-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/frozen-fanta-blue-raspberry-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_frozen-fanta-blue-raspberry-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/frozen-fanta-blue-raspberry-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_frozen-fanta-blue-raspberry-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/frozen-fanta-blue-raspberry-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_frozen-hawaiian-punch-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/frozen-hawaiian-punch-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_frozen-hawaiian-punch-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/frozen-hawaiian-punch-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_frozen-hawaiian-punch-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/frozen-hawaiian-punch-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_hi-c-orange-lavaburst-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/hi-c-orange-lavaburst-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_hi-c-orange-lavaburst-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/hi-c-orange-lavaburst-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_hi-c-orange-lavaburst-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/hi-c-orange-lavaburst-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_honest-kids-appley-ever-after-6-fl-oz-drink-box": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/honest-kids-appley-ever-after-6-fl-oz-drink-box.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_hot-caramel-sundae": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/hot-caramel-sundae.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_hot-chocolate-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/hot-chocolate-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_hot-chocolate-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/hot-chocolate-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_hot-chocolate-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/hot-chocolate-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_hot-fudge-sundae": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/hot-fudge-sundae.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_hot-tea-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/hot-tea-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_hot-tea-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/hot-tea-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_hot-tea-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/hot-tea-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_iced-caramel-latte-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/iced-caramel-latte-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_iced-caramel-latte-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/iced-caramel-latte-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_iced-caramel-latte-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/iced-caramel-latte-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_iced-caramel-macchiato-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/iced-caramel-macchiato-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_iced-caramel-macchiato-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/iced-caramel-macchiato-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_iced-caramel-macchiato-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/iced-caramel-macchiato-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_iced-coffee-black-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/iced-coffee-black-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_iced-coffee-black-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/iced-coffee-black-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_iced-coffee-black-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/iced-coffee-black-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_iced-coffee-caramel-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/iced-coffee-caramel-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_iced-coffee-caramel-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/iced-coffee-caramel-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_iced-coffee-caramel-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/iced-coffee-caramel-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_iced-coffee-french-vanilla-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/iced-coffee-french-vanilla-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_iced-coffee-french-vanilla-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/iced-coffee-french-vanilla-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_iced-coffee-french-vanilla-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/iced-coffee-french-vanilla-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_iced-coffee-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/iced-coffee-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_iced-coffee-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/iced-coffee-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_iced-coffee-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/iced-coffee-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_iced-latte-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/iced-latte-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_iced-latte-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/iced-latte-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_iced-latte-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/iced-latte-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_iced-mocha-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/iced-mocha-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_iced-mocha-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/iced-mocha-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_iced-mocha-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/iced-mocha-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_iced-tea-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/iced-tea-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_iced-tea-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/iced-tea-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_iced-tea-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/iced-tea-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_latte-caramel-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/latte-caramel-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_latte-caramel-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/latte-caramel-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_latte-caramel-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/latte-caramel-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_latte-french-vanilla-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/latte-french-vanilla-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_latte-french-vanilla-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/latte-french-vanilla-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_latte-french-vanilla-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/latte-french-vanilla-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_latte-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/latte-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_latte-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/latte-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_latte-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/latte-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_lemonade-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/lemonade-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_lemonade-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/lemonade-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_lemonade-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/lemonade-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_mango-pineapple-refresher-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/mango-pineapple-refresher-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_mango-pineapple-refresher-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/mango-pineapple-refresher-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_mango-pineapple-refresher-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/mango-pineapple-refresher-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_mango-pineapple-smoothie-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/mango-pineapple-smoothie-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_mango-pineapple-smoothie-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/mango-pineapple-smoothie-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_mango-pineapple-smoothie-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/mango-pineapple-smoothie-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_mcflurry-with-oreo-cookies": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/mcflurry-with-oreo-cookies.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_minute-maid-orange-juice-medium-201248": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/minute-maid-orange-juice-medium-201248.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_mm-candy-mcflurry": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/mm-candy-mcflurry.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_mocha-latte-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/mocha-latte-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_mocha-latte-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/mocha-latte-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_mocha-latte-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/mocha-latte-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_orange-dream-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/orange-dream-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_orange-dream-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/orange-dream-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_orange-dream-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/orange-dream-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_orange-dream-with-fanta-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/orange-dream-with-fanta-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_orange-dream-with-fanta-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/orange-dream-with-fanta-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_orange-dream-with-fanta-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/orange-dream-with-fanta-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_red-bull-dragonberry-energizer": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/red-bull-dragonberry-energizer.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_red-bull-frosted-cranberry-energizer": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/red-bull-frosted-cranberry-energizer.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_red-bull-zero-frosted-cranberry-energizer": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/red-bull-zero-frosted-cranberry-energizer.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_reduced-sugar-low-fat-chocolate-milk-jug": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/reduced-sugar-low-fat-chocolate-milk-jug.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_reduced-sugar-red-bull-dragonberry-energizer": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/reduced-sugar-red-bull-dragonberry-energizer.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_reduced-sugar-vanilla-swirl-with-diet-coke-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/reduced-sugar-vanilla-swirl-with-diet-coke-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_reduced-sugar-vanilla-swirl-with-diet-coke-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/reduced-sugar-vanilla-swirl-with-diet-coke-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_reduced-sugar-vanilla-swirl-with-diet-coke-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/reduced-sugar-vanilla-swirl-with-diet-coke-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_sprite-berry-blast-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/sprite-berry-blast-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_sprite-berry-blast-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/sprite-berry-blast-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_sprite-berry-blast-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/sprite-berry-blast-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_sprite-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/sprite-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_sprite-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/sprite-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_sprite-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/sprite-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_strawberry-banana-smoothie-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/strawberry-banana-smoothie-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_strawberry-banana-smoothie-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/strawberry-banana-smoothie-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_strawberry-banana-smoothie-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/strawberry-banana-smoothie-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_strawberry-shake-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/strawberry-shake-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_strawberry-shake-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/strawberry-shake-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_strawberry-shake-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/strawberry-shake-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_strawberry-watermelon-refresher-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/strawberry-watermelon-refresher-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_strawberry-watermelon-refresher-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/strawberry-watermelon-refresher-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_strawberry-watermelon-refresher-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/strawberry-watermelon-refresher-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_sweet-tea-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/sweet-tea-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_sweet-tea-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/sweet-tea-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_sweet-tea-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/sweet-tea-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_vanilla-cone": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/vanilla-cone.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_vanilla-shake-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/vanilla-shake-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_vanilla-shake-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/vanilla-shake-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_vanilla-shake-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/vanilla-shake-small.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_vanilla-swirl-with-coke-large": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/vanilla-swirl-with-coke-large.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_vanilla-swirl-with-coke-medium": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/vanilla-swirl-with-coke-medium.html",
+  "retrieved": "2026-11-28"
+ },
+ "mcd_vanilla-swirl-with-coke-small": {
+  "chain": "mcdonalds",
+  "url": "https://www.mcdonalds.com/us/en-us/product/vanilla-swirl-with-coke-small.html",
+  "retrieved": "2026-11-28"
+ }
+}

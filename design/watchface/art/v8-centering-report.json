@@ -1,0 +1,90 @@
+{
+  "face_cx_px": 225.0,
+  "time_ink_center_x": 225.0,
+  "number_ink_center_x": 225.0,
+  "unit_ink_center_x": 225.0,
+  "age_pill": [
+    262.25,
+    158.68,
+    309.0,
+    175.32
+  ],
+  "age_clearance_to_chip": 28.0,
+  "label_ink_center_x": 225.46,
+  "arrow_angle_deg_screen": 0.0,
+  "glucose_kind": "tiedye",
+  "glucose_value": 98,
+  "number_font_px": 78,
+  "time_font_px": 62,
+  "chip_layout": {
+    "bpm": {
+      "glyph_ink": [
+        70.0,
+        106.5,
+        90.0,
+        124.25
+      ],
+      "value_ink": [
+        70.38,
+        128.55,
+        89.62,
+        141.3
+      ],
+      "label_ink": [
+        66.88,
+        145.3,
+        93.12,
+        157.8
+      ],
+      "gap_glyph_to_value": 4.3,
+      "gap_value_to_label": 4.0,
+      "glyph_size": 20.76
+    },
+    "IOB": {
+      "glyph_ink": [
+        218.5,
+        340.5,
+        231.5,
+        360.75
+      ],
+      "value_ink": [
+        206.5,
+        365.05,
+        243.5,
+        377.8
+      ],
+      "label_ink": [
+        214.62,
+        381.8,
+        235.38,
+        391.8
+      ],
+      "gap_glyph_to_value": 4.3,
+      "gap_value_to_label": 4.0,
+      "glyph_size": 20.29
+    },
+    "steps": {
+      "glyph_ink": [
+        361.0,
+        106.38,
+        380.75,
+        122.62
+      ],
+      "value_ink": [
+        349.25,
+        126.8,
+        390.75,
+        142.3
+      ],
+      "label_ink": [
+        353.12,
+        146.3,
+        386.88,
+        157.8
+      ],
+      "gap_glyph_to_value": 4.18,
+      "gap_value_to_label": 4.0,
+      "glyph_size": 21.5
+    }
+  }
+}

@@ -1,0 +1,787 @@
+{
+  "label": "EXAMPLE DATA",
+  "note": "Made-up numbers for a layout preview. Not a real person and not from a Nightscout site.",
+  "now": "2026-11-14T08:24:00Z",
+  "status": {
+    "status": "ok",
+    "settings": {
+      "units": "mg/dl",
+      "thresholds": {
+        "bgHigh": 260,
+        "bgTargetTop": 180,
+        "bgTargetBottom": 80,
+        "bgLow": 55
+      }
+    }
+  },
+  "entries": [
+    {
+      "type": "sgv",
+      "sgv": 158,
+      "date": 1794579840000,
+      "dateString": "2026-11-13T14:24:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 151,
+      "date": 1794580740000,
+      "dateString": "2026-11-13T14:39:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 145,
+      "date": 1794581640000,
+      "dateString": "2026-11-13T14:54:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 138,
+      "date": 1794582540000,
+      "dateString": "2026-11-13T15:09:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 131,
+      "date": 1794583440000,
+      "dateString": "2026-11-13T15:24:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 125,
+      "date": 1794584340000,
+      "dateString": "2026-11-13T15:39:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 118,
+      "date": 1794585240000,
+      "dateString": "2026-11-13T15:54:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 112,
+      "date": 1794586140000,
+      "dateString": "2026-11-13T16:09:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 106,
+      "date": 1794587040000,
+      "dateString": "2026-11-13T16:24:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 100,
+      "date": 1794587940000,
+      "dateString": "2026-11-13T16:39:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 95,
+      "date": 1794588840000,
+      "dateString": "2026-11-13T16:54:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 93,
+      "date": 1794589740000,
+      "dateString": "2026-11-13T17:09:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 91,
+      "date": 1794590640000,
+      "dateString": "2026-11-13T17:24:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 89,
+      "date": 1794591540000,
+      "dateString": "2026-11-13T17:39:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 93,
+      "date": 1794592440000,
+      "dateString": "2026-11-13T17:54:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 106,
+      "date": 1794593340000,
+      "dateString": "2026-11-13T18:09:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 119,
+      "date": 1794594240000,
+      "dateString": "2026-11-13T18:24:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 132,
+      "date": 1794595140000,
+      "dateString": "2026-11-13T18:39:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 147,
+      "date": 1794596040000,
+      "dateString": "2026-11-13T18:54:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 166,
+      "date": 1794596940000,
+      "dateString": "2026-11-13T19:09:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 184,
+      "date": 1794597840000,
+      "dateString": "2026-11-13T19:24:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 203,
+      "date": 1794598740000,
+      "dateString": "2026-11-13T19:39:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 211,
+      "date": 1794599640000,
+      "dateString": "2026-11-13T19:54:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 204,
+      "date": 1794600540000,
+      "dateString": "2026-11-13T20:09:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 197,
+      "date": 1794601440000,
+      "dateString": "2026-11-13T20:24:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 190,
+      "date": 1794602340000,
+      "dateString": "2026-11-13T20:39:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 183,
+      "date": 1794603240000,
+      "dateString": "2026-11-13T20:54:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 176,
+      "date": 1794604140000,
+      "dateString": "2026-11-13T21:09:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 168,
+      "date": 1794605040000,
+      "dateString": "2026-11-13T21:24:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 160,
+      "date": 1794605940000,
+      "dateString": "2026-11-13T21:39:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 153,
+      "date": 1794606840000,
+      "dateString": "2026-11-13T21:54:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 147,
+      "date": 1794607740000,
+      "dateString": "2026-11-13T22:09:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 141,
+      "date": 1794608640000,
+      "dateString": "2026-11-13T22:24:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 136,
+      "date": 1794609540000,
+      "dateString": "2026-11-13T22:39:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 130,
+      "date": 1794610440000,
+      "dateString": "2026-11-13T22:54:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 125,
+      "date": 1794611340000,
+      "dateString": "2026-11-13T23:09:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 122,
+      "date": 1794612240000,
+      "dateString": "2026-11-13T23:24:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 120,
+      "date": 1794613140000,
+      "dateString": "2026-11-13T23:39:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 117,
+      "date": 1794614040000,
+      "dateString": "2026-11-13T23:54:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 114,
+      "date": 1794614940000,
+      "dateString": "2026-11-14T00:09:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 112,
+      "date": 1794615840000,
+      "dateString": "2026-11-14T00:24:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 110,
+      "date": 1794616740000,
+      "dateString": "2026-11-14T00:39:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 109,
+      "date": 1794617640000,
+      "dateString": "2026-11-14T00:54:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 107,
+      "date": 1794618540000,
+      "dateString": "2026-11-14T01:09:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 105,
+      "date": 1794619440000,
+      "dateString": "2026-11-14T01:24:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 105,
+      "date": 1794620340000,
+      "dateString": "2026-11-14T01:39:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 108,
+      "date": 1794621240000,
+      "dateString": "2026-11-14T01:54:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 110,
+      "date": 1794622140000,
+      "dateString": "2026-11-14T02:09:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 113,
+      "date": 1794623040000,
+      "dateString": "2026-11-14T02:24:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 116,
+      "date": 1794623940000,
+      "dateString": "2026-11-14T02:39:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 122,
+      "date": 1794624840000,
+      "dateString": "2026-11-14T02:54:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 133,
+      "date": 1794625740000,
+      "dateString": "2026-11-14T03:09:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 143,
+      "date": 1794626640000,
+      "dateString": "2026-11-14T03:24:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 153,
+      "date": 1794627540000,
+      "dateString": "2026-11-14T03:39:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 164,
+      "date": 1794628440000,
+      "dateString": "2026-11-14T03:54:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 178,
+      "date": 1794629340000,
+      "dateString": "2026-11-14T04:09:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 195,
+      "date": 1794630240000,
+      "dateString": "2026-11-14T04:24:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 212,
+      "date": 1794631140000,
+      "dateString": "2026-11-14T04:39:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 229,
+      "date": 1794632040000,
+      "dateString": "2026-11-14T04:54:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 244,
+      "date": 1794632940000,
+      "dateString": "2026-11-14T05:09:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 258,
+      "date": 1794633840000,
+      "dateString": "2026-11-14T05:24:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 272,
+      "date": 1794634740000,
+      "dateString": "2026-11-14T05:39:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 286,
+      "date": 1794635640000,
+      "dateString": "2026-11-14T05:54:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 296,
+      "date": 1794636540000,
+      "dateString": "2026-11-14T06:09:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 302,
+      "date": 1794637440000,
+      "dateString": "2026-11-14T06:24:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 308,
+      "date": 1794638340000,
+      "dateString": "2026-11-14T06:39:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 308,
+      "date": 1794639240000,
+      "dateString": "2026-11-14T06:54:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 297,
+      "date": 1794640140000,
+      "dateString": "2026-11-14T07:09:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 286,
+      "date": 1794641040000,
+      "dateString": "2026-11-14T07:24:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 264,
+      "date": 1794642840000,
+      "dateString": "2026-11-14T07:54:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 264,
+      "date": 1794643740000,
+      "dateString": "2026-11-14T08:09:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 248,
+      "date": 1794644400000,
+      "dateString": "2026-11-14T08:20:00Z",
+      "device": "example",
+      "direction": "Flat",
+      "delta": -1
+    },
+    {
+      "type": "sgv",
+      "sgv": 249,
+      "date": 1794644100000,
+      "dateString": "2026-11-14T08:15:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 250,
+      "date": 1794643500000,
+      "dateString": "2026-11-14T08:05:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": 253,
+      "date": 1794642000000,
+      "dateString": "2026-11-14T07:40:00Z",
+      "device": "example"
+    },
+    {
+      "type": "sgv",
+      "sgv": "nope",
+      "date": 1794644400000,
+      "dateString": "2026-11-14T08:20:00Z"
+    },
+    {
+      "type": "mbg",
+      "sgv": 400,
+      "date": 1794644460000,
+      "dateString": "2026-11-14T08:21:00Z"
+    },
+    {
+      "type": "sgv",
+      "sgv": 180,
+      "dateString": "2026-11-14T08:00:00"
+    },
+    {
+      "type": "sgv",
+      "sgv": 0,
+      "date": 1794642840000,
+      "dateString": "2026-11-14T07:54:00Z"
+    }
+  ],
+  "devicestatus": [
+    {
+      "device": "openaps://example",
+      "created_at": "2026-11-14T08:22:00Z",
+      "pump": {
+        "clock": "2026-11-14T08:22:00Z",
+        "reservoir": "50+",
+        "status": {
+          "status": "normal",
+          "timestamp": "2026-11-14T08:22:00Z"
+        },
+        "extended": {
+          "Version": "example",
+          "ActiveProfile": "Example",
+          "TempBasalAbsoluteRate": 0,
+          "BaseBasalRate": 0.8
+        }
+      },
+      "openaps": {
+        "iob": {
+          "iob": 9.92,
+          "timestamp": "2026-11-14T08:22:00Z"
+        },
+        "suggested": {
+          "timestamp": "2026-11-14T08:22:00Z",
+          "sensitivityRatio": 1.2,
+          "COB": 0,
+          "IOB": 9.92,
+          "predBGs": {
+            "IOB": [
+              248,
+              236,
+              214,
+              186,
+              154,
+              122,
+              96,
+              74,
+              58
+            ],
+            "COB": [
+              248,
+              244,
+              230,
+              208,
+              180,
+              150,
+              124,
+              102,
+              86
+            ],
+            "ZT": [
+              248,
+              220,
+              186,
+              150,
+              116,
+              86,
+              62,
+              46,
+              38
+            ]
+          }
+        },
+        "enacted": {
+          "timestamp": "2026-11-14T08:17:00Z",
+          "sensitivityRatio": 1.15,
+          "COB": 4,
+          "IOB": 10.4,
+          "rate": 0.5,
+          "duration": 30
+        }
+      }
+    }
+  ],
+  "treatments": [
+    {
+      "eventType": "Site Change",
+      "created_at": "2026-11-13T12:24:00Z",
+      "enteredBy": "example"
+    },
+    {
+      "eventType": "Sensor Start",
+      "created_at": "2026-11-13T05:24:00Z",
+      "enteredBy": "example"
+    },
+    {
+      "eventType": "Sensor Stop",
+      "created_at": "2026-11-12T16:24:00Z",
+      "enteredBy": "example"
+    },
+    {
+      "eventType": "Meal Bolus",
+      "created_at": "2026-11-13T18:24:00Z",
+      "enteredBy": "example",
+      "carbs": 80,
+      "insulin": 1.2
+    },
+    {
+      "eventType": "Carb Correction",
+      "created_at": "2026-11-13T23:54:00Z",
+      "enteredBy": "example",
+      "carbs": 35
+    },
+    {
+      "eventType": "Correction Bolus",
+      "created_at": "2026-11-14T02:24:00Z",
+      "enteredBy": "example",
+      "insulin": 0.6
+    },
+    {
+      "eventType": "Snack Bolus",
+      "created_at": "2026-11-14T06:14:00Z",
+      "enteredBy": "example",
+      "insulin": 0.4
+    },
+    {
+      "eventType": "Carb Correction",
+      "created_at": "2026-11-14T05:24:00Z",
+      "carbs": "lots"
+    },
+    {
+      "eventType": "Meal Bolus",
+      "created_at": "2026-11-14T07:24:00Z",
+      "carbs": 999,
+      "insulin": 4,
+      "isValid": false
+    },
+    {
+      "eventType": "Note",
+      "created_at": "2026-11-14T07:00:00",
+      "notes": "no time zone"
+    },
+    {
+      "eventType": "Temp Basal",
+      "created_at": "2026-11-13T14:24:00Z",
+      "enteredBy": "example",
+      "absolute": 0.4,
+      "duration": 90
+    },
+    {
+      "eventType": "Temp Basal",
+      "created_at": "2026-11-13T15:54:00Z",
+      "enteredBy": "example",
+      "absolute": 0.9,
+      "duration": 90
+    },
+    {
+      "eventType": "Temp Basal",
+      "created_at": "2026-11-13T17:24:00Z",
+      "enteredBy": "example",
+      "absolute": 1.2,
+      "duration": 90
+    },
+    {
+      "eventType": "Temp Basal",
+      "created_at": "2026-11-13T18:54:00Z",
+      "enteredBy": "example",
+      "absolute": 0.3,
+      "duration": 90
+    },
+    {
+      "eventType": "Temp Basal",
+      "created_at": "2026-11-13T20:24:00Z",
+      "enteredBy": "example",
+      "absolute": 0.0,
+      "duration": 90
+    },
+    {
+      "eventType": "Temp Basal",
+      "created_at": "2026-11-13T21:54:00Z",
+      "enteredBy": "example",
+      "absolute": 0.6,
+      "duration": 90
+    },
+    {
+      "eventType": "Temp Basal",
+      "created_at": "2026-11-13T23:24:00Z",
+      "enteredBy": "example",
+      "absolute": 1.0,
+      "duration": 90
+    },
+    {
+      "eventType": "Temp Basal",
+      "created_at": "2026-11-14T00:54:00Z",
+      "enteredBy": "example",
+      "absolute": 0.2,
+      "duration": 90
+    },
+    {
+      "eventType": "Temp Basal",
+      "created_at": "2026-11-14T02:24:00Z",
+      "enteredBy": "example",
+      "absolute": 0.8,
+      "duration": 90
+    },
+    {
+      "eventType": "Temp Basal",
+      "created_at": "2026-11-14T03:54:00Z",
+      "enteredBy": "example",
+      "absolute": 1.1,
+      "duration": 90
+    },
+    {
+      "eventType": "Temp Basal",
+      "created_at": "2026-11-14T05:24:00Z",
+      "enteredBy": "example",
+      "absolute": 0.5,
+      "duration": 90
+    },
+    {
+      "eventType": "Temp Basal",
+      "created_at": "2026-11-14T06:54:00Z",
+      "enteredBy": "example",
+      "absolute": 0.0,
+      "duration": 90
+    }
+  ]
+}

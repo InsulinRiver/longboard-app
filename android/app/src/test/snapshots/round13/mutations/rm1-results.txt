@@ -1,0 +1,129 @@
+C4 overview-light-1.0 stale glucose: deltaE 0.0 vs 20
+C1 overview-light-1.0 "EXAMPLE DATA": 1.66 vs 4.5
+C4 stale-light-1.0 IOB icon: no ink vs ink
+C4 stale-light-1.0 COB icon: no ink vs ink
+C1 stale-light-1.0 "EXAMPLE DATA": 1.66 vs 4.5
+C1 today-light-1.0 "For your information": 2.95 vs 4.5
+D1 today-light-1.0 "Cairn could not count the items on this River Cafe receipt.": Cairn vs Longboard
+D1 today-light-1.0 "Cairn could not count the items on this River Cafe receipt.": River vs the publisher only
+D9 today-light-1.0 today card: missing vs EXAMPLE DATA
+HARNESS carbs-light-1.0 "Save as usual?": 51 vs consistent layout
+D4 carbs-light-1.0 carb-sheet: missing vs testTag carb-sheet
+D9 carbs-light-1.0 carb-sheet: missing vs EXAMPLE DATA
+D9 carbs-light-1.0 grams: Lunch 1 × 45 g vs each gram labeled example
+D4 carbs-light-1.0 Open AAPS fill: deltaE 100.0 vs <5
+D4 carbs-light-1.0 Open AAPS border: no ink vs inked border
+C1 settings-light-1.0 "The signing SHA-1 must match the Android OAuth client in Google Cloud, or Gmail sign-in will fail.": 1.19 vs 4.5
+D1 settings-light-1.0 "Cairn reads your Nightscout site and shows it here. It does not write to Nightscout. AAPS stays the treatment app. Cairn sends no treatment and writes no carbs. Confirming shows the grams and opens AAPS. Research software. Not FDA-cleared or approved. Cairn does not treat. Check every number before you use it.": Cairn vs Longboard
+D1 settings-light-1.0 "The address and the read token stay on this phone, in encrypted storage. Cairn saves a token only when a read works and Nightscout says the token cannot create treatments.": Cairn vs Longboard
+D6 settings-light-1.0 background: #A85F82 deltaE 47.44 vs #FCF6DE
+D6 about-light-1.0 background: #12113A deltaE 93.59 vs #FCF6DE
+D2 about-light-1.0 "Longboard rides the wave.": tagline vs absent
+D7 about-light-1.0 board logo: absent vs contentDescription Longboard board logo
+D7 about-light-1.0 board resource: absent vs longboard-board-v2-mark.png
+D6 splash-light-1.0 background: #12113A deltaE 93.59 vs #FCF6DE
+D2 splash-light-1.0 "Longboard rides the wave.": tagline vs absent
+D7 splash-light-1.0 board logo: absent vs contentDescription Longboard board logo
+D7 splash-light-1.0 board resource: absent vs longboard-board-v2-mark.png
+D6 dock-light-1.0 background: #12113A deltaE 93.59 vs #FCF6DE
+D11 dock-light-1.0 pill: deltaE 14.8 vs <3 of Mint
+HARNESS capture-light-1.0 "Camera permission is denied. Cairn can't photograph a receipt.": 102 vs consistent layout
+HARNESS capture-light-1.0 "Capture": 51 vs consistent layout
+D1 capture-light-1.0 "Camera permission is denied. Cairn can't photograph a receipt.": Cairn vs Longboard
+C1 empty-light-1.0 "EXAMPLE DATA": 1.66 vs 4.5
+HARNESS notification-light-1.0 "Cairn": 51 vs consistent layout
+HARNESS notification-light-1.0 "McDouble 1 × 32 g. 32 g · McDonald's. Open AAPS to type them yourself. Cairn writes nothing.": 102 vs consistent layout
+D1 notification-light-1.0 "Cairn": Cairn vs Longboard
+D1 notification-light-1.0 "McDouble 1 × 32 g. 32 g · McDonald's. Open AAPS to type them yourself. Cairn writes nothing.": Cairn vs Longboard
+D3 notification-light-1.0 open-aaps title: Cairn vs no Cairn
+D3 notification-light-1.0 open-aaps icon: android.R.drawable.ic_dialog_info vs monochrome mark
+D3 notification-light-1.0 aaps-failed title: Cairn vs no Cairn
+D3 notification-light-1.0 aaps-failed icon: android.R.drawable.ic_dialog_info vs monochrome mark
+D3 notification-light-1.0 show-found title: Cairn vs no Cairn
+D3 notification-light-1.0 show-found icon: android.R.drawable.ic_dialog_info vs monochrome mark
+D2 source-light-1.0 R.string.tagline: SettingsScreen.kt:164, SettingsScreen.kt:189 vs no reference
+D6 source-light-1.0 OverviewScreen.kt: alpha 0.55 vs 0.84, 0.15, 0.74 or 0.78
+D6 source-light-1.0 OverviewScreen.kt: alpha 0.25 vs 0.84, 0.15, 0.74 or 0.78
+D6 source-light-1.0 Theme.kt: #12113A vs palette
+D6 source-light-1.0 Theme.kt: #1C1A51 vs palette
+D6 source-light-1.0 Theme.kt: #74235F vs palette
+D6 source-light-1.0 Theme.kt: #F8D9AE vs palette
+D6 source-light-1.0 Theme.kt: #FFF8F0 vs palette
+D6 source-light-1.0 Theme.kt: #E6E0F0 vs palette
+D6 source-light-1.0 Theme.kt: alpha 38 vs opaque or scrim
+D6 source-light-1.0 Theme.kt: #FFB83A vs palette
+D6 source-light-1.0 Theme.kt: #E5749D vs palette
+D6 source-light-1.0 Theme.kt: #3EE8C8 vs palette
+D6 source-light-1.0 Theme.kt: #2ED4E8 vs palette
+D6 source-light-1.0 Theme.kt: #C084FC vs palette
+D6 source-light-1.0 Theme.kt: #0A0928 vs palette
+D6 source-light-1.0 Theme.kt: #F07AA4 vs palette
+D6 source-light-1.0 Theme.kt: #C8C2D6 vs palette
+D6 source-light-1.0 Theme.kt: #FFFCF8 vs palette
+D6 source-light-1.0 Theme.kt: #1C1738 vs palette
+D6 source-light-1.0 Theme.kt: #F3E4EE vs palette
+D6 source-light-1.0 Theme.kt: #221C4E vs palette
+D6 source-light-1.0 Theme.kt: #2C255C vs palette
+D6 source-light-1.0 Theme.kt: #FFE566 vs palette
+D6 source-light-1.0 Theme.kt: #FF6B6B vs palette
+D6 source-light-1.0 Theme.kt: #163A48 vs palette
+D6 source-light-1.0 Theme.kt: #4A2436 vs palette
+D6 source-light-1.0 Theme.kt: alpha 99 vs opaque or scrim
+D6 source-light-1.0 Theme.kt: alpha B8 vs opaque or scrim
+D6 source-light-1.0 Theme.kt: #D4B98A vs palette
+D6 source-light-1.0 Theme.kt: #2A1854 vs palette
+D6 source-light-1.0 Theme.kt: #4A1F58 vs palette
+D6 source-light-1.0 Theme.kt: alpha 0.22 vs 0.84, 0.15, 0.74 or 0.78
+D6 source-light-1.0 LongboardColors.kt: #E6D5B4 vs palette
+D6 source-light-1.0 LongboardColors.kt: #3A3568 vs palette
+D6 source-light-1.0 LongboardColors.kt: #7ED0E4 vs palette
+D6 source-light-1.0 LongboardColors.kt: #6E3F00 vs palette
+D6 source-light-1.0 Chart.kt: alpha 0.16 vs 0.84, 0.15, 0.74 or 0.78
+D6 source-light-1.0 Chart.kt: alpha 0.85 vs 0.84, 0.15, 0.74 or 0.78
+D6 source-light-1.0 Chart.kt: alpha 0.55 vs 0.84, 0.15, 0.74 or 0.78
+D6 source-light-1.0 Chart.kt: alpha 0.35 vs 0.84, 0.15, 0.74 or 0.78
+D6 source-light-1.0 Chart.kt: alpha 0.95 vs 0.84, 0.15, 0.74 or 0.78
+D6 source-light-1.0 Chart.kt: alpha 0.9 vs 0.84, 0.15, 0.74 or 0.78
+D6 source-light-1.0 ShadowUi.kt: alpha 0.45 vs 0.84, 0.15, 0.74 or 0.78
+D6 source-light-1.0 ShadowUi.kt: alpha 0.6 vs 0.84, 0.15, 0.74 or 0.78
+D6 source-light-1.0 ShadowUi.kt: alpha 0.65 vs 0.84, 0.15, 0.74 or 0.78
+D6 source-light-1.0 themes.xml: #12113A vs palette
+D10 source-light-1.0 versionCode: 29 vs 30
+D10 source-light-1.0 versionName: 0.4.22-shadow vs 0.5.0-shadow
+D7 source-light-1.0 launcher: android:icon="@drawable/ic_launcher" foreground=false monochrome=false vs adaptive icon
+D7 source-light-1.0 background: missing vs #1C1951
+D7 source-light-1.0 centre: 2147483647,2147483647px vs within 2px
+D7 source-light-1.0 diameter: 0px vs 264±3
+D7 source-light-1.0 foreground: mean error 255.00 vs <4
+D1 source-light-1.0 SettingsScreen.kt:96: "Cairn reads your Nightscout site and shows it here. It does not write to Nightscout. AAPS stays the treatment app. Cairn sends no treatment and writes no carbs. Confirming shows the grams and opens AAPS. Research software. Not FDA-cleared or approved. Cairn does not treat. Check every number before you use it." vs no Cairn literal
+D1 source-light-1.0 SettingsScreen.kt:103: "The address and the read token stay on this phone, in encrypted storage. Cairn saves a token only when a read works and Nightscout says the token cannot create treatments." vs no Cairn literal
+D1 source-light-1.0 SettingsScreen.kt:282: "These are the apps with a home-screen icon. Cairn will open the one you pick, on its main screen only." vs no Cairn literal
+D1 source-light-1.0 OverviewScreen.kt:88: "Cairn" vs no Cairn literal
+D1 source-light-1.0 OverviewScreen.kt:90: "Cairn" vs no Cairn literal
+D1 source-light-1.0 OverviewScreen.kt:645: "Opens AAPS. Cairn does not change the pump." vs no Cairn literal
+D1 source-light-1.0 MailLogUi.kt:25: "Cairn mail log" vs no Cairn literal
+D1 source-light-1.0 ShadowUi.kt:103: "Research software. Not FDA-cleared or approved. Cairn does not treat. Check every number before you use it. AAPS stays the treatment app. Cairn sends no treatment and writes no carbs. Confirming shows the grams and opens AAPS." vs no Cairn literal
+D1 source-light-1.0 ShadowUi.kt:321: "Why did Cairn ask?" vs no Cairn literal
+D1 source-light-1.0 ShadowUi.kt:381: "Research software. Not FDA-cleared or approved. Cairn does not treat. Check every number before you use it. Nothing here writes to Nightscout, AAPS, or Gmail." vs no Cairn literal
+D1 source-light-1.0 ShadowUi.kt:392: "When this is on, Cairn checks for new receipts when you open the app and about every 15 minutes. It only reads mail. It writes nothing." vs no Cairn literal
+D1 source-light-1.0 ShadowUi.kt:448: "Usual meals start empty. Cairn never saves one on its own." vs no Cairn literal
+D1 source-light-1.0 ShadowUi.kt:505: "Tap Delete everything again to erase Cairn's data on this phone." vs no Cairn literal
+D1 source-light-1.0 MealNotifier.kt:139: "Quiet. One notice when Cairn needs an answer on the phone." vs no Cairn literal
+NOTE D3 question buttons: 2
+
+SUMMARY about-light-1.0 FAIL
+SUMMARY capture-light-1.0 FAIL
+SUMMARY carbs-light-1.0 FAIL
+SUMMARY chart-light-1.0 OK
+SUMMARY dock-light-1.0 FAIL
+SUMMARY empty-light-1.0 FAIL
+SUMMARY error-light-1.0 OK
+SUMMARY live-light-1.0 OK
+SUMMARY notification-light-1.0 FAIL
+SUMMARY overview-light-1.0 FAIL
+SUMMARY question-light-1.0 OK
+SUMMARY settings-light-1.0 FAIL
+SUMMARY source-light-1.0 FAIL
+SUMMARY splash-light-1.0 FAIL
+SUMMARY stale-light-1.0 FAIL
+SUMMARY today-light-1.0 FAIL

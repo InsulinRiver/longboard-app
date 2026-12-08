@@ -1,0 +1,18 @@
+Thank you for your order
+EXAMPLE merchant receipt. Not a real store.
+
+Buy one Breakfast Sandwich or Hash Browns, add one for $1 Valid 1x/day
+Sausage McMuffin with Egg   Qty 1   $4.95
+Sausage McMuffin with Egg   Qty 1   $1.00
+Hash Browns  Qty 1  $2.35
+Large Premium Roast Coffee  Qty 1  $1.90
+ADD (6) Cream
+ADD Espresso Shot $0.55
+ADD Caramel Syrup
+ADD (3) Liquid Sugar
+Subtotal $10.75
+Tax $0.00
+Total $10.75
+Total Savings $3.95
+Payment Details
+Paid

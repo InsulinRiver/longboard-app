@@ -1,0 +1,13 @@
+Longboard official catalog
+rows 995
+quarantine 6
+gaps 2
+chains:
+  wendys US as_of None rows 0
+  chick_fil_a US as_of 2026-12-02 rows 313
+  burger_king US as_of 2026-12-02 rows 75
+  sonic US as_of 2026-12-02 rows 574
+  mcdonalds US as_of 2026-12-02 rows 33
+  starbucks US as_of None rows 0
+Values may be out of date; check the restaurant's current nutrition info.
+Raw source files are not distributed.

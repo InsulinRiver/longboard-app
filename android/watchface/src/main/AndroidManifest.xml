@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-feature android:name="android.hardware.type.watch" />
+    <!-- hasCode must stay false. Watch Face Format bundles are resources only. -->
+    <application
+        android:label="@string/watch_face_name"
+        android:hasCode="false">
+        <meta-data
+            android:name="com.google.android.wearable.standalone"
+            android:value="true" />
+        <!-- Complication slots in this face need Watch Face Format 2. -->
+        <property
+            android:name="com.google.wear.watchface.format.version"
+            android:value="2" />
+    </application>
+</manifest>

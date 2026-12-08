@@ -1,0 +1,179 @@
+{
+  "source": "design/longboard-v3.2/assets/logo-mark.png",
+  "method": "k-means (k=20 and k=28, RGB, opaque non-white pixels) on the original logo; centroids curated to 16 core + 5 supporting hues. Hexes are cluster centroids from the logo pixels, not hand-picked.",
+  "derived_tints": {
+    "Paper (light slide bg; Pale Sky 45% + white)": "FCF6DE"
+  },
+  "core": [
+    {
+      "name": "Night Indigo",
+      "hex": "#1C1951",
+      "role": "Deepest sky and shadow. Dark slide backgrounds, body text on light.",
+      "share_of_logo_pixels": 0.0864,
+      "contrast_on_night_indigo": 1.0,
+      "contrast_on_paper": 14.82
+    },
+    {
+      "name": "Plum",
+      "hex": "#701B53",
+      "role": "Shaded slopes. Dark accent panels, kicker text on light.",
+      "share_of_logo_pixels": 0.1083,
+      "contrast_on_night_indigo": 1.51,
+      "contrast_on_paper": 9.83
+    },
+    {
+      "name": "Violet Ridge",
+      "hex": "#733D82",
+      "role": "Far ridges. Card fills on dark, secondary panels.",
+      "share_of_logo_pixels": 0.0313,
+      "contrast_on_night_indigo": 2.08,
+      "contrast_on_paper": 7.13
+    },
+    {
+      "name": "Mauve Haze",
+      "hex": "#826C9C",
+      "role": "Atmospheric haze. Muted fills, dividers, stars.",
+      "share_of_logo_pixels": 0.0077,
+      "contrast_on_night_indigo": 3.5,
+      "contrast_on_paper": 4.24
+    },
+    {
+      "name": "Crimson",
+      "hex": "#A8204E",
+      "role": "Deep sunset slope. Strong accent, kicker on light.",
+      "share_of_logo_pixels": 0.0446,
+      "contrast_on_night_indigo": 2.28,
+      "contrast_on_paper": 6.5
+    },
+    {
+      "name": "Ruby",
+      "hex": "#D0234D",
+      "role": "Sunlit red slope. Numerals, highlights.",
+      "share_of_logo_pixels": 0.0364,
+      "contrast_on_night_indigo": 3.08,
+      "contrast_on_paper": 4.81
+    },
+    {
+      "name": "Vermilion",
+      "hex": "#E63B28",
+      "role": "Red-orange peaks. Sunset gradient, numerals.",
+      "share_of_logo_pixels": 0.0771,
+      "contrast_on_night_indigo": 3.84,
+      "contrast_on_paper": 3.86
+    },
+    {
+      "name": "Rose",
+      "hex": "#EB5A71",
+      "role": "Rose slope. Sunset gradient, sparkles.",
+      "share_of_logo_pixels": 0.0535,
+      "contrast_on_night_indigo": 4.77,
+      "contrast_on_paper": 3.11
+    },
+    {
+      "name": "Magenta Pink",
+      "hex": "#E666A6",
+      "role": "River reflections. Ribbon, numerals, accents.",
+      "share_of_logo_pixels": 0.0657,
+      "contrast_on_night_indigo": 5.21,
+      "contrast_on_paper": 2.84
+    },
+    {
+      "name": "Blush",
+      "hex": "#F3A3BC",
+      "role": "Pink river water. Light accents on dark.",
+      "share_of_logo_pixels": 0.0575,
+      "contrast_on_night_indigo": 8.24,
+      "contrast_on_paper": 1.8
+    },
+    {
+      "name": "Coral",
+      "hex": "#F69B7A",
+      "role": "Sunset glow. Kickers on dark, rules.",
+      "share_of_logo_pixels": 0.0124,
+      "contrast_on_night_indigo": 7.56,
+      "contrast_on_paper": 1.96
+    },
+    {
+      "name": "Amber Gold",
+      "hex": "#FAA826",
+      "role": "Gold riverbank and sun. Headlines on dark, sunset.",
+      "share_of_logo_pixels": 0.0699,
+      "contrast_on_night_indigo": 8.18,
+      "contrast_on_paper": 1.81
+    },
+    {
+      "name": "Pale Sky",
+      "hex": "#F8EAB0",
+      "role": "Sky near the sun. Headings on dark, light washes.",
+      "share_of_logo_pixels": 0.0817,
+      "contrast_on_night_indigo": 13.3,
+      "contrast_on_paper": 1.11
+    },
+    {
+      "name": "Mint",
+      "hex": "#C0E0CB",
+      "role": "Pale river mist. Card fills, kickers on dark.",
+      "share_of_logo_pixels": 0.0441,
+      "contrast_on_night_indigo": 11.3,
+      "contrast_on_paper": 1.31
+    },
+    {
+      "name": "River Teal",
+      "hex": "#1F92B1",
+      "role": "The river. Ribbon band, rules, fills.",
+      "share_of_logo_pixels": 0.0374,
+      "contrast_on_night_indigo": 4.44,
+      "contrast_on_paper": 3.34
+    },
+    {
+      "name": "Deep River",
+      "hex": "#0E3C61",
+      "role": "River depths. Dark panels, text on light.",
+      "share_of_logo_pixels": 0.0178,
+      "contrast_on_night_indigo": 1.41,
+      "contrast_on_paper": 10.54
+    }
+  ],
+  "supporting": [
+    {
+      "name": "Dusk Indigo",
+      "hex": "#272361",
+      "role": "Mountain shadow, second dark.",
+      "share_of_logo_pixels": 0.081,
+      "contrast_on_night_indigo": 1.15,
+      "contrast_on_paper": 12.92
+    },
+    {
+      "name": "Aqua",
+      "hex": "#8DD2DA",
+      "role": "Bright river highlight.",
+      "share_of_logo_pixels": 0.0173,
+      "contrast_on_night_indigo": 9.46,
+      "contrast_on_paper": 1.57
+    },
+    {
+      "name": "Sky Blue",
+      "hex": "#75A2C3",
+      "role": "Upper sky and water shade.",
+      "share_of_logo_pixels": 0.0183,
+      "contrast_on_night_indigo": 5.9,
+      "contrast_on_paper": 2.51
+    },
+    {
+      "name": "Peach",
+      "hex": "#FABC96",
+      "role": "Soft sunset light.",
+      "share_of_logo_pixels": 0.0231,
+      "contrast_on_night_indigo": 9.71,
+      "contrast_on_paper": 1.53
+    },
+    {
+      "name": "Mist",
+      "hex": "#E9F4FA",
+      "role": "Brightest river glint, near-white.",
+      "share_of_logo_pixels": 0.0285,
+      "contrast_on_night_indigo": 14.37,
+      "contrast_on_paper": 1.03
+    }
+  ]
+}

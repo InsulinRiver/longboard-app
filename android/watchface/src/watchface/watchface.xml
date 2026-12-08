@@ -1,0 +1,336 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WatchFace width="450" height="450" clipShape="CIRCLE">
+    <Metadata key="CLOCK_TYPE" value="DIGITAL" />
+    <Metadata key="PREVIEW_TIME" value="10:24:00" />
+    <Scene backgroundColor="#000000">
+        <PartImage x="0" y="0" width="450" height="450" name="activeLandscape">
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+            <Image resource="landscape_interactive" />
+        </PartImage>
+        <PartImage x="0" y="0" width="450" height="450" name="ambientLandscape" alpha="0">
+            <Variant mode="AMBIENT" target="alpha" value="255" />
+            <Image resource="landscape_aod" />
+        </PartImage>
+        <DigitalClock x="0" y="20" width="450" height="70">
+            <TimeText x="0" y="0" width="450" height="70" format="hh:mm" hourFormat="SYNC_TO_DEVICE" align="CENTER">
+                <Variant mode="AMBIENT" target="alpha" value="0" />
+                <Font family="inter_extrabold" size="62" weight="EXTRA_BOLD" color="#F8EAB0" />
+            </TimeText>
+            <TimeText x="0" y="0" width="450" height="70" format="hh:mm" hourFormat="SYNC_TO_DEVICE" align="CENTER" alpha="0">
+                <Variant mode="AMBIENT" target="alpha" value="255" />
+                <Font family="inter_extrabold" size="62" weight="EXTRA_BOLD" color="#B8AD82" />
+            </TimeText>
+        </DigitalClock>
+        <PartText x="0" y="167" width="450" height="28">
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+            <Text align="CENTER">
+                <Font family="inter_bold" size="21" weight="BOLD" color="#F8EAB0">mg/dL</Font>
+            </Text>
+        </PartText>
+        <PartText x="0" y="167" width="450" height="28" alpha="0">
+            <Variant mode="AMBIENT" target="alpha" value="255" />
+            <Text align="CENTER">
+                <Font family="inter_bold" size="21" weight="BOLD" color="#B8AD82">mg/dL</Font>
+            </Text>
+        </PartText>
+        <PartDraw x="47" y="99" width="66" height="66">
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+            <Ellipse x="0" y="0" width="66" height="66">
+                <Stroke color="#EB5A71" thickness="2.2" />
+                <Fill color="#1C1951" />
+            </Ellipse>
+        </PartDraw>
+        <PartDraw x="47" y="99" width="66" height="66" alpha="0">
+            <Variant mode="AMBIENT" target="alpha" value="255" />
+            <Ellipse x="0" y="0" width="66" height="66">
+                <Stroke color="#CF8BA0" thickness="1.5" />
+                <Fill color="#000000" />
+            </Ellipse>
+        </PartDraw>
+        <PartDraw x="337" y="99" width="66" height="66">
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+            <Ellipse x="0" y="0" width="66" height="66">
+                <Stroke color="#FAA826" thickness="2.2" />
+                <Fill color="#1C1951" />
+            </Ellipse>
+        </PartDraw>
+        <PartDraw x="337" y="99" width="66" height="66" alpha="0">
+            <Variant mode="AMBIENT" target="alpha" value="255" />
+            <Ellipse x="0" y="0" width="66" height="66">
+                <Stroke color="#C29A4E" thickness="1.5" />
+                <Fill color="#000000" />
+            </Ellipse>
+        </PartDraw>
+        <PartDraw x="192" y="275" width="66" height="66">
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+            <Ellipse x="0" y="0" width="66" height="66">
+                <Fill color="#1C1951" />
+                <Stroke color="#1C1951" thickness="3.4" />
+            </Ellipse>
+        </PartDraw>
+        <PartDraw x="192" y="275" width="66" height="66">
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+            <Ellipse x="0" y="0" width="66" height="66">
+                <Stroke color="#8DD2DA" thickness="2.2" />
+            </Ellipse>
+        </PartDraw>
+        <PartDraw x="192" y="275" width="66" height="66" alpha="0">
+            <Variant mode="AMBIENT" target="alpha" value="255" />
+            <Ellipse x="0" y="0" width="66" height="66">
+                <Stroke color="#6EA4AA" thickness="1.5" />
+                <Fill color="#000000" />
+            </Ellipse>
+        </PartDraw>
+        <ComplicationSlot
+            slotId="0"
+            name="glucose"
+            displayName="Glucose"
+            x="90"
+            y="68"
+            width="290"
+            height="110"
+            supportedTypes="SHORT_TEXT EMPTY"
+            isCustomizable="TRUE">
+            <DefaultProviderPolicy
+                defaultSystemProvider="EMPTY"
+                defaultSystemProviderType="EMPTY"
+                primaryProvider="@LONGBOARD_PACKAGE@/io.insulinriver.cairn.test.wear.GlucoseComplicationService"
+                primaryProviderType="SHORT_TEXT" />
+            <BoundingBox x="0" y="0" width="290" height="110" />
+            <Complication type="SHORT_TEXT">
+                <PartImage x="0" y="0" width="290" height="110">
+                    <Variant mode="AMBIENT" target="alpha" value="0" />
+                    <Image resource="[COMPLICATION.SMALL_IMAGE]" />
+                </PartImage>
+                <PartImage x="0" y="0" width="290" height="110" alpha="0">
+                    <Variant mode="AMBIENT" target="alpha" value="255" />
+                    <Image resource="[COMPLICATION.SMALL_IMAGE_AMBIENT]" />
+                </PartImage>
+                <PartText x="0" y="0" width="290" height="78" alpha="0">
+                    <Text align="CENTER">
+                        <Font family="inter_extrabold" size="78" weight="EXTRA_BOLD" color="#3EE8C8">
+                            <Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
+                        </Font>
+                    </Text>
+                </PartText>
+                <PartText x="172" y="90" width="72" height="22">
+                    <Variant mode="AMBIENT" target="alpha" value="0" />
+                    <Text align="CENTER">
+                        <Font family="inter_bold" size="14" weight="BOLD" color="#F8EAB0">
+                            <Template>%s<Parameter expression="[COMPLICATION.TITLE]" /></Template>
+                        </Font>
+                    </Text>
+                </PartText>
+                <PartText x="172" y="90" width="72" height="22" alpha="0">
+                    <Variant mode="AMBIENT" target="alpha" value="255" />
+                    <Text align="CENTER">
+                        <Font family="inter_bold" size="14" weight="BOLD" color="#B8AD82">
+                            <Template>%s<Parameter expression="[COMPLICATION.TITLE]" /></Template>
+                        </Font>
+                    </Text>
+                </PartText>
+            </Complication>
+            <Complication type="EMPTY" />
+        </ComplicationSlot>
+        <ComplicationSlot
+            slotId="1"
+            name="trend"
+            displayName="Trend"
+            x="90"
+            y="68"
+            width="290"
+            height="110"
+            supportedTypes="SMALL_IMAGE EMPTY"
+            isCustomizable="TRUE">
+            <DefaultProviderPolicy
+                defaultSystemProvider="EMPTY"
+                defaultSystemProviderType="EMPTY"
+                primaryProvider="@LONGBOARD_PACKAGE@/io.insulinriver.cairn.test.wear.TrendComplicationService"
+                primaryProviderType="SMALL_IMAGE" />
+            <BoundingBox x="0" y="0" width="290" height="110" />
+            <Complication type="SMALL_IMAGE">
+                <PartImage x="0" y="0" width="290" height="110">
+                    <Variant mode="AMBIENT" target="alpha" value="0" />
+                    <Image resource="[COMPLICATION.SMALL_IMAGE]" />
+                </PartImage>
+                <PartImage x="0" y="0" width="290" height="110" alpha="0">
+                    <Variant mode="AMBIENT" target="alpha" value="255" />
+                    <Image resource="[COMPLICATION.SMALL_IMAGE_AMBIENT]" />
+                </PartImage>
+            </Complication>
+            <Complication type="EMPTY" />
+        </ComplicationSlot>
+        <ComplicationSlot
+            slotId="2"
+            name="chart"
+            displayName="3 hour"
+            x="40"
+            y="170"
+            width="370"
+            height="120"
+            supportedTypes="SMALL_IMAGE EMPTY"
+            isCustomizable="TRUE">
+            <DefaultProviderPolicy
+                defaultSystemProvider="EMPTY"
+                defaultSystemProviderType="EMPTY"
+                primaryProvider="@LONGBOARD_PACKAGE@/io.insulinriver.cairn.test.wear.ChartComplicationService"
+                primaryProviderType="SMALL_IMAGE" />
+            <BoundingBox x="0" y="0" width="370" height="120" />
+            <Complication type="SMALL_IMAGE">
+                <PartImage x="0" y="0" width="370" height="120">
+                    <Variant mode="AMBIENT" target="alpha" value="0" />
+                    <Image resource="[COMPLICATION.SMALL_IMAGE]" />
+                </PartImage>
+                <PartImage x="0" y="0" width="370" height="120" alpha="0">
+                    <Variant mode="AMBIENT" target="alpha" value="255" />
+                    <Image resource="[COMPLICATION.SMALL_IMAGE_AMBIENT]" />
+                </PartImage>
+            </Complication>
+            <Complication type="EMPTY" />
+        </ComplicationSlot>
+        <ComplicationSlot
+            slotId="3"
+            name="iob"
+            displayName="IOB"
+            x="192"
+            y="304"
+            width="66"
+            height="40"
+            supportedTypes="SHORT_TEXT EMPTY"
+            isCustomizable="TRUE">
+            <DefaultProviderPolicy
+                defaultSystemProvider="EMPTY"
+                defaultSystemProviderType="EMPTY"
+                primaryProvider="@LONGBOARD_PACKAGE@/io.insulinriver.cairn.test.wear.IobComplicationService"
+                primaryProviderType="SHORT_TEXT" />
+            <BoundingBox x="0" y="0" width="66" height="40" />
+            <Complication type="SHORT_TEXT">
+                <PartText x="0" y="0" width="66" height="22">
+                    <Variant mode="AMBIENT" target="alpha" value="0" />
+                    <Text align="CENTER">
+                        <Font family="inter_extrabold" size="17" weight="EXTRA_BOLD" color="#F8EAB0">
+                            <Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
+                        </Font>
+                    </Text>
+                </PartText>
+                <PartText x="0" y="0" width="66" height="22" alpha="0">
+                    <Variant mode="AMBIENT" target="alpha" value="255" />
+                    <Text align="CENTER">
+                        <Font family="inter_extrabold" size="17" weight="EXTRA_BOLD" color="#B8AD82">
+                            <Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
+                        </Font>
+                    </Text>
+                </PartText>
+                <PartText x="0" y="22" width="66" height="16">
+                    <Variant mode="AMBIENT" target="alpha" value="0" />
+                    <Text align="CENTER">
+                        <Font family="inter_bold" size="13" weight="BOLD" color="#F8EAB0">
+                            <Template>%s<Parameter expression="[COMPLICATION.TITLE]" /></Template>
+                        </Font>
+                    </Text>
+                </PartText>
+                <PartText x="0" y="22" width="66" height="16" alpha="0">
+                    <Variant mode="AMBIENT" target="alpha" value="255" />
+                    <Text align="CENTER">
+                        <Font family="inter_bold" size="13" weight="BOLD" color="#B8AD82">
+                            <Template>%s<Parameter expression="[COMPLICATION.TITLE]" /></Template>
+                        </Font>
+                    </Text>
+                </PartText>
+            </Complication>
+            <Complication type="EMPTY" />
+        </ComplicationSlot>
+        <ComplicationSlot
+            slotId="4"
+            name="heart"
+            displayName="Heart rate"
+            x="47"
+            y="108"
+            width="66"
+            height="40"
+            supportedTypes="SHORT_TEXT EMPTY"
+            isCustomizable="TRUE">
+            <DefaultProviderPolicy
+                defaultSystemProvider="HEART_RATE"
+                defaultSystemProviderType="SHORT_TEXT" />
+            <BoundingBox x="0" y="0" width="66" height="40" />
+            <Complication type="SHORT_TEXT">
+                <PartText x="0" y="0" width="66" height="22">
+                    <Variant mode="AMBIENT" target="alpha" value="0" />
+                    <Text align="CENTER">
+                        <Font family="inter_extrabold" size="17" weight="EXTRA_BOLD" color="#F8EAB0">
+                            <Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
+                        </Font>
+                    </Text>
+                </PartText>
+                <PartText x="0" y="0" width="66" height="22" alpha="0">
+                    <Variant mode="AMBIENT" target="alpha" value="255" />
+                    <Text align="CENTER">
+                        <Font family="inter_extrabold" size="17" weight="EXTRA_BOLD" color="#B8AD82">
+                            <Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
+                        </Font>
+                    </Text>
+                </PartText>
+                <PartText x="0" y="22" width="66" height="16">
+                    <Variant mode="AMBIENT" target="alpha" value="0" />
+                    <Text align="CENTER">
+                        <Font family="inter_bold" size="13" weight="BOLD" color="#F8EAB0">bpm</Font>
+                    </Text>
+                </PartText>
+                <PartText x="0" y="22" width="66" height="16" alpha="0">
+                    <Variant mode="AMBIENT" target="alpha" value="255" />
+                    <Text align="CENTER">
+                        <Font family="inter_bold" size="13" weight="BOLD" color="#B8AD82">bpm</Font>
+                    </Text>
+                </PartText>
+            </Complication>
+            <Complication type="EMPTY" />
+        </ComplicationSlot>
+        <ComplicationSlot
+            slotId="5"
+            name="steps"
+            displayName="Steps"
+            x="337"
+            y="108"
+            width="66"
+            height="40"
+            supportedTypes="SHORT_TEXT EMPTY"
+            isCustomizable="TRUE">
+            <DefaultProviderPolicy
+                defaultSystemProvider="STEP_COUNT"
+                defaultSystemProviderType="SHORT_TEXT" />
+            <BoundingBox x="0" y="0" width="66" height="40" />
+            <Complication type="SHORT_TEXT">
+                <PartText x="0" y="0" width="66" height="22">
+                    <Variant mode="AMBIENT" target="alpha" value="0" />
+                    <Text align="CENTER">
+                        <Font family="inter_extrabold" size="17" weight="EXTRA_BOLD" color="#F8EAB0">
+                            <Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
+                        </Font>
+                    </Text>
+                </PartText>
+                <PartText x="0" y="0" width="66" height="22" alpha="0">
+                    <Variant mode="AMBIENT" target="alpha" value="255" />
+                    <Text align="CENTER">
+                        <Font family="inter_extrabold" size="17" weight="EXTRA_BOLD" color="#B8AD82">
+                            <Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
+                        </Font>
+                    </Text>
+                </PartText>
+                <PartText x="0" y="22" width="66" height="16">
+                    <Variant mode="AMBIENT" target="alpha" value="0" />
+                    <Text align="CENTER">
+                        <Font family="inter_bold" size="13" weight="BOLD" color="#F8EAB0">steps</Font>
+                    </Text>
+                </PartText>
+                <PartText x="0" y="22" width="66" height="16" alpha="0">
+                    <Variant mode="AMBIENT" target="alpha" value="255" />
+                    <Text align="CENTER">
+                        <Font family="inter_bold" size="13" weight="BOLD" color="#B8AD82">steps</Font>
+                    </Text>
+                </PartText>
+            </Complication>
+            <Complication type="EMPTY" />
+        </ComplicationSlot>
+    </Scene>
+</WatchFace>

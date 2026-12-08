@@ -1,0 +1,11 @@
+{
+  "label": "EXAMPLE DATA",
+  "note": "Made-up empty reply. Every value on screen should be a dash. Not a real person.",
+  "now": "2026-11-14T08:24:00Z",
+  "status": {
+    "settings": {}
+  },
+  "entries": [],
+  "devicestatus": [],
+  "treatments": []
+}

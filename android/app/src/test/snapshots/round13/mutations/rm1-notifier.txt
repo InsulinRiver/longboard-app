@@ -1,0 +1,42 @@
+diff --git a/android/app/src/main/java/io/insulinriver/cairn/test/notify/MealNotifier.kt b/android/app/src/main/java/io/insulinriver/cairn/test/notify/MealNotifier.kt
+index 016fe55..d7a67cf 100644
+--- a/android/app/src/main/java/io/insulinriver/cairn/test/notify/MealNotifier.kt
++++ b/android/app/src/main/java/io/insulinriver/cairn/test/notify/MealNotifier.kt
+@@ -10,7 +10,9 @@ import android.content.Intent
+ import android.os.Build
+ import io.insulinriver.cairn.test.MainActivity
+ import io.insulinriver.cairn.test.aaps.aapsLaunchIntent
++import io.insulinriver.cairn.test.shadow.AAPS_FAILED_ACTIONS
+ import io.insulinriver.cairn.test.shadow.AfterTap
++import io.insulinriver.cairn.test.shadow.OPEN_AAPS_ACTIONS
+ import io.insulinriver.cairn.test.shadow.Notice
+ import io.insulinriver.cairn.test.shadow.afterNotificationTap
+ import io.insulinriver.cairn.test.shadow.noticeButtons
+@@ -39,7 +41,8 @@ object MealNotifier {
+         val buttons = noticeButtons(offered)
+         check(buttons == null || buttons.isNotEmpty()) { "Decision notifications must carry answer buttons." }
+         ensure(ctx)
+-        val destination = if (buttons == null) openApp(ctx, "entry", entryId) else Intent(ctx, MainActivity::class.java)
++        val carbCard = notice.actions == OPEN_AAPS_ACTIONS || notice.actions == AAPS_FAILED_ACTIONS
++        val destination = if (buttons == null || carbCard) openApp(ctx, "entry", entryId) else Intent(ctx, MainActivity::class.java)
+         val flags = PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
+         val open = PendingIntent.getActivity(ctx, requestCode(entryId, 0), destination, flags)
+         val channel = when {
+@@ -58,7 +61,7 @@ object MealNotifier {
+             .setOngoing(false)
+             .setCategory(Notification.CATEGORY_REMINDER)
+             .setColor(0xFF1C1951.toInt())
+-        buttons?.forEachIndexed { index, (id, label) ->
++        if (!carbCard) buttons?.forEachIndexed { index, (id, label) ->
+             val pi = actionIntent(ctx, entryId, id, device, index)
+             builder.addAction(Notification.Action.Builder(null, label, pi).build())
+         }
+@@ -86,8 +89,6 @@ object MealNotifier {
+             .setOngoing(false)
+             .setCategory(Notification.CATEGORY_REMINDER)
+             .setColor(0xFF1C1951.toInt())
+-            .addAction(Notification.Action.Builder(null, "Open", open).build())
+-            .addAction(Notification.Action.Builder(null, "Later", later).build())
+         ctx.getSystemService(NotificationManager::class.java).notify(idOf(entryId), builder.build())
+     }
+ 

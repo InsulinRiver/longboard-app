@@ -1,0 +1,1658 @@
+[
+ {
+  "key": "mcd.mcdouble",
+  "chain": "mcdonalds",
+  "source_item": "mcdouble",
+  "source_id": "mcd_mcdouble",
+  "carbs_g": 32.0,
+  "fiber_g": 2.0
+ },
+ {
+  "key": "mcd.nuggets10",
+  "chain": "mcdonalds",
+  "source_item": "chicken-mcnuggets-10-piece",
+  "source_id": "mcd_chicken-mcnuggets-10-piece",
+  "carbs_g": 26.0,
+  "fiber_g": 1.0
+ },
+ {
+  "key": "mcd.nuggets20",
+  "chain": "mcdonalds",
+  "source_item": "chicken-mcnuggets-20-piece",
+  "source_id": "mcd_chicken-mcnuggets-20-piece",
+  "carbs_g": 51.0,
+  "fiber_g": 2.0
+ },
+ {
+  "key": "mcd.spicy_nuggets20",
+  "chain": "mcdonalds",
+  "source_item": "spicy-chicken-mcnuggets-20-piece",
+  "source_id": "mcd_spicy-chicken-mcnuggets-20-piece",
+  "carbs_g": 56.0,
+  "fiber_g": 4.0
+ },
+ {
+  "key": "mcd.fries_small",
+  "chain": "mcdonalds",
+  "source_item": "small-french-fries",
+  "source_id": "mcd_small-french-fries",
+  "carbs_g": 31.0,
+  "fiber_g": 3.0
+ },
+ {
+  "key": "mcd.fries_medium",
+  "chain": "mcdonalds",
+  "source_item": "medium-french-fries",
+  "source_id": "mcd_medium-french-fries",
+  "carbs_g": 43.0,
+  "fiber_g": 4.0
+ },
+ {
+  "key": "mcd.fries_large",
+  "chain": "mcdonalds",
+  "source_item": "large-french-fries",
+  "source_id": "mcd_large-french-fries",
+  "carbs_g": 65.0,
+  "fiber_g": 6.0
+ },
+ {
+  "key": "mcd.diet_coke_large",
+  "chain": "mcdonalds",
+  "source_item": "diet-coke-large",
+  "source_id": "mcd_diet-coke-large",
+  "carbs_g": 1.0,
+  "fiber_g": null
+ },
+ {
+  "key": "mcd.tangy_bbq",
+  "chain": "mcdonalds",
+  "source_item": "tangy-barbeque-sauce",
+  "source_id": "mcd_tangy-barbeque-sauce",
+  "carbs_g": 11.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.qpc",
+  "chain": "mcdonalds",
+  "source_item": "quarter-pounder-with-cheese",
+  "source_id": "mcd_quarter-pounder-with-cheese",
+  "carbs_g": 42.0,
+  "fiber_g": 2.0
+ },
+ {
+  "key": "bk.bacon_double_cheeseburger",
+  "chain": "burger_king",
+  "source_item": "Bacon Double Cheeseburger",
+  "source_id": "bk_2022_11_pdf",
+  "carbs_g": 30.0,
+  "fiber_g": 1.0
+ },
+ {
+  "key": "bk.nuggets20",
+  "chain": "burger_king",
+  "source_item": "Chicken Nuggets- 20pc",
+  "source_id": "bk_2022_11_pdf",
+  "carbs_g": 60.0,
+  "fiber_g": 5.0
+ },
+ {
+  "key": "bk.fries_small",
+  "chain": "burger_king",
+  "source_item": "French Fries - small*",
+  "source_id": "bk_2022_11_pdf",
+  "carbs_g": 43.0,
+  "fiber_g": 3.0
+ },
+ {
+  "key": "bk.fries_large",
+  "chain": "burger_king",
+  "source_item": "French Fries - large*",
+  "source_id": "bk_2022_11_pdf",
+  "carbs_g": 64.0,
+  "fiber_g": 5.0
+ },
+ {
+  "key": "bk.bbq_sauce",
+  "chain": "burger_king",
+  "source_item": "Barbecue Dipping Sauce (1 oz)",
+  "source_id": "bk_2022_11_pdf",
+  "carbs_g": 12.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "bk.ranch_sauce",
+  "chain": "burger_king",
+  "source_item": "Ranch Dipping Sauce (1 oz)",
+  "source_id": "bk_2022_11_pdf",
+  "carbs_g": 1.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "bk.zesty_sauce",
+  "chain": "burger_king",
+  "source_item": "Zesty Onion Ring Dipping Sauce (1 oz)",
+  "source_id": "bk_2022_11_pdf",
+  "carbs_g": 3.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "bk.honey_mustard_sauce",
+  "chain": "burger_king",
+  "source_item": "Honey Mustard Dipping Sauce (1oz)",
+  "source_id": "bk_2022_11_pdf",
+  "carbs_g": 8.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "sonic.aa_smasher_triple",
+  "chain": "sonic",
+  "source_item": "ALL-AMERICAN SONIC SMASHER ™ (TRIPLE)",
+  "source_id": "sonic_2026_09_pdf",
+  "carbs_g": 33.0,
+  "fiber_g": 2.0
+ },
+ {
+  "key": "sonic.diet_cherry_limeade_rt44",
+  "chain": "sonic",
+  "source_item": "DIET CHERRY LIMEADE RT 44®",
+  "source_id": "sonic_2026_09_pdf",
+  "carbs_g": 4.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "sonic.diet_coke_rt44",
+  "chain": "sonic",
+  "source_item": "DIET COKE ® RT 44®",
+  "source_id": "sonic_2026_09_pdf",
+  "carbs_g": 0.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "sonic.cherry_addin_rt44_upper_bound",
+  "chain": "sonic",
+  "source_item": "CHERRY ADD-IN RT 44®",
+  "source_id": "sonic_2026_09_pdf",
+  "carbs_g": 12.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "sonic.bacon_addon",
+  "chain": "sonic",
+  "source_item": "BACON",
+  "source_id": "sonic_2026_09_pdf",
+  "carbs_g": 0.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "sonic.lime_addin_rt44",
+  "chain": "sonic",
+  "source_item": "LIME ADD-IN RT 44®",
+  "source_id": "sonic_2026_09_pdf",
+  "carbs_g": 2.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "cfa.spicy_chicken_sandwich",
+  "chain": "chick_fil_a",
+  "source_item": "Spicy Chicken Sandwich",
+  "source_id": "cfa_nutrition_allergens",
+  "carbs_g": 44.0,
+  "fiber_g": 1.0
+ },
+ {
+  "key": "cfa.mac_medium",
+  "chain": "chick_fil_a",
+  "source_item": "Medium Mac & Cheese",
+  "source_id": "cfa_nutrition_allergens",
+  "carbs_g": 28.0,
+  "fiber_g": 3.0
+ },
+ {
+  "key": "cfa.mac_small",
+  "chain": "chick_fil_a",
+  "source_item": "Small Mac & Cheese",
+  "source_id": "cfa_nutrition_allergens",
+  "carbs_g": 17.0,
+  "fiber_g": 2.0
+ },
+ {
+  "key": "cfa.chicken_waffles_spicy",
+  "chain": "chick_fil_a",
+  "source_item": "Chicken & Waffles Sandwich w/ Spicy Filet",
+  "source_id": "cfa_nutrition_allergens",
+  "carbs_g": 70.0,
+  "fiber_g": 6.0
+ },
+ {
+  "key": "cfa.classic_syrup",
+  "chain": "chick_fil_a",
+  "source_item": "Classic Syrup",
+  "source_id": "cfa_nutrition_allergens",
+  "carbs_g": 16.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "sbux.iced_latte_grande",
+  "chain": "starbucks",
+  "source_item": "Iced Caffè Latte Grande 16 fl oz (default milk)",
+  "source_id": "sbux_iced_caffe_latte",
+  "carbs_g": 13.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.low_fat_milk_jug",
+  "chain": "mcdonalds",
+  "source_item": "1-low-fat-milk-jug",
+  "source_id": "mcd_1-low-fat-milk-jug",
+  "carbs_g": 12.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.baked_hot_apple_pie",
+  "chain": "mcdonalds",
+  "source_item": "baked-hot-apple-pie",
+  "source_id": "mcd_baked-hot-apple-pie",
+  "carbs_g": 33.0,
+  "fiber_g": 1.0
+ },
+ {
+  "key": "mcd.blackberry_passionfruit_refresher_large",
+  "chain": "mcdonalds",
+  "source_item": "blackberry-passionfruit-refresher-large",
+  "source_id": "mcd_blackberry-passionfruit-refresher-large",
+  "carbs_g": 66.0,
+  "fiber_g": 1.0
+ },
+ {
+  "key": "mcd.blackberry_passionfruit_refresher_medium",
+  "chain": "mcdonalds",
+  "source_item": "blackberry-passionfruit-refresher-medium",
+  "source_id": "mcd_blackberry-passionfruit-refresher-medium",
+  "carbs_g": 54.0,
+  "fiber_g": 1.0
+ },
+ {
+  "key": "mcd.blackberry_passionfruit_refresher_small",
+  "chain": "mcdonalds",
+  "source_item": "blackberry-passionfruit-refresher-small",
+  "source_id": "mcd_blackberry-passionfruit-refresher-small",
+  "carbs_g": 40.0,
+  "fiber_g": 1.0
+ },
+ {
+  "key": "mcd.cappuccino_large",
+  "chain": "mcdonalds",
+  "source_item": "cappuccino-large",
+  "source_id": "mcd_cappuccino-large",
+  "carbs_g": 18.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.cappuccino_medium",
+  "chain": "mcdonalds",
+  "source_item": "cappuccino-medium",
+  "source_id": "mcd_cappuccino-medium",
+  "carbs_g": 14.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.cappuccino_small",
+  "chain": "mcdonalds",
+  "source_item": "cappuccino-small",
+  "source_id": "mcd_cappuccino-small",
+  "carbs_g": 10.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.caramel_cappuccino_large",
+  "chain": "mcdonalds",
+  "source_item": "caramel-cappuccino-large",
+  "source_id": "mcd_caramel-cappuccino-large",
+  "carbs_g": 55.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.caramel_cappuccino_medium",
+  "chain": "mcdonalds",
+  "source_item": "caramel-cappuccino-medium",
+  "source_id": "mcd_caramel-cappuccino-medium",
+  "carbs_g": 44.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.caramel_cappuccino_small",
+  "chain": "mcdonalds",
+  "source_item": "caramel-cappuccino-small",
+  "source_id": "mcd_caramel-cappuccino-small",
+  "carbs_g": 35.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.caramel_macchiato_large",
+  "chain": "mcdonalds",
+  "source_item": "caramel-macchiato-large",
+  "source_id": "mcd_caramel-macchiato-large",
+  "carbs_g": 62.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.caramel_macchiato_medium",
+  "chain": "mcdonalds",
+  "source_item": "caramel-macchiato-medium",
+  "source_id": "mcd_caramel-macchiato-medium",
+  "carbs_g": 51.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.caramel_macchiato_small",
+  "chain": "mcdonalds",
+  "source_item": "caramel-macchiato-small",
+  "source_id": "mcd_caramel-macchiato-small",
+  "carbs_g": 41.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.chocolate_chip_cookie",
+  "chain": "mcdonalds",
+  "source_item": "chocolate-chip-cookie",
+  "source_id": "mcd_chocolate-chip-cookie",
+  "carbs_g": 22.0,
+  "fiber_g": 1.0
+ },
+ {
+  "key": "mcd.chocolate_shake_large",
+  "chain": "mcdonalds",
+  "source_item": "chocolate-shake-large",
+  "source_id": "mcd_chocolate-shake-large",
+  "carbs_g": 134.0,
+  "fiber_g": 1.0
+ },
+ {
+  "key": "mcd.chocolate_shake_medium",
+  "chain": "mcdonalds",
+  "source_item": "chocolate-shake-medium",
+  "source_id": "mcd_chocolate-shake-medium",
+  "carbs_g": 107.0,
+  "fiber_g": 1.0
+ },
+ {
+  "key": "mcd.chocolate_shake_small",
+  "chain": "mcdonalds",
+  "source_item": "chocolate-shake-small",
+  "source_id": "mcd_chocolate-shake-small",
+  "carbs_g": 85.0,
+  "fiber_g": null
+ },
+ {
+  "key": "mcd.coca_cola_large",
+  "chain": "mcdonalds",
+  "source_item": "coca-cola-large",
+  "source_id": "mcd_coca-cola-large",
+  "carbs_g": 100.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.coca_cola_medium",
+  "chain": "mcdonalds",
+  "source_item": "coca-cola-medium",
+  "source_id": "mcd_coca-cola-medium",
+  "carbs_g": 70.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.coca_cola_small",
+  "chain": "mcdonalds",
+  "source_item": "coca-cola-small",
+  "source_id": "mcd_coca-cola-small",
+  "carbs_g": 53.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.coca_cola_zero_sugar_large",
+  "chain": "mcdonalds",
+  "source_item": "coca-cola-zero-sugar-large",
+  "source_id": "mcd_coca-cola-zero-sugar-large",
+  "carbs_g": 0.0,
+  "fiber_g": null
+ },
+ {
+  "key": "mcd.coca_cola_zero_sugar_medium",
+  "chain": "mcdonalds",
+  "source_item": "coca-cola-zero-sugar-medium",
+  "source_id": "mcd_coca-cola-zero-sugar-medium",
+  "carbs_g": 0.0,
+  "fiber_g": null
+ },
+ {
+  "key": "mcd.coca_cola_zero_sugar_small",
+  "chain": "mcdonalds",
+  "source_item": "coca-cola-zero-sugar-small",
+  "source_id": "mcd_coca-cola-zero-sugar-small",
+  "carbs_g": 0.0,
+  "fiber_g": null
+ },
+ {
+  "key": "mcd.coffee_decaf_large",
+  "chain": "mcdonalds",
+  "source_item": "coffee-decaf-large",
+  "source_id": "mcd_coffee-decaf-large",
+  "carbs_g": 2.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.coffee_decaf_medium",
+  "chain": "mcdonalds",
+  "source_item": "coffee-decaf-medium",
+  "source_id": "mcd_coffee-decaf-medium",
+  "carbs_g": 2.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.coffee_decaf_small",
+  "chain": "mcdonalds",
+  "source_item": "coffee-decaf-small",
+  "source_id": "mcd_coffee-decaf-small",
+  "carbs_g": 1.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.coffee_large",
+  "chain": "mcdonalds",
+  "source_item": "coffee-large",
+  "source_id": "mcd_coffee-large",
+  "carbs_g": 2.0,
+  "fiber_g": null
+ },
+ {
+  "key": "mcd.coffee_medium",
+  "chain": "mcdonalds",
+  "source_item": "coffee-medium",
+  "source_id": "mcd_coffee-medium",
+  "carbs_g": 1.0,
+  "fiber_g": null
+ },
+ {
+  "key": "mcd.coffee_small",
+  "chain": "mcdonalds",
+  "source_item": "coffee-small",
+  "source_id": "mcd_coffee-small",
+  "carbs_g": 1.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.cookie_butter_frappe_large",
+  "chain": "mcdonalds",
+  "source_item": "cookie-butter-frappe-large",
+  "source_id": "mcd_cookie-butter-frappe-large",
+  "carbs_g": 134.0,
+  "fiber_g": 2.0
+ },
+ {
+  "key": "mcd.cookie_butter_frappe_medium",
+  "chain": "mcdonalds",
+  "source_item": "cookie-butter-frappe-medium",
+  "source_id": "mcd_cookie-butter-frappe-medium",
+  "carbs_g": 97.0,
+  "fiber_g": 1.0
+ },
+ {
+  "key": "mcd.cookie_butter_frappe_small",
+  "chain": "mcdonalds",
+  "source_item": "cookie-butter-frappe-small",
+  "source_id": "mcd_cookie-butter-frappe-small",
+  "carbs_g": 80.0,
+  "fiber_g": 1.0
+ },
+ {
+  "key": "mcd.cookie_butter_iced_coffee_large",
+  "chain": "mcdonalds",
+  "source_item": "cookie-butter-iced-coffee-large",
+  "source_id": "mcd_cookie-butter-iced-coffee-large",
+  "carbs_g": 48.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.cookie_butter_iced_coffee_medium",
+  "chain": "mcdonalds",
+  "source_item": "cookie-butter-iced-coffee-medium",
+  "source_id": "mcd_cookie-butter-iced-coffee-medium",
+  "carbs_g": 40.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.cookie_butter_iced_coffee_small",
+  "chain": "mcdonalds",
+  "source_item": "cookie-butter-iced-coffee-small",
+  "source_id": "mcd_cookie-butter-iced-coffee-small",
+  "carbs_g": 32.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.cookie_butter_iced_latte_large",
+  "chain": "mcdonalds",
+  "source_item": "cookie-butter-iced-latte-large",
+  "source_id": "mcd_cookie-butter-iced-latte-large",
+  "carbs_g": 69.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.cookie_butter_iced_latte_medium",
+  "chain": "mcdonalds",
+  "source_item": "cookie-butter-iced-latte-medium",
+  "source_id": "mcd_cookie-butter-iced-latte-medium",
+  "carbs_g": 51.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.cookie_butter_iced_latte_small",
+  "chain": "mcdonalds",
+  "source_item": "cookie-butter-iced-latte-small",
+  "source_id": "mcd_cookie-butter-iced-latte-small",
+  "carbs_g": 41.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.cookie_butter_latte_large",
+  "chain": "mcdonalds",
+  "source_item": "cookie-butter-latte-large",
+  "source_id": "mcd_cookie-butter-latte-large",
+  "carbs_g": 69.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.cookie_butter_latte_medium",
+  "chain": "mcdonalds",
+  "source_item": "cookie-butter-latte-medium",
+  "source_id": "mcd_cookie-butter-latte-medium",
+  "carbs_g": 58.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.cookie_butter_latte_small",
+  "chain": "mcdonalds",
+  "source_item": "cookie-butter-latte-small",
+  "source_id": "mcd_cookie-butter-latte-small",
+  "carbs_g": 48.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.dasani_water",
+  "chain": "mcdonalds",
+  "source_item": "dasani-water",
+  "source_id": "mcd_dasani-water",
+  "carbs_g": 0.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.diet_coke_medium",
+  "chain": "mcdonalds",
+  "source_item": "diet-coke-medium",
+  "source_id": "mcd_diet-coke-medium",
+  "carbs_g": 0.0,
+  "fiber_g": null
+ },
+ {
+  "key": "mcd.diet_coke_small",
+  "chain": "mcdonalds",
+  "source_item": "diet-coke-small",
+  "source_id": "mcd_diet-coke-small",
+  "carbs_g": 0.0,
+  "fiber_g": null
+ },
+ {
+  "key": "mcd.dirty_dr_pepper_large",
+  "chain": "mcdonalds",
+  "source_item": "dirty-dr-pepper-large",
+  "source_id": "mcd_dirty-dr-pepper-large",
+  "carbs_g": 92.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.dirty_dr_pepper_medium",
+  "chain": "mcdonalds",
+  "source_item": "dirty-dr-pepper-medium",
+  "source_id": "mcd_dirty-dr-pepper-medium",
+  "carbs_g": 70.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.dirty_dr_pepper_small",
+  "chain": "mcdonalds",
+  "source_item": "dirty-dr-pepper-small",
+  "source_id": "mcd_dirty-dr-pepper-small",
+  "carbs_g": 51.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.dr_pepper_large",
+  "chain": "mcdonalds",
+  "source_item": "dr-pepper-large",
+  "source_id": "mcd_dr-pepper-large",
+  "carbs_g": 98.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.dr_pepper_medium",
+  "chain": "mcdonalds",
+  "source_item": "dr-pepper-medium",
+  "source_id": "mcd_dr-pepper-medium",
+  "carbs_g": 68.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.dr_pepper_small",
+  "chain": "mcdonalds",
+  "source_item": "dr-pepper-small",
+  "source_id": "mcd_dr-pepper-small",
+  "carbs_g": 52.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.espresso_americano_coffee_large",
+  "chain": "mcdonalds",
+  "source_item": "espresso-americano-coffee-large",
+  "source_id": "mcd_espresso-americano-coffee-large",
+  "carbs_g": 1.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.espresso_americano_coffee_medium",
+  "chain": "mcdonalds",
+  "source_item": "espresso-americano-coffee-medium",
+  "source_id": "mcd_espresso-americano-coffee-medium",
+  "carbs_g": 1.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.espresso_americano_coffee_small",
+  "chain": "mcdonalds",
+  "source_item": "espresso-americano-coffee-small",
+  "source_id": "mcd_espresso-americano-coffee-small",
+  "carbs_g": 1.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.frappe_caramel_large",
+  "chain": "mcdonalds",
+  "source_item": "frappe-caramel-large",
+  "source_id": "mcd_frappe-caramel-large",
+  "carbs_g": 94.0,
+  "fiber_g": 1.0
+ },
+ {
+  "key": "mcd.frappe_caramel_medium",
+  "chain": "mcdonalds",
+  "source_item": "frappe-caramel-medium",
+  "source_id": "mcd_frappe-caramel-medium",
+  "carbs_g": 70.0,
+  "fiber_g": 1.0
+ },
+ {
+  "key": "mcd.frappe_caramel_small",
+  "chain": "mcdonalds",
+  "source_item": "frappe-caramel-small",
+  "source_id": "mcd_frappe-caramel-small",
+  "carbs_g": 60.0,
+  "fiber_g": 1.0
+ },
+ {
+  "key": "mcd.frappe_mocha_large",
+  "chain": "mcdonalds",
+  "source_item": "frappe-mocha-large",
+  "source_id": "mcd_frappe-mocha-large",
+  "carbs_g": 97.0,
+  "fiber_g": 1.0
+ },
+ {
+  "key": "mcd.frappe_mocha_medium",
+  "chain": "mcdonalds",
+  "source_item": "frappe-mocha-medium",
+  "source_id": "mcd_frappe-mocha-medium",
+  "carbs_g": 72.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.frappe_mocha_small",
+  "chain": "mcdonalds",
+  "source_item": "frappe-mocha-small",
+  "source_id": "mcd_frappe-mocha-small",
+  "carbs_g": 61.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.french_vanilla_cappuccino_large",
+  "chain": "mcdonalds",
+  "source_item": "french-vanilla-cappuccino-large",
+  "source_id": "mcd_french-vanilla-cappuccino-large",
+  "carbs_g": 58.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.french_vanilla_cappuccino_medium",
+  "chain": "mcdonalds",
+  "source_item": "french-vanilla-cappuccino-medium",
+  "source_id": "mcd_french-vanilla-cappuccino-medium",
+  "carbs_g": 47.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.french_vanilla_cappuccino_small",
+  "chain": "mcdonalds",
+  "source_item": "french-vanilla-cappuccino-small",
+  "source_id": "mcd_french-vanilla-cappuccino-small",
+  "carbs_g": 37.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.frosted_cranberry_splash_large",
+  "chain": "mcdonalds",
+  "source_item": "frosted-cranberry-splash-large",
+  "source_id": "mcd_frosted-cranberry-splash-large",
+  "carbs_g": 88.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.frosted_cranberry_splash_medium",
+  "chain": "mcdonalds",
+  "source_item": "frosted-cranberry-splash-medium",
+  "source_id": "mcd_frosted-cranberry-splash-medium",
+  "carbs_g": 67.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.frosted_cranberry_splash_small",
+  "chain": "mcdonalds",
+  "source_item": "frosted-cranberry-splash-small",
+  "source_id": "mcd_frosted-cranberry-splash-small",
+  "carbs_g": 51.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.frozen_coke_large",
+  "chain": "mcdonalds",
+  "source_item": "frozen-coke-large",
+  "source_id": "mcd_frozen-coke-large",
+  "carbs_g": 43.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.frozen_coke_medium",
+  "chain": "mcdonalds",
+  "source_item": "frozen-coke-medium",
+  "source_id": "mcd_frozen-coke-medium",
+  "carbs_g": 31.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.frozen_coke_small",
+  "chain": "mcdonalds",
+  "source_item": "frozen-coke-small",
+  "source_id": "mcd_frozen-coke-small",
+  "carbs_g": 24.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.frozen_fanta_blue_raspberry_large",
+  "chain": "mcdonalds",
+  "source_item": "frozen-fanta-blue-raspberry-large",
+  "source_id": "mcd_frozen-fanta-blue-raspberry-large",
+  "carbs_g": 42.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.frozen_fanta_blue_raspberry_medium",
+  "chain": "mcdonalds",
+  "source_item": "frozen-fanta-blue-raspberry-medium",
+  "source_id": "mcd_frozen-fanta-blue-raspberry-medium",
+  "carbs_g": 31.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.frozen_fanta_blue_raspberry_small",
+  "chain": "mcdonalds",
+  "source_item": "frozen-fanta-blue-raspberry-small",
+  "source_id": "mcd_frozen-fanta-blue-raspberry-small",
+  "carbs_g": 23.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.frozen_hawaiian_punch_large",
+  "chain": "mcdonalds",
+  "source_item": "frozen-hawaiian-punch-large",
+  "source_id": "mcd_frozen-hawaiian-punch-large",
+  "carbs_g": 28.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.frozen_hawaiian_punch_medium",
+  "chain": "mcdonalds",
+  "source_item": "frozen-hawaiian-punch-medium",
+  "source_id": "mcd_frozen-hawaiian-punch-medium",
+  "carbs_g": 20.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.frozen_hawaiian_punch_small",
+  "chain": "mcdonalds",
+  "source_item": "frozen-hawaiian-punch-small",
+  "source_id": "mcd_frozen-hawaiian-punch-small",
+  "carbs_g": 15.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.hi_c_orange_lavaburst_large",
+  "chain": "mcdonalds",
+  "source_item": "hi-c-orange-lavaburst-large",
+  "source_id": "mcd_hi-c-orange-lavaburst-large",
+  "carbs_g": 104.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.hi_c_orange_lavaburst_medium",
+  "chain": "mcdonalds",
+  "source_item": "hi-c-orange-lavaburst-medium",
+  "source_id": "mcd_hi-c-orange-lavaburst-medium",
+  "carbs_g": 73.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.hi_c_orange_lavaburst_small",
+  "chain": "mcdonalds",
+  "source_item": "hi-c-orange-lavaburst-small",
+  "source_id": "mcd_hi-c-orange-lavaburst-small",
+  "carbs_g": 56.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.honest_kids_appley_ever_after_6_fl_oz_drink_box",
+  "chain": "mcdonalds",
+  "source_item": "honest-kids-appley-ever-after-6-fl-oz-drink-box",
+  "source_id": "mcd_honest-kids-appley-ever-after-6-fl-oz-drink-box",
+  "carbs_g": 8.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.hot_caramel_sundae",
+  "chain": "mcdonalds",
+  "source_item": "hot-caramel-sundae",
+  "source_id": "mcd_hot-caramel-sundae",
+  "carbs_g": 58.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.hot_chocolate_large",
+  "chain": "mcdonalds",
+  "source_item": "hot-chocolate-large",
+  "source_id": "mcd_hot-chocolate-large",
+  "carbs_g": 73.0,
+  "fiber_g": null
+ },
+ {
+  "key": "mcd.hot_chocolate_medium",
+  "chain": "mcdonalds",
+  "source_item": "hot-chocolate-medium",
+  "source_id": "mcd_hot-chocolate-medium",
+  "carbs_g": 62.0,
+  "fiber_g": 1.0
+ },
+ {
+  "key": "mcd.hot_chocolate_small",
+  "chain": "mcdonalds",
+  "source_item": "hot-chocolate-small",
+  "source_id": "mcd_hot-chocolate-small",
+  "carbs_g": 51.0,
+  "fiber_g": 1.0
+ },
+ {
+  "key": "mcd.hot_fudge_sundae",
+  "chain": "mcdonalds",
+  "source_item": "hot-fudge-sundae",
+  "source_id": "mcd_hot-fudge-sundae",
+  "carbs_g": 51.0,
+  "fiber_g": 2.0
+ },
+ {
+  "key": "mcd.hot_tea_large",
+  "chain": "mcdonalds",
+  "source_item": "hot-tea-large",
+  "source_id": "mcd_hot-tea-large",
+  "carbs_g": 0.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.hot_tea_medium",
+  "chain": "mcdonalds",
+  "source_item": "hot-tea-medium",
+  "source_id": "mcd_hot-tea-medium",
+  "carbs_g": 0.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.hot_tea_small",
+  "chain": "mcdonalds",
+  "source_item": "hot-tea-small",
+  "source_id": "mcd_hot-tea-small",
+  "carbs_g": 0.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.iced_caramel_latte_large",
+  "chain": "mcdonalds",
+  "source_item": "iced-caramel-latte-large",
+  "source_id": "mcd_iced-caramel-latte-large",
+  "carbs_g": 54.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.iced_caramel_latte_medium",
+  "chain": "mcdonalds",
+  "source_item": "iced-caramel-latte-medium",
+  "source_id": "mcd_iced-caramel-latte-medium",
+  "carbs_g": 36.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.iced_caramel_latte_small",
+  "chain": "mcdonalds",
+  "source_item": "iced-caramel-latte-small",
+  "source_id": "mcd_iced-caramel-latte-small",
+  "carbs_g": 28.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.iced_caramel_macchiato_large",
+  "chain": "mcdonalds",
+  "source_item": "iced-caramel-macchiato-large",
+  "source_id": "mcd_iced-caramel-macchiato-large",
+  "carbs_g": 59.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.iced_caramel_macchiato_medium",
+  "chain": "mcdonalds",
+  "source_item": "iced-caramel-macchiato-medium",
+  "source_id": "mcd_iced-caramel-macchiato-medium",
+  "carbs_g": 41.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.iced_caramel_macchiato_small",
+  "chain": "mcdonalds",
+  "source_item": "iced-caramel-macchiato-small",
+  "source_id": "mcd_iced-caramel-macchiato-small",
+  "carbs_g": 33.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.iced_coffee_black_large",
+  "chain": "mcdonalds",
+  "source_item": "iced-coffee-black-large",
+  "source_id": "mcd_iced-coffee-black-large",
+  "carbs_g": 2.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.iced_coffee_black_medium",
+  "chain": "mcdonalds",
+  "source_item": "iced-coffee-black-medium",
+  "source_id": "mcd_iced-coffee-black-medium",
+  "carbs_g": 1.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.iced_coffee_black_small",
+  "chain": "mcdonalds",
+  "source_item": "iced-coffee-black-small",
+  "source_id": "mcd_iced-coffee-black-small",
+  "carbs_g": 1.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.iced_coffee_caramel_large",
+  "chain": "mcdonalds",
+  "source_item": "iced-coffee-caramel-large",
+  "source_id": "mcd_iced-coffee-caramel-large",
+  "carbs_g": 46.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.iced_coffee_caramel_medium",
+  "chain": "mcdonalds",
+  "source_item": "iced-coffee-caramel-medium",
+  "source_id": "mcd_iced-coffee-caramel-medium",
+  "carbs_g": 31.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.iced_coffee_caramel_small",
+  "chain": "mcdonalds",
+  "source_item": "iced-coffee-caramel-small",
+  "source_id": "mcd_iced-coffee-caramel-small",
+  "carbs_g": 23.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.iced_coffee_french_vanilla_large",
+  "chain": "mcdonalds",
+  "source_item": "iced-coffee-french-vanilla-large",
+  "source_id": "mcd_iced-coffee-french-vanilla-large",
+  "carbs_g": 49.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.iced_coffee_french_vanilla_medium",
+  "chain": "mcdonalds",
+  "source_item": "iced-coffee-french-vanilla-medium",
+  "source_id": "mcd_iced-coffee-french-vanilla-medium",
+  "carbs_g": 33.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.iced_coffee_french_vanilla_small",
+  "chain": "mcdonalds",
+  "source_item": "iced-coffee-french-vanilla-small",
+  "source_id": "mcd_iced-coffee-french-vanilla-small",
+  "carbs_g": 25.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.iced_coffee_large",
+  "chain": "mcdonalds",
+  "source_item": "iced-coffee-large",
+  "source_id": "mcd_iced-coffee-large",
+  "carbs_g": 47.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.iced_coffee_medium",
+  "chain": "mcdonalds",
+  "source_item": "iced-coffee-medium",
+  "source_id": "mcd_iced-coffee-medium",
+  "carbs_g": 32.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.iced_coffee_small",
+  "chain": "mcdonalds",
+  "source_item": "iced-coffee-small",
+  "source_id": "mcd_iced-coffee-small",
+  "carbs_g": 25.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.iced_latte_large",
+  "chain": "mcdonalds",
+  "source_item": "iced-latte-large",
+  "source_id": "mcd_iced-latte-large",
+  "carbs_g": 15.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.iced_latte_medium",
+  "chain": "mcdonalds",
+  "source_item": "iced-latte-medium",
+  "source_id": "mcd_iced-latte-medium",
+  "carbs_g": 11.0,
+  "fiber_g": null
+ },
+ {
+  "key": "mcd.iced_latte_small",
+  "chain": "mcdonalds",
+  "source_item": "iced-latte-small",
+  "source_id": "mcd_iced-latte-small",
+  "carbs_g": 8.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.iced_mocha_large",
+  "chain": "mcdonalds",
+  "source_item": "iced-mocha-large",
+  "source_id": "mcd_iced-mocha-large",
+  "carbs_g": 67.0,
+  "fiber_g": 1.0
+ },
+ {
+  "key": "mcd.iced_mocha_medium",
+  "chain": "mcdonalds",
+  "source_item": "iced-mocha-medium",
+  "source_id": "mcd_iced-mocha-medium",
+  "carbs_g": 47.0,
+  "fiber_g": 1.0
+ },
+ {
+  "key": "mcd.iced_mocha_small",
+  "chain": "mcdonalds",
+  "source_item": "iced-mocha-small",
+  "source_id": "mcd_iced-mocha-small",
+  "carbs_g": 39.0,
+  "fiber_g": 1.0
+ },
+ {
+  "key": "mcd.iced_tea_large",
+  "chain": "mcdonalds",
+  "source_item": "iced-tea-large",
+  "source_id": "mcd_iced-tea-large",
+  "carbs_g": 0.0,
+  "fiber_g": null
+ },
+ {
+  "key": "mcd.iced_tea_medium",
+  "chain": "mcdonalds",
+  "source_item": "iced-tea-medium",
+  "source_id": "mcd_iced-tea-medium",
+  "carbs_g": 0.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.iced_tea_small",
+  "chain": "mcdonalds",
+  "source_item": "iced-tea-small",
+  "source_id": "mcd_iced-tea-small",
+  "carbs_g": 0.0,
+  "fiber_g": null
+ },
+ {
+  "key": "mcd.latte_caramel_large",
+  "chain": "mcdonalds",
+  "source_item": "latte-caramel-large",
+  "source_id": "mcd_latte-caramel-large",
+  "carbs_g": 60.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.latte_caramel_medium",
+  "chain": "mcdonalds",
+  "source_item": "latte-caramel-medium",
+  "source_id": "mcd_latte-caramel-medium",
+  "carbs_g": 49.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.latte_caramel_small",
+  "chain": "mcdonalds",
+  "source_item": "latte-caramel-small",
+  "source_id": "mcd_latte-caramel-small",
+  "carbs_g": 39.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.latte_french_vanilla_large",
+  "chain": "mcdonalds",
+  "source_item": "latte-french-vanilla-large",
+  "source_id": "mcd_latte-french-vanilla-large",
+  "carbs_g": 63.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.latte_french_vanilla_medium",
+  "chain": "mcdonalds",
+  "source_item": "latte-french-vanilla-medium",
+  "source_id": "mcd_latte-french-vanilla-medium",
+  "carbs_g": 52.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.latte_french_vanilla_small",
+  "chain": "mcdonalds",
+  "source_item": "latte-french-vanilla-small",
+  "source_id": "mcd_latte-french-vanilla-small",
+  "carbs_g": 41.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.latte_large",
+  "chain": "mcdonalds",
+  "source_item": "latte-large",
+  "source_id": "mcd_latte-large",
+  "carbs_g": 22.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.latte_medium",
+  "chain": "mcdonalds",
+  "source_item": "latte-medium",
+  "source_id": "mcd_latte-medium",
+  "carbs_g": 17.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.latte_small",
+  "chain": "mcdonalds",
+  "source_item": "latte-small",
+  "source_id": "mcd_latte-small",
+  "carbs_g": 13.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.lemonade_large",
+  "chain": "mcdonalds",
+  "source_item": "lemonade-large",
+  "source_id": "mcd_lemonade-large",
+  "carbs_g": 68.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.lemonade_medium",
+  "chain": "mcdonalds",
+  "source_item": "lemonade-medium",
+  "source_id": "mcd_lemonade-medium",
+  "carbs_g": 48.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.lemonade_small",
+  "chain": "mcdonalds",
+  "source_item": "lemonade-small",
+  "source_id": "mcd_lemonade-small",
+  "carbs_g": 31.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.mango_pineapple_refresher_large",
+  "chain": "mcdonalds",
+  "source_item": "mango-pineapple-refresher-large",
+  "source_id": "mcd_mango-pineapple-refresher-large",
+  "carbs_g": 77.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.mango_pineapple_refresher_medium",
+  "chain": "mcdonalds",
+  "source_item": "mango-pineapple-refresher-medium",
+  "source_id": "mcd_mango-pineapple-refresher-medium",
+  "carbs_g": 58.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.mango_pineapple_refresher_small",
+  "chain": "mcdonalds",
+  "source_item": "mango-pineapple-refresher-small",
+  "source_id": "mcd_mango-pineapple-refresher-small",
+  "carbs_g": 43.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.mango_pineapple_smoothie_large",
+  "chain": "mcdonalds",
+  "source_item": "mango-pineapple-smoothie-large",
+  "source_id": "mcd_mango-pineapple-smoothie-large",
+  "carbs_g": 78.0,
+  "fiber_g": 2.0
+ },
+ {
+  "key": "mcd.mango_pineapple_smoothie_medium",
+  "chain": "mcdonalds",
+  "source_item": "mango-pineapple-smoothie-medium",
+  "source_id": "mcd_mango-pineapple-smoothie-medium",
+  "carbs_g": 57.0,
+  "fiber_g": 1.0
+ },
+ {
+  "key": "mcd.mango_pineapple_smoothie_small",
+  "chain": "mcdonalds",
+  "source_item": "mango-pineapple-smoothie-small",
+  "source_id": "mcd_mango-pineapple-smoothie-small",
+  "carbs_g": 45.0,
+  "fiber_g": 1.0
+ },
+ {
+  "key": "mcd.mcflurry_with_oreo_cookies",
+  "chain": "mcdonalds",
+  "source_item": "mcflurry-with-oreo-cookies",
+  "source_id": "mcd_mcflurry-with-oreo-cookies",
+  "carbs_g": 64.0,
+  "fiber_g": 1.0
+ },
+ {
+  "key": "mcd.minute_maid_orange_juice_medium_201248",
+  "chain": "mcdonalds",
+  "source_item": "minute-maid-orange-juice-medium-201248",
+  "source_id": "mcd_minute-maid-orange-juice-medium-201248",
+  "carbs_g": 45.0,
+  "fiber_g": 1.0
+ },
+ {
+  "key": "mcd.mm_candy_mcflurry",
+  "chain": "mcdonalds",
+  "source_item": "mm-candy-mcflurry",
+  "source_id": "mcd_mm-candy-mcflurry",
+  "carbs_g": 85.0,
+  "fiber_g": 2.0
+ },
+ {
+  "key": "mcd.mocha_latte_large",
+  "chain": "mcdonalds",
+  "source_item": "mocha-latte-large",
+  "source_id": "mcd_mocha-latte-large",
+  "carbs_g": 68.0,
+  "fiber_g": 1.0
+ },
+ {
+  "key": "mcd.mocha_latte_medium",
+  "chain": "mcdonalds",
+  "source_item": "mocha-latte-medium",
+  "source_id": "mcd_mocha-latte-medium",
+  "carbs_g": 56.0,
+  "fiber_g": 1.0
+ },
+ {
+  "key": "mcd.mocha_latte_small",
+  "chain": "mcdonalds",
+  "source_item": "mocha-latte-small",
+  "source_id": "mcd_mocha-latte-small",
+  "carbs_g": 45.0,
+  "fiber_g": 1.0
+ },
+ {
+  "key": "mcd.orange_dream_large",
+  "chain": "mcdonalds",
+  "source_item": "orange-dream-large",
+  "source_id": "mcd_orange-dream-large",
+  "carbs_g": 96.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.orange_dream_medium",
+  "chain": "mcdonalds",
+  "source_item": "orange-dream-medium",
+  "source_id": "mcd_orange-dream-medium",
+  "carbs_g": 72.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.orange_dream_small",
+  "chain": "mcdonalds",
+  "source_item": "orange-dream-small",
+  "source_id": "mcd_orange-dream-small",
+  "carbs_g": 53.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.orange_dream_with_fanta_large",
+  "chain": "mcdonalds",
+  "source_item": "orange-dream-with-fanta-large",
+  "source_id": "mcd_orange-dream-with-fanta-large",
+  "carbs_g": 93.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.orange_dream_with_fanta_medium",
+  "chain": "mcdonalds",
+  "source_item": "orange-dream-with-fanta-medium",
+  "source_id": "mcd_orange-dream-with-fanta-medium",
+  "carbs_g": 70.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.orange_dream_with_fanta_small",
+  "chain": "mcdonalds",
+  "source_item": "orange-dream-with-fanta-small",
+  "source_id": "mcd_orange-dream-with-fanta-small",
+  "carbs_g": 51.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.red_bull_dragonberry_energizer",
+  "chain": "mcdonalds",
+  "source_item": "red-bull-dragonberry-energizer",
+  "source_id": "mcd_red-bull-dragonberry-energizer",
+  "carbs_g": 50.0,
+  "fiber_g": 1.0
+ },
+ {
+  "key": "mcd.red_bull_frosted_cranberry_energizer",
+  "chain": "mcdonalds",
+  "source_item": "red-bull-frosted-cranberry-energizer",
+  "source_id": "mcd_red-bull-frosted-cranberry-energizer",
+  "carbs_g": 56.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.red_bull_zero_frosted_cranberry_energizer",
+  "chain": "mcdonalds",
+  "source_item": "red-bull-zero-frosted-cranberry-energizer",
+  "source_id": "mcd_red-bull-zero-frosted-cranberry-energizer",
+  "carbs_g": 34.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.reduced_sugar_low_fat_chocolate_milk_jug",
+  "chain": "mcdonalds",
+  "source_item": "reduced-sugar-low-fat-chocolate-milk-jug",
+  "source_id": "mcd_reduced-sugar-low-fat-chocolate-milk-jug",
+  "carbs_g": 18.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.reduced_sugar_red_bull_dragonberry_energizer",
+  "chain": "mcdonalds",
+  "source_item": "reduced-sugar-red-bull-dragonberry-energizer",
+  "source_id": "mcd_reduced-sugar-red-bull-dragonberry-energizer",
+  "carbs_g": 29.0,
+  "fiber_g": 1.0
+ },
+ {
+  "key": "mcd.reduced_sugar_vanilla_swirl_with_diet_coke_large",
+  "chain": "mcdonalds",
+  "source_item": "reduced-sugar-vanilla-swirl-with-diet-coke-large",
+  "source_id": "mcd_reduced-sugar-vanilla-swirl-with-diet-coke-large",
+  "carbs_g": 39.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.reduced_sugar_vanilla_swirl_with_diet_coke_medium",
+  "chain": "mcdonalds",
+  "source_item": "reduced-sugar-vanilla-swirl-with-diet-coke-medium",
+  "source_id": "mcd_reduced-sugar-vanilla-swirl-with-diet-coke-medium",
+  "carbs_g": 32.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.reduced_sugar_vanilla_swirl_with_diet_coke_small",
+  "chain": "mcdonalds",
+  "source_item": "reduced-sugar-vanilla-swirl-with-diet-coke-small",
+  "source_id": "mcd_reduced-sugar-vanilla-swirl-with-diet-coke-small",
+  "carbs_g": 25.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.sprite_berry_blast_large",
+  "chain": "mcdonalds",
+  "source_item": "sprite-berry-blast-large",
+  "source_id": "mcd_sprite-berry-blast-large",
+  "carbs_g": 85.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.sprite_berry_blast_medium",
+  "chain": "mcdonalds",
+  "source_item": "sprite-berry-blast-medium",
+  "source_id": "mcd_sprite-berry-blast-medium",
+  "carbs_g": 64.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.sprite_berry_blast_small",
+  "chain": "mcdonalds",
+  "source_item": "sprite-berry-blast-small",
+  "source_id": "mcd_sprite-berry-blast-small",
+  "carbs_g": 47.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.sprite_large",
+  "chain": "mcdonalds",
+  "source_item": "sprite-large",
+  "source_id": "mcd_sprite-large",
+  "carbs_g": 91.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.sprite_medium",
+  "chain": "mcdonalds",
+  "source_item": "sprite-medium",
+  "source_id": "mcd_sprite-medium",
+  "carbs_g": 64.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.sprite_small",
+  "chain": "mcdonalds",
+  "source_item": "sprite-small",
+  "source_id": "mcd_sprite-small",
+  "carbs_g": 49.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.strawberry_banana_smoothie_large",
+  "chain": "mcdonalds",
+  "source_item": "strawberry-banana-smoothie-large",
+  "source_id": "mcd_strawberry-banana-smoothie-large",
+  "carbs_g": 76.0,
+  "fiber_g": null
+ },
+ {
+  "key": "mcd.strawberry_banana_smoothie_medium",
+  "chain": "mcdonalds",
+  "source_item": "strawberry-banana-smoothie-medium",
+  "source_id": "mcd_strawberry-banana-smoothie-medium",
+  "carbs_g": 55.0,
+  "fiber_g": 3.0
+ },
+ {
+  "key": "mcd.strawberry_banana_smoothie_small",
+  "chain": "mcdonalds",
+  "source_item": "strawberry-banana-smoothie-small",
+  "source_id": "mcd_strawberry-banana-smoothie-small",
+  "carbs_g": 44.0,
+  "fiber_g": 2.0
+ },
+ {
+  "key": "mcd.strawberry_shake_large",
+  "chain": "mcdonalds",
+  "source_item": "strawberry-shake-large",
+  "source_id": "mcd_strawberry-shake-large",
+  "carbs_g": 143.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.strawberry_shake_medium",
+  "chain": "mcdonalds",
+  "source_item": "strawberry-shake-medium",
+  "source_id": "mcd_strawberry-shake-medium",
+  "carbs_g": 99.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.strawberry_shake_small",
+  "chain": "mcdonalds",
+  "source_item": "strawberry-shake-small",
+  "source_id": "mcd_strawberry-shake-small",
+  "carbs_g": 77.0,
+  "fiber_g": null
+ },
+ {
+  "key": "mcd.strawberry_watermelon_refresher_large",
+  "chain": "mcdonalds",
+  "source_item": "strawberry-watermelon-refresher-large",
+  "source_id": "mcd_strawberry-watermelon-refresher-large",
+  "carbs_g": 62.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.strawberry_watermelon_refresher_medium",
+  "chain": "mcdonalds",
+  "source_item": "strawberry-watermelon-refresher-medium",
+  "source_id": "mcd_strawberry-watermelon-refresher-medium",
+  "carbs_g": 50.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.strawberry_watermelon_refresher_small",
+  "chain": "mcdonalds",
+  "source_item": "strawberry-watermelon-refresher-small",
+  "source_id": "mcd_strawberry-watermelon-refresher-small",
+  "carbs_g": 36.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.sweet_tea_large",
+  "chain": "mcdonalds",
+  "source_item": "sweet-tea-large",
+  "source_id": "mcd_sweet-tea-large",
+  "carbs_g": 70.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.sweet_tea_medium",
+  "chain": "mcdonalds",
+  "source_item": "sweet-tea-medium",
+  "source_id": "mcd_sweet-tea-medium",
+  "carbs_g": 50.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.sweet_tea_small",
+  "chain": "mcdonalds",
+  "source_item": "sweet-tea-small",
+  "source_id": "mcd_sweet-tea-small",
+  "carbs_g": 42.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.vanilla_cone",
+  "chain": "mcdonalds",
+  "source_item": "vanilla-cone",
+  "source_id": "mcd_vanilla-cone",
+  "carbs_g": 33.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.vanilla_shake_large",
+  "chain": "mcdonalds",
+  "source_item": "vanilla-shake-large",
+  "source_id": "mcd_vanilla-shake-large",
+  "carbs_g": 133.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.vanilla_shake_medium",
+  "chain": "mcdonalds",
+  "source_item": "vanilla-shake-medium",
+  "source_id": "mcd_vanilla-shake-medium",
+  "carbs_g": 97.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.vanilla_shake_small",
+  "chain": "mcdonalds",
+  "source_item": "vanilla-shake-small",
+  "source_id": "mcd_vanilla-shake-small",
+  "carbs_g": 80.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.vanilla_swirl_with_coke_large",
+  "chain": "mcdonalds",
+  "source_item": "vanilla-swirl-with-coke-large",
+  "source_id": "mcd_vanilla-swirl-with-coke-large",
+  "carbs_g": 95.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.vanilla_swirl_with_coke_medium",
+  "chain": "mcdonalds",
+  "source_item": "vanilla-swirl-with-coke-medium",
+  "source_id": "mcd_vanilla-swirl-with-coke-medium",
+  "carbs_g": 71.0,
+  "fiber_g": 0.0
+ },
+ {
+  "key": "mcd.vanilla_swirl_with_coke_small",
+  "chain": "mcdonalds",
+  "source_item": "vanilla-swirl-with-coke-small",
+  "source_id": "mcd_vanilla-swirl-with-coke-small",
+  "carbs_g": 53.0,
+  "fiber_g": 0.0
+ }
+]

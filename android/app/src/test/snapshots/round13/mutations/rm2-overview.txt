@@ -1,0 +1,16 @@
+diff --git a/android/app/src/main/java/io/insulinriver/cairn/test/ui/OverviewScreen.kt b/android/app/src/main/java/io/insulinriver/cairn/test/ui/OverviewScreen.kt
+index fdc6264..b6a2e55 100644
+--- a/android/app/src/main/java/io/insulinriver/cairn/test/ui/OverviewScreen.kt
++++ b/android/app/src/main/java/io/insulinriver/cairn/test/ui/OverviewScreen.kt
+@@ -85,9 +85,9 @@ private fun Modifier.cairnSafeArea(): Modifier = windowInsetsPadding(
+ private fun cairnVersionName(): String {
+     val context = LocalContext.current
+     return try {
+-        context.packageManager.getPackageInfo(context.packageName, 0).versionName ?: "Cairn"
++        context.packageManager.getPackageInfo(context.packageName, 0).versionName ?: context.getString(R.string.app_name)
+     } catch (_: Exception) {
+-        "Cairn"
++        context.getString(R.string.app_name)
+     }
+ }
+ 

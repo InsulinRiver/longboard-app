@@ -1,0 +1,10 @@
+ROUND 10 (0.4.21 colors and layout, re-rendered)
+splash-light
+  splash-light Longboard by the publisher contrast 1.15 needs 4.5
+  splash-light Research software. Not FDA-cleared. Longboard does not treat; your loop does. Check every number. contrast 1.15 needs 4.5
+about-light
+  about-light Longboard by the publisher contrast 1.15 needs 4.5
+  about-light About contrast 1.15 needs 4.5
+home-light-10
+  home-light-10 "Glucose, last 6 hours" overlaps "12 g"
+ROUND 10 FAIL

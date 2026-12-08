@@ -1,0 +1,226 @@
+{
+ "DoubleUp-active": {
+  "file": "arrow-DoubleUp-active.png",
+  "size_px": [
+   384,
+   384
+  ],
+  "ink_bbox_face_px": [
+   34.0,
+   23.8,
+   62.0,
+   72.2
+  ],
+  "screen_angle_deg": -90
+ },
+ "DoubleUp-aod": {
+  "file": "arrow-DoubleUp-aod.png",
+  "size_px": [
+   384,
+   384
+  ],
+  "ink_bbox_face_px": [
+   41.8,
+   27.5,
+   54.2,
+   68.8
+  ],
+  "screen_angle_deg": -90
+ },
+ "SingleUp-active": {
+  "file": "arrow-SingleUp-active.png",
+  "size_px": [
+   384,
+   384
+  ],
+  "ink_bbox_face_px": [
+   30.5,
+   24.0,
+   65.5,
+   72.2
+  ],
+  "screen_angle_deg": -90
+ },
+ "SingleUp-aod": {
+  "file": "arrow-SingleUp-aod.png",
+  "size_px": [
+   384,
+   384
+  ],
+  "ink_bbox_face_px": [
+   41.8,
+   27.5,
+   54.2,
+   68.8
+  ],
+  "screen_angle_deg": -90
+ },
+ "FortyFiveUp-active": {
+  "file": "arrow-FortyFiveUp-active.png",
+  "size_px": [
+   384,
+   384
+  ],
+  "ink_bbox_face_px": [
+   29.0,
+   29.0,
+   67.2,
+   67.0
+  ],
+  "screen_angle_deg": -45
+ },
+ "FortyFiveUp-aod": {
+  "file": "arrow-FortyFiveUp-aod.png",
+  "size_px": [
+   384,
+   384
+  ],
+  "ink_bbox_face_px": [
+   33.0,
+   33.0,
+   63.2,
+   63.2
+  ],
+  "screen_angle_deg": -45
+ },
+ "Flat-active": {
+  "file": "arrow-Flat-active.png",
+  "size_px": [
+   384,
+   384
+  ],
+  "ink_bbox_face_px": [
+   23.5,
+   30.5,
+   72.2,
+   65.5
+  ],
+  "screen_angle_deg": 0
+ },
+ "Flat-aod": {
+  "file": "arrow-Flat-aod.png",
+  "size_px": [
+   384,
+   384
+  ],
+  "ink_bbox_face_px": [
+   27.5,
+   41.8,
+   68.5,
+   54.2
+  ],
+  "screen_angle_deg": 0
+ },
+ "FortyFiveDown-active": {
+  "file": "arrow-FortyFiveDown-active.png",
+  "size_px": [
+   384,
+   384
+  ],
+  "ink_bbox_face_px": [
+   29.0,
+   29.0,
+   67.2,
+   67.0
+  ],
+  "screen_angle_deg": 45
+ },
+ "FortyFiveDown-aod": {
+  "file": "arrow-FortyFiveDown-aod.png",
+  "size_px": [
+   384,
+   384
+  ],
+  "ink_bbox_face_px": [
+   33.0,
+   33.0,
+   63.2,
+   63.2
+  ],
+  "screen_angle_deg": 45
+ },
+ "SingleDown-active": {
+  "file": "arrow-SingleDown-active.png",
+  "size_px": [
+   384,
+   384
+  ],
+  "ink_bbox_face_px": [
+   30.5,
+   23.8,
+   65.5,
+   72.2
+  ],
+  "screen_angle_deg": 90
+ },
+ "SingleDown-aod": {
+  "file": "arrow-SingleDown-aod.png",
+  "size_px": [
+   384,
+   384
+  ],
+  "ink_bbox_face_px": [
+   41.8,
+   27.5,
+   54.2,
+   68.5
+  ],
+  "screen_angle_deg": 90
+ },
+ "DoubleDown-active": {
+  "file": "arrow-DoubleDown-active.png",
+  "size_px": [
+   384,
+   384
+  ],
+  "ink_bbox_face_px": [
+   34.0,
+   23.5,
+   62.0,
+   72.2
+  ],
+  "screen_angle_deg": 90
+ },
+ "DoubleDown-aod": {
+  "file": "arrow-DoubleDown-aod.png",
+  "size_px": [
+   384,
+   384
+  ],
+  "ink_bbox_face_px": [
+   41.8,
+   27.5,
+   54.2,
+   68.5
+  ],
+  "screen_angle_deg": 90
+ },
+ "NONE-active": {
+  "file": "arrow-NONE-active.png",
+  "size_px": [
+   384,
+   384
+  ],
+  "ink_bbox_face_px": [
+   38.5,
+   38.5,
+   57.8,
+   57.8
+  ],
+  "screen_angle_deg": null
+ },
+ "NONE-aod": {
+  "file": "arrow-NONE-aod.png",
+  "size_px": [
+   384,
+   384
+  ],
+  "ink_bbox_face_px": [
+   39.0,
+   39.0,
+   57.2,
+   57.2
+  ],
+  "screen_angle_deg": null
+ }
+}

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wear_name">Longboard</string>
+    <string name="glucose_label">Longboard glucose</string>
+    <string name="trend_label">Longboard trend</string>
+    <string name="chart_label">Longboard chart</string>
+    <string name="iob_label">Longboard IOB</string>
+</resources>

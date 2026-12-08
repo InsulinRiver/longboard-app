@@ -1,0 +1,62 @@
+{
+  "label": "SYNTHETIC",
+  "packageName": "com.wendys.nutritiontool",
+  "activity": "com.wendys.nutritiontool.synthetic.OrderConfirmation",
+  "eventType": "typeWindowContentChanged",
+  "root": {
+    "className": "android.widget.TextView",
+    "viewId": "",
+    "text": "",
+    "contentDescription": "",
+    "isPassword": false,
+    "inputType": 0,
+    "clickable": false,
+    "editable": false,
+    "children": [
+      {
+        "className": "android.widget.TextView",
+        "viewId": "lb_synthetic_confirmation",
+        "text": "SYNTHETIC",
+        "contentDescription": "",
+        "isPassword": false,
+        "inputType": 0,
+        "clickable": false,
+        "editable": false,
+        "children": []
+      },
+      {
+        "className": "android.widget.TextView",
+        "viewId": "lb_synthetic_order",
+        "text": "SYN-WEN-36",
+        "contentDescription": "",
+        "isPassword": false,
+        "inputType": 0,
+        "clickable": false,
+        "editable": false,
+        "children": []
+      },
+      {
+        "className": "android.widget.TextView",
+        "viewId": "lb_synthetic_time",
+        "text": "2026-12-03T18:23:00Z",
+        "contentDescription": "",
+        "isPassword": false,
+        "inputType": 0,
+        "clickable": false,
+        "editable": false,
+        "children": []
+      },
+      {
+        "className": "android.widget.TextView",
+        "viewId": "lb_synthetic_item",
+        "text": "Baconator",
+        "contentDescription": "1",
+        "isPassword": false,
+        "inputType": 0,
+        "clickable": false,
+        "editable": false,
+        "children": []
+      }
+    ]
+  }
+}

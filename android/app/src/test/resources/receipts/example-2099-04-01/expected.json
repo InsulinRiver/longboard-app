@@ -1,0 +1,28 @@
+{
+ "fixture": "example-2099-04-01",
+ "chain": "example",
+ "parse": {
+  "items": [
+   {
+    "name": "Example Patty",
+    "qty": 1,
+    "priceCents": 400,
+    "modifiers": [
+     "No sauce"
+    ]
+   },
+   {
+    "name": "Sample Side",
+    "qty": 1,
+    "priceCents": 150,
+    "modifiers": []
+   }
+  ],
+  "discountCents": 50,
+  "subtotalCents": 500,
+  "taxCents": 40,
+  "totalCents": 540,
+  "itemCount": 2,
+  "modifierLinesNeverItems": true
+ }
+}

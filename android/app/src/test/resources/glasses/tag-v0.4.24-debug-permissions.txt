@@ -1,0 +1,14 @@
+# uses-permission and permission declarations from the merged debug manifest
+# at tag v0.4.24-shadow-lastgood (1ca9a5c). One entry per line.
+# uses <name> [maxSdk=<n>]
+# declares <name> [protectionLevel=<level>]
+uses android.permission.INTERNET
+uses android.permission.CAMERA
+uses android.permission.POST_NOTIFICATIONS
+uses android.permission.SCHEDULE_EXACT_ALARM
+uses android.permission.WAKE_LOCK
+uses android.permission.ACCESS_NETWORK_STATE
+uses android.permission.RECEIVE_BOOT_COMPLETED
+uses android.permission.FOREGROUND_SERVICE
+declares io.insulinriver.cairn.test.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION protectionLevel=signature
+uses io.insulinriver.cairn.test.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION

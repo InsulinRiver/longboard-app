@@ -1,0 +1,81 @@
+Thanks for that
+delicious digital order
+96
+Wendy’s
+Digital Order Receipt
+**********************************
+Digital order confirmed
+and easily made...
+**********************************
+Gotta Be Wendy's
+Nurdle
+----------------------------------
+Location
+----------------------------------
+Location
+-----------------------------------------------------------------
+Wendy's Restaurant #:
+99999
+-----------------------------------------------------------------
+100 EXAMPLE ROAD
+Example,
+State,
+00000
+208-555-0100
+----------------------------------
+Pickup Method:
+Drive thru
+Date:
+11/14/26 12:00 PM
+Order Number:
+1000000001
+**********************************
+Order Summary
+**********************************
+1
+Spcy chk
+($6.29)
+$6.29
+1
+No mayo
+$0.00
+1
+No shredded lettuce
+$0.00
+1
+No tomato
+$0.00
+1
+No pickle
+$0.00
+1
+Spcy chk
+($6.29)
+$6.29
+1
+No mayo
+$0.00
+1
+No shredded lettuce
+$0.00
+1
+No tomato
+$0.00
+1
+No pickle
+$0.00
+1
+Add bcn 3pc
+$1.80
+1
+Jr fries
+($2.19)
+$2.19
+Discount
+$5.29
+Subtotal
+$11.28
+Tax
+$0.68
+Total
+$11.96

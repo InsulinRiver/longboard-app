@@ -1,0 +1,29 @@
+{
+  "label": "SYNTHETIC",
+  "packageName": "com.mcdonalds.app",
+  "activity": "pay",
+  "eventType": "typeWindowContentChanged",
+  "root": {
+    "className": "android.widget.TextView",
+    "viewId": "",
+    "text": "Card number 4242424242424242",
+    "contentDescription": "",
+    "isPassword": false,
+    "inputType": 0,
+    "clickable": false,
+    "editable": false,
+    "children": [
+      {
+        "className": "android.widget.TextView",
+        "viewId": "",
+        "text": "CVV 123",
+        "contentDescription": "",
+        "isPassword": false,
+        "inputType": 0,
+        "clickable": false,
+        "editable": false,
+        "children": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+      token shape: xxirn-xxxxxxxxxxxxxxxx
+    ✔ no credential -> 401 (AUTH_DEFAULT_ROLES=denied)
+    ✔ raw token in api-secret header -> 200
+    ✔ raw token in api-secret header on entries -> 200
+Resolving secret/token to permissions failed
+    ✔ wrong token in api-secret header -> 401
+    ✔ raw token in query -> 200
+Resolving secret/token to permissions failed
+    ✔ raw token as Bearer -> 401 (Bearer must be a JWT)
+      jwt exp-iat seconds: 28800
+    ✔ JWT from /api/v2/authorization/request/<token> as Bearer -> 200
+    ✔ readable token in api-secret header cannot create a treatment -> 401
+
+
+[TIMING STATS] Total: 8 tests, Avg: 7ms, Slow: 0
+
+  8 passing (509ms)
+

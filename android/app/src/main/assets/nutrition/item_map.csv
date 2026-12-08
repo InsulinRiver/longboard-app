@@ -1,0 +1,221 @@
+chain,receipt_name,nutrition_key,role,status,note
+mcdonalds,McDouble®,mcd.mcdouble,main,needs_review,
+mcdonalds,10 pc. Chicken McNuggets®,mcd.nuggets10,main,needs_review,sauce packets counted separately
+mcdonalds,20 pc. Chicken McNuggets®,mcd.nuggets20,main,needs_review,
+mcdonalds,20 pc. Spicy Chicken McNuggets®,mcd.spicy_nuggets20,main,needs_review,
+mcdonalds,Small French Fries,mcd.fries_small,side,needs_review,
+mcdonalds,Medium French Fries,mcd.fries_medium,side,needs_review,
+mcdonalds,Large French Fries,mcd.fries_large,side,needs_review,
+mcdonalds,Large Diet Coke®,mcd.diet_coke_large,drink,needs_review,
+mcdonalds,Quarter Pounder® with Cheese,mcd.qpc,main,needs_review,
+wendys,Lg drink,FLAVOR_CHOICE,drink,needs_review,size only; carbs come from the flavor picked on the next line (e.g. 'diet coke' -> Large Diet Coke)
+chick_fil_a,Spicy Chicken Sandwich,cfa.spicy_chicken_sandwich,main,needs_review,
+chick_fil_a,Spicy Chicken Sandwich Meal,MEAL,main,needs_review,container; its printed components are counted instead
+chick_fil_a,Medium Mac & Cheese,cfa.mac_medium,side,needs_review,
+chick_fil_a,Small Mac & Cheese,cfa.mac_small,side,needs_review,
+chick_fil_a,Chicken & Waffles Sandwich w/ Spicy Filet,cfa.chicken_waffles_spicy,main,needs_review,
+chick_fil_a,Medium Diet Coke®,UNKNOWN,drink,needs_review,"official page lists only Frosted Diet Coke, not a fountain Diet Coke; engine's zero-sugar drink rule applies"
+burger_king,Bacon Double Cheeseburger,bk.bacon_double_cheeseburger,main,needs_review,source PDF is Nov 2022
+burger_king,20 Pc. Chicken Nuggets,bk.nuggets20,main,needs_review,source PDF is Nov 2022
+burger_king,Small French Fries,bk.fries_small,side,needs_review,source PDF is Nov 2022
+burger_king,Large French Fries,bk.fries_large,side,needs_review,source PDF is Nov 2022
+sonic,RT 44® Diet Cherry Limeade,sonic.diet_cherry_limeade_rt44,drink,needs_review,
+sonic,RT 44® Diet Coke®,sonic.diet_coke_rt44,drink,needs_review,
+sonic,All-American Triple SONIC Smasher™,sonic.aa_smasher_triple,main,needs_review,
+starbucks,Grande Iced Caffè Latte,sbux.iced_latte_grande,drink,needs_review,official default recipe; receipt shows no milk change
+mcdonalds,1% Low Fat Milk Carton,mcd.low_fat_milk_jug,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,1% Low Fat Milk Jug,mcd.low_fat_milk_jug,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Baked Apple Pie,mcd.baked_hot_apple_pie,side,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Blackberry Passionfruit Refresher,mcd.blackberry_passionfruit_refresher_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Blackberry Passionfruit Refresher,mcd.blackberry_passionfruit_refresher_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Blackberry Passionfruit Refresher,mcd.blackberry_passionfruit_refresher_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Cappuccino,mcd.cappuccino_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Cappuccino,mcd.cappuccino_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Cappuccino,mcd.cappuccino_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Caramel Cappuccino,mcd.caramel_cappuccino_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Caramel Cappuccino,mcd.caramel_cappuccino_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Caramel Cappuccino,mcd.caramel_cappuccino_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Caramel Macchiato,mcd.caramel_macchiato_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Caramel Macchiato,mcd.caramel_macchiato_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Caramel Macchiato,mcd.caramel_macchiato_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Chocolate Chip Cookie,mcd.chocolate_chip_cookie,side,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Chocolate Shake,mcd.chocolate_shake_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Chocolate Shake,mcd.chocolate_shake_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Chocolate Shake,mcd.chocolate_shake_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Coca-Cola,mcd.coca_cola_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Coca-Cola,mcd.coca_cola_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Coca-Cola,mcd.coca_cola_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Coca-Cola Zero Sugar,mcd.coca_cola_zero_sugar_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Coca-Cola Zero Sugar,mcd.coca_cola_zero_sugar_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Coca-Cola Zero Sugar,mcd.coca_cola_zero_sugar_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Premium Roast Decaf,mcd.coffee_decaf_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Premium Roast Decaf,mcd.coffee_decaf_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Premium Roast Decaf,mcd.coffee_decaf_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Premium Roast Coffee,mcd.coffee_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Premium Roast Coffee,mcd.coffee_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Premium Roast Coffee,mcd.coffee_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Cookie Butter Frappé,mcd.cookie_butter_frappe_large,side,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Cookie Butter Frappe,mcd.cookie_butter_frappe_large,side,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Cookie Butter Frappé,mcd.cookie_butter_frappe_medium,side,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Cookie Butter Frappe,mcd.cookie_butter_frappe_medium,side,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Cookie Butter Frappé,mcd.cookie_butter_frappe_small,side,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Cookie Butter Frappe,mcd.cookie_butter_frappe_small,side,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Cookie Butter Iced Coffee,mcd.cookie_butter_iced_coffee_large,side,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Cookie Butter Iced Coffee,mcd.cookie_butter_iced_coffee_medium,side,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Cookie Butter Iced Coffee,mcd.cookie_butter_iced_coffee_small,side,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Cookie Butter Iced Latte,mcd.cookie_butter_iced_latte_large,side,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Cookie Butter Iced Latte,mcd.cookie_butter_iced_latte_medium,side,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Cookie Butter Iced Latte,mcd.cookie_butter_iced_latte_small,side,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Cookie Butter Latte,mcd.cookie_butter_latte_large,side,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Cookie Butter Latte,mcd.cookie_butter_latte_medium,side,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Cookie Butter Latte,mcd.cookie_butter_latte_small,side,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,DASANI Water,mcd.dasani_water,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,DASANI® Water,mcd.dasani_water,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Diet Coke,mcd.diet_coke_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Diet Coke®,mcd.diet_coke_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Diet Coke,mcd.diet_coke_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Diet Coke®,mcd.diet_coke_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Dirty Dr Pepper,mcd.dirty_dr_pepper_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Dirty Dr Pepper,mcd.dirty_dr_pepper_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Dirty Dr Pepper,mcd.dirty_dr_pepper_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Dr Pepper,mcd.dr_pepper_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Dr Pepper,mcd.dr_pepper_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Dr Pepper,mcd.dr_pepper_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Americano,mcd.espresso_americano_coffee_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Americano,mcd.espresso_americano_coffee_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Americano,mcd.espresso_americano_coffee_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Caramel Frappé,mcd.frappe_caramel_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Caramel Frappe,mcd.frappe_caramel_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Caramel Frappé,mcd.frappe_caramel_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Caramel Frappe,mcd.frappe_caramel_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Caramel Frappé,mcd.frappe_caramel_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Caramel Frappe,mcd.frappe_caramel_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Mocha Frappé,mcd.frappe_mocha_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Mocha Frappe,mcd.frappe_mocha_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Mocha Frappé,mcd.frappe_mocha_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Mocha Frappe,mcd.frappe_mocha_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Mocha Frappé,mcd.frappe_mocha_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Mocha Frappe,mcd.frappe_mocha_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large French Vanilla Cappuccino,mcd.french_vanilla_cappuccino_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium French Vanilla Cappuccino,mcd.french_vanilla_cappuccino_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small French Vanilla Cappuccino,mcd.french_vanilla_cappuccino_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Frosted Cranberry Splash,mcd.frosted_cranberry_splash_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Frosted Cranberry Splash,mcd.frosted_cranberry_splash_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Frosted Cranberry Splash,mcd.frosted_cranberry_splash_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Frozen Coca-Cola Classic,mcd.frozen_coke_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Frozen Coca-Cola Classic,mcd.frozen_coke_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Frozen Coca-Cola Classic,mcd.frozen_coke_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Frozen Fanta Blue Raspberry,mcd.frozen_fanta_blue_raspberry_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Frozen Fanta Blue Raspberry,mcd.frozen_fanta_blue_raspberry_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Frozen Fanta Blue Raspberry,mcd.frozen_fanta_blue_raspberry_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Frozen Hawaiian Punch,mcd.frozen_hawaiian_punch_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Frozen Hawaiian Punch,mcd.frozen_hawaiian_punch_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Frozen Hawaiian Punch,mcd.frozen_hawaiian_punch_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Hi-C Orange Lavaburst,mcd.hi_c_orange_lavaburst_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Hi-C Orange Lavaburst,mcd.hi_c_orange_lavaburst_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Hi-C Orange Lavaburst,mcd.hi_c_orange_lavaburst_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Honest Kids Appley Ever After,mcd.honest_kids_appley_ever_after_6_fl_oz_drink_box,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Hot Caramel Sundae,mcd.hot_caramel_sundae,side,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Hot Chocolate,mcd.hot_chocolate_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Hot Chocolate,mcd.hot_chocolate_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Hot Chocolate,mcd.hot_chocolate_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Hot Fudge Sundae,mcd.hot_fudge_sundae,side,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Hot Tea,mcd.hot_tea_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Hot Tea,mcd.hot_tea_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Hot Tea,mcd.hot_tea_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Iced Caramel Latte,mcd.iced_caramel_latte_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Iced Caramel Latte,mcd.iced_caramel_latte_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Iced Caramel Latte,mcd.iced_caramel_latte_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Iced Caramel Macchiato,mcd.iced_caramel_macchiato_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Iced Caramel Macchiato,mcd.iced_caramel_macchiato_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Iced Caramel Macchiato,mcd.iced_caramel_macchiato_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Iced Black Coffee,mcd.iced_coffee_black_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Iced Black Coffee,mcd.iced_coffee_black_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Iced Black Coffee,mcd.iced_coffee_black_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Iced Caramel Coffee,mcd.iced_coffee_caramel_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Iced Caramel Coffee,mcd.iced_coffee_caramel_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Iced Caramel Coffee,mcd.iced_coffee_caramel_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Iced French Vanilla Coffee,mcd.iced_coffee_french_vanilla_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Iced French Vanilla Coffee,mcd.iced_coffee_french_vanilla_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Iced French Vanilla Coffee,mcd.iced_coffee_french_vanilla_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Iced Coffee,mcd.iced_coffee_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Iced Coffee,mcd.iced_coffee_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Iced Coffee,mcd.iced_coffee_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Iced Latte,mcd.iced_latte_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Iced Latte,mcd.iced_latte_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Iced Latte,mcd.iced_latte_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Iced Mocha Latte,mcd.iced_mocha_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Iced Mocha Latte,mcd.iced_mocha_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Iced Mocha Latte,mcd.iced_mocha_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Unsweetened Iced Tea,mcd.iced_tea_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Unsweetened Iced Tea,mcd.iced_tea_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Unsweetened Iced Tea,mcd.iced_tea_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Caramel Latte,mcd.latte_caramel_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Caramel Latte,mcd.latte_caramel_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Caramel Latte,mcd.latte_caramel_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large French Vanilla Latte,mcd.latte_french_vanilla_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium French Vanilla Latte,mcd.latte_french_vanilla_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small French Vanilla Latte,mcd.latte_french_vanilla_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Latte,mcd.latte_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Latte,mcd.latte_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Latte,mcd.latte_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Lemonade,mcd.lemonade_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Lemonade,mcd.lemonade_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Lemonade,mcd.lemonade_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Mango Pineapple Refresher,mcd.mango_pineapple_refresher_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Mango Pineapple Refresher,mcd.mango_pineapple_refresher_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Mango Pineapple Refresher,mcd.mango_pineapple_refresher_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Mango Pineapple Smoothie,mcd.mango_pineapple_smoothie_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Mango Pineapple Smoothie,mcd.mango_pineapple_smoothie_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Mango Pineapple Smoothie,mcd.mango_pineapple_smoothie_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,OREO McFlurry,mcd.mcflurry_with_oreo_cookies,side,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,OREO® McFlurry,mcd.mcflurry_with_oreo_cookies,side,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Oreo McFlurry,mcd.mcflurry_with_oreo_cookies,side,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Minute Maid Premium Orange Juice,mcd.minute_maid_orange_juice_medium_201248,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Minute Maid Premium Orange Juice,mcd.minute_maid_orange_juice_medium_201248,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,M&M'S McFlurry,mcd.mm_candy_mcflurry,side,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,M&M McFlurry,mcd.mm_candy_mcflurry,side,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,M&M'S® McFlurry,mcd.mm_candy_mcflurry,side,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Mocha Latte,mcd.mocha_latte_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Mocha Latte,mcd.mocha_latte_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Mocha Latte,mcd.mocha_latte_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Orange Dream,mcd.orange_dream_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Orange Dream,mcd.orange_dream_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Orange Dream,mcd.orange_dream_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Orange Dream with Fanta,mcd.orange_dream_with_fanta_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Orange Dream with Fanta,mcd.orange_dream_with_fanta_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Orange Dream with Fanta,mcd.orange_dream_with_fanta_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Red Bull Dragonberry Energizer,mcd.red_bull_dragonberry_energizer,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Red Bull Frosted Cranberry Energizer,mcd.red_bull_frosted_cranberry_energizer,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Red Bull Zero Frosted Cranberry Energizer,mcd.red_bull_zero_frosted_cranberry_energizer,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Reduced Sugar Low Fat Chocolate Milk Carton,mcd.reduced_sugar_low_fat_chocolate_milk_jug,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Reduced Sugar Red Bull Dragonberry Energizer,mcd.reduced_sugar_red_bull_dragonberry_energizer,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Reduced Sugar Vanilla Swirl with Diet Coke,mcd.reduced_sugar_vanilla_swirl_with_diet_coke_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Reduced Sugar Vanilla Swirl with Diet Coke,mcd.reduced_sugar_vanilla_swirl_with_diet_coke_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Reduced Sugar Vanilla Swirl with Diet Coke,mcd.reduced_sugar_vanilla_swirl_with_diet_coke_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Sprite Berry Blast,mcd.sprite_berry_blast_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Sprite Berry Blast,mcd.sprite_berry_blast_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Sprite Berry Blast,mcd.sprite_berry_blast_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Sprite,mcd.sprite_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Sprite,mcd.sprite_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Sprite,mcd.sprite_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Strawberry Banana Smoothie,mcd.strawberry_banana_smoothie_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Strawberry Banana Smoothie,mcd.strawberry_banana_smoothie_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Strawberry Banana Smoothie,mcd.strawberry_banana_smoothie_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Strawberry Shake,mcd.strawberry_shake_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Strawberry Shake,mcd.strawberry_shake_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Strawberry Shake,mcd.strawberry_shake_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Strawberry Watermelon Refresher,mcd.strawberry_watermelon_refresher_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Strawberry Watermelon Refresher,mcd.strawberry_watermelon_refresher_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Strawberry Watermelon Refresher,mcd.strawberry_watermelon_refresher_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Sweet Tea,mcd.sweet_tea_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Sweet Tea,mcd.sweet_tea_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Sweet Tea,mcd.sweet_tea_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Vanilla Cone,mcd.vanilla_cone,side,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Vanilla Soft Serve Cone,mcd.vanilla_cone,side,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Vanilla Shake,mcd.vanilla_shake_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Vanilla Shake,mcd.vanilla_shake_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Vanilla Shake,mcd.vanilla_shake_small,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Large Vanilla Swirl with Coca-Cola,mcd.vanilla_swirl_with_coke_large,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Medium Vanilla Swirl with Coca-Cola,mcd.vanilla_swirl_with_coke_medium,drink,needs_review,official US product page retrieved 2026-11-28
+mcdonalds,Small Vanilla Swirl with Coca-Cola,mcd.vanilla_swirl_with_coke_small,drink,needs_review,official US product page retrieved 2026-11-28

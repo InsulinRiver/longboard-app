@@ -1,0 +1,25 @@
+{
+ "12h": {
+  "minutes_checked": 1440,
+  "minutes_with_a_dropped_label": 2,
+  "example_drops": {
+   "12:50": [
+    "11am"
+   ],
+   "22:50": [
+    "9pm"
+   ]
+  },
+  "min_pill_gap_px": 4.04,
+  "ring_violations": 0,
+  "sun_violations": 0
+ },
+ "24h": {
+  "minutes_checked": 1440,
+  "minutes_with_a_dropped_label": 0,
+  "example_drops": {},
+  "min_pill_gap_px": 27.17,
+  "ring_violations": 0,
+  "sun_violations": 0
+ }
+}

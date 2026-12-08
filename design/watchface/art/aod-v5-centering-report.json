@@ -1,0 +1,32 @@
+{
+  "face_cx_px": 225.0,
+  "time_ink_center_x": 225.0,
+  "number_ink_center_x": 225.0,
+  "unit_ink_center_x": 225.0,
+  "age_pill": [
+    262.25,
+    158.68,
+    309.0,
+    175.32
+  ],
+  "age_clearance_to_chip": 28.0,
+  "label_ink_center_x": 225.46,
+  "arrow_angle_deg_screen": 0.0,
+  "chip_layout": {
+    "bpm": {
+      "gap_glyph_to_value": 4.25,
+      "gap_value_to_label": 4.0
+    },
+    "IOB": {
+      "gap_glyph_to_value": 4.0,
+      "gap_value_to_label": 4.0
+    },
+    "steps": {
+      "gap_glyph_to_value": 4.25,
+      "gap_value_to_label": 4.0
+    }
+  },
+  "lit_percent": 12.22,
+  "lit_pixels": 19267,
+  "circle_pixels": 157648
+}

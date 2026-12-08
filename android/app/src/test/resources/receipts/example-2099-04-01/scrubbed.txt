@@ -1,0 +1,66 @@
+EXAMPLE digital order. Not a real receipt.
+
+Example Cafe
+
+Digital Order Receipt
+
+Location
+
+Example Plaza
+
+1 FICTIONAL WAY
+
+Sampletown,
+ZZ,
+00000
+
+000-555-0100
+
+Pickup Method:
+Counter
+
+Date:
+04/01/99 12:00 PM
+
+Order Number:
+EX-20990401
+
+Order Summary
+
+1
+Example Patty
+($4.00)
+
+$4.00
+
+
+1
+No sauce
+
+$0.00
+
+
+1
+Sample Side
+($1.50)
+
+$1.50
+
+
+      Discount
+
+$0.50
+
+
+      Subtotal
+
+$5.00
+
+
+      Tax
+
+$0.40
+
+Total
+
+$5.40

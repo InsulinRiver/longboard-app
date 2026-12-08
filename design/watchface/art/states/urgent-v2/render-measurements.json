@@ -1,0 +1,196 @@
+{
+ "gem-urgent": {
+  "kind": "urgent-low",
+  "aod_lit": 14.06,
+  "aod_mean": 6.09,
+  "num_scale": 1.0,
+  "arrow": "FortyFiveDown",
+  "arrow_scale": 1.0,
+  "arrow_clear": {
+   "chip": 3.7,
+   "number": 9.61,
+   "time": 20.13
+  },
+  "arrow_mid": [
+   316.2,
+   119.5
+  ],
+  "number_ink": [
+   176.5,
+   90.12,
+   273.5,
+   147.88
+  ],
+  "geo": {
+   "plate": [
+    171.5,
+    87.42,
+    278.5,
+    150.57
+   ],
+   "outer": [
+    166.0,
+    81.92,
+    284.0,
+    156.07
+   ],
+   "key": [
+    164.5,
+    80.42,
+    285.5,
+    157.57
+   ],
+   "w": 5.5,
+   "c": 11.0,
+   "kind": "oct",
+   "k": 1.5
+  },
+  "tag": [
+   139.75,
+   161.5,
+   187.75,
+   182.5
+  ],
+  "age_pill": [
+   262.25,
+   163.68,
+   309.0,
+   180.32
+  ],
+  "unit_ink": [
+   193.75,
+   161.75,
+   256.25,
+   182.25
+  ],
+  "time_ink": [
+   146.88,
+   31.62,
+   303.12,
+   78.38
+  ]
+ },
+ "gem-stale": {
+  "kind": "neutral",
+  "aod_lit": 11.21,
+  "aod_mean": 4.08,
+  "num_scale": 1.0,
+  "arrow": null,
+  "arrow_scale": null,
+  "arrow_clear": null,
+  "arrow_mid": null,
+  "number_ink": [
+   176.25,
+   113.5,
+   273.75,
+   124.5
+  ],
+  "geo": null,
+  "tag": null,
+  "age_pill": null,
+  "unit_ink": null,
+  "time_ink": [
+   146.88,
+   31.62,
+   303.12,
+   78.38
+  ]
+ },
+ "open-urgent": {
+  "kind": "urgent-low",
+  "aod_lit": 14.03,
+  "aod_mean": 5.87,
+  "num_scale": 1.0,
+  "arrow": "FortyFiveDown",
+  "arrow_scale": 1.0,
+  "arrow_clear": {
+   "chip": 3.05,
+   "number": 9.61,
+   "time": 21.18
+  },
+  "arrow_mid": [
+   316.9,
+   120.5
+  ],
+  "number_ink": [
+   176.5,
+   90.12,
+   273.5,
+   147.88
+  ],
+  "geo": {
+   "plate": [
+    171.5,
+    88.12,
+    278.5,
+    149.88
+   ],
+   "outer": [
+    165.0,
+    81.62,
+    285.0,
+    156.38
+   ],
+   "key": [
+    163.8,
+    80.42,
+    286.2,
+    157.57
+   ],
+   "w": 6.5,
+   "c": 15.0,
+   "kind": "round",
+   "k": 1.2
+  },
+  "tag": [
+   139.75,
+   161.5,
+   187.75,
+   182.5
+  ],
+  "age_pill": [
+   262.25,
+   163.68,
+   309.0,
+   180.32
+  ],
+  "unit_ink": [
+   193.75,
+   161.75,
+   256.25,
+   182.25
+  ],
+  "time_ink": [
+   146.88,
+   31.62,
+   303.12,
+   78.38
+  ]
+ },
+ "open-stale": {
+  "kind": "neutral",
+  "aod_lit": 11.21,
+  "aod_mean": 4.08,
+  "num_scale": 1.0,
+  "arrow": null,
+  "arrow_scale": null,
+  "arrow_clear": null,
+  "arrow_mid": null,
+  "number_ink": [
+   176.25,
+   113.5,
+   273.75,
+   124.5
+  ],
+  "geo": null,
+  "tag": null,
+  "age_pill": null,
+  "unit_ink": null,
+  "time_ink": [
+   146.88,
+   31.62,
+   303.12,
+   78.38
+  ]
+ }
+}

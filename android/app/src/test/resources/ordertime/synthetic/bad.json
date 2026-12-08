@@ -1,0 +1,29 @@
+{
+  "label": "SYNTHETIC",
+  "packageName": "com.mcdonalds.app",
+  "activity": "unknown",
+  "eventType": "typeWindowContentChanged",
+  "root": {
+    "className": "android.widget.TextView",
+    "viewId": "",
+    "text": "Your total is 99 g",
+    "contentDescription": "",
+    "isPassword": false,
+    "inputType": 0,
+    "clickable": false,
+    "editable": false,
+    "children": [
+      {
+        "className": "android.widget.TextView",
+        "viewId": "",
+        "text": "Thanks for your order",
+        "contentDescription": "",
+        "isPassword": false,
+        "inputType": 0,
+        "clickable": false,
+        "editable": false,
+        "children": []
+      }
+    ]
+  }
+}

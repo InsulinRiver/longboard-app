@@ -1,0 +1,62 @@
+{
+  "label": "SYNTHETIC",
+  "packageName": "com.mcdonalds.app",
+  "activity": "com.mcdonalds.app.synthetic.OrderConfirmation",
+  "eventType": "typeWindowContentChanged",
+  "root": {
+    "className": "android.widget.TextView",
+    "viewId": "",
+    "text": "",
+    "contentDescription": "",
+    "isPassword": false,
+    "inputType": 0,
+    "clickable": false,
+    "editable": false,
+    "children": [
+      {
+        "className": "android.widget.TextView",
+        "viewId": "lb_synthetic_confirmation",
+        "text": "SYNTHETIC",
+        "contentDescription": "",
+        "isPassword": false,
+        "inputType": 0,
+        "clickable": false,
+        "editable": false,
+        "children": []
+      },
+      {
+        "className": "android.widget.TextView",
+        "viewId": "lb_synthetic_order",
+        "text": "SYN-MCD-45",
+        "contentDescription": "",
+        "isPassword": false,
+        "inputType": 0,
+        "clickable": false,
+        "editable": false,
+        "children": []
+      },
+      {
+        "className": "android.widget.TextView",
+        "viewId": "lb_synthetic_time",
+        "text": "2026-12-03T18:23:00Z",
+        "contentDescription": "",
+        "isPassword": false,
+        "inputType": 0,
+        "clickable": false,
+        "editable": false,
+        "children": []
+      },
+      {
+        "className": "android.widget.TextView",
+        "viewId": "lb_synthetic_item",
+        "text": "Big Mac",
+        "contentDescription": "1",
+        "isPassword": false,
+        "inputType": 0,
+        "clickable": false,
+        "editable": false,
+        "children": []
+      }
+    ]
+  }
+}

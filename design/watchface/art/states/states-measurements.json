@@ -1,0 +1,3745 @@
+{
+ "pixel_identity": {
+  "v8_max_diff": 0,
+  "aod_v5_max_diff": 0
+ },
+ "no-data": {
+  "active": {
+   "state": "no-data",
+   "chevrons": [],
+   "xlabel_boxes": [
+    [
+     "8am",
+     [
+      135.3,
+      251.6,
+      170.3,
+      266.1
+     ]
+    ],
+    [
+     "9am",
+     [
+      230.0,
+      251.6,
+      265.0,
+      266.1
+     ]
+    ],
+    [
+     "10am",
+     [
+      333.5,
+      251.6,
+      374.8,
+      266.1
+     ]
+    ]
+   ],
+   "ylabel_boxes": [
+    [
+     "70",
+     [
+      58.0,
+      235.1,
+      79.0,
+      248.7
+     ]
+    ],
+    [
+     "180",
+     [
+      51.8,
+      189.4,
+      79.0,
+      203.0
+     ]
+    ]
+   ],
+   "chips": {
+    "bpm": {
+     "glyph_ink": [
+      70.0,
+      106.5,
+      90.0,
+      124.25
+     ],
+     "value_ink": [
+      70.38,
+      128.55,
+      89.62,
+      141.3
+     ],
+     "gap_glyph_to_value": 4.3,
+     "value_width": 19.24,
+     "column_width": 51.6
+    },
+    "IOB": {
+     "glyph_ink": [
+      215.0,
+      340.25,
+      235.0,
+      371.25
+     ],
+     "value_ink": [
+      218.25,
+      375.3,
+      231.75,
+      377.8
+     ],
+     "gap_glyph_to_value": 4.05,
+     "value_width": 13.5,
+     "column_width": 51.6
+    },
+    "steps": {
+     "glyph_ink": [
+      361.0,
+      106.38,
+      380.75,
+      122.62
+     ],
+     "value_ink": [
+      349.25,
+      126.8,
+      390.75,
+      142.3
+     ],
+     "gap_glyph_to_value": 4.18,
+     "value_width": 41.5,
+     "column_width": 51.6
+    }
+   },
+   "num_scale": 1.0,
+   "glucose_kind": "neutral",
+   "number_ink": [
+    176.25,
+    113.5,
+    273.75,
+    124.5
+   ],
+   "number_ink_center_x": 225.0,
+   "time_ink_center_x": 225.0,
+   "time_ink": [
+    146.88,
+    31.62,
+    303.12,
+    78.38
+   ],
+   "status_pill": [
+    170.0,
+    155.5,
+    280.0,
+    182.5
+   ],
+   "status_text_px": 24
+  },
+  "aod": {
+   "state": "no-data",
+   "chevrons": [],
+   "xlabel_boxes": [
+    [
+     "8am",
+     [
+      138.8,
+      253.6,
+      166.8,
+      264.1
+     ]
+    ],
+    [
+     "9am",
+     [
+      233.5,
+      253.6,
+      261.5,
+      264.1
+     ]
+    ],
+    [
+     "10am",
+     [
+      339.0,
+      253.6,
+      373.3,
+      264.1
+     ]
+    ]
+   ],
+   "chips": {
+    "bpm": {
+     "value_width": 19.25,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.25
+    },
+    "IOB": {
+     "value_width": 13.5,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.12
+    },
+    "steps": {
+     "value_width": 41.5,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.25
+    }
+   },
+   "time_ink_center_x": 225.0,
+   "num_scale": 1.0,
+   "glucose_kind": "neutral",
+   "number_ink": [
+    176.25,
+    113.5,
+    273.75,
+    124.5
+   ],
+   "number_ink_center_x": 225.0,
+   "status_ink": [
+    182.0,
+    158.1,
+    268.0,
+    175.9
+   ]
+  },
+  "aod_lit_percent": 10.61,
+  "aod_mean_value_percent": 3.77
+ },
+ "stale": {
+  "active": {
+   "state": "stale",
+   "chevrons": [],
+   "xlabel_boxes": [
+    [
+     "8am",
+     [
+      135.3,
+      251.6,
+      170.3,
+      266.1
+     ]
+    ],
+    [
+     "9am",
+     [
+      230.0,
+      251.6,
+      265.0,
+      266.1
+     ]
+    ],
+    [
+     "10am",
+     [
+      333.5,
+      251.6,
+      374.8,
+      266.1
+     ]
+    ]
+   ],
+   "ylabel_boxes": [
+    [
+     "70",
+     [
+      58.0,
+      235.1,
+      79.0,
+      248.7
+     ]
+    ],
+    [
+     "180",
+     [
+      51.8,
+      189.4,
+      79.0,
+      203.0
+     ]
+    ]
+   ],
+   "chips": {
+    "bpm": {
+     "glyph_ink": [
+      70.0,
+      106.5,
+      90.0,
+      124.25
+     ],
+     "value_ink": [
+      70.38,
+      128.55,
+      89.62,
+      141.3
+     ],
+     "gap_glyph_to_value": 4.3,
+     "value_width": 19.24,
+     "column_width": 51.6
+    },
+    "IOB": {
+     "glyph_ink": [
+      218.5,
+      340.5,
+      231.5,
+      360.75
+     ],
+     "value_ink": [
+      206.5,
+      365.05,
+      243.5,
+      377.8
+     ],
+     "gap_glyph_to_value": 4.3,
+     "value_width": 37.0,
+     "column_width": 51.6
+    },
+    "steps": {
+     "glyph_ink": [
+      361.0,
+      106.38,
+      380.75,
+      122.62
+     ],
+     "value_ink": [
+      349.25,
+      126.8,
+      390.75,
+      142.3
+     ],
+     "gap_glyph_to_value": 4.18,
+     "value_width": 41.5,
+     "column_width": 51.6
+    }
+   },
+   "num_scale": 1.0,
+   "glucose_kind": "stale",
+   "number_ink": [
+    171.0,
+    90.12,
+    279.0,
+    147.88
+   ],
+   "number_ink_center_x": 225.0,
+   "time_ink_center_x": 225.0,
+   "time_ink": [
+    146.88,
+    31.62,
+    303.12,
+    78.38
+   ],
+   "unit_ink": [
+    193.75,
+    156.75,
+    256.25,
+    177.25
+   ],
+   "unit_ink_center_x": 225.0,
+   "age_pill": [
+    262.25,
+    158.68,
+    314.75,
+    175.32
+   ],
+   "age_clearance_to_chip": 22.25,
+   "age_font_px": 14
+  },
+  "aod": {
+   "state": "stale",
+   "chevrons": [],
+   "xlabel_boxes": [
+    [
+     "8am",
+     [
+      138.8,
+      253.6,
+      166.8,
+      264.1
+     ]
+    ],
+    [
+     "9am",
+     [
+      233.5,
+      253.6,
+      261.5,
+      264.1
+     ]
+    ],
+    [
+     "10am",
+     [
+      339.0,
+      253.6,
+      373.3,
+      264.1
+     ]
+    ]
+   ],
+   "chips": {
+    "bpm": {
+     "value_width": 19.25,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.25
+    },
+    "IOB": {
+     "value_width": 37.0,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.0
+    },
+    "steps": {
+     "value_width": 41.5,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.25
+    }
+   },
+   "time_ink_center_x": 225.0,
+   "num_scale": 1.0,
+   "glucose_kind": "stale",
+   "number_ink": [
+    171.0,
+    90.12,
+    279.0,
+    147.88
+   ],
+   "number_ink_center_x": 225.0,
+   "unit_ink": [
+    193.75,
+    156.75,
+    256.25,
+    177.25
+   ],
+   "unit_ink_center_x": 225.0,
+   "age_pill": [
+    262.25,
+    158.68,
+    314.75,
+    175.32
+   ],
+   "age_clearance_to_chip": 22.25,
+   "age_font_px": 14
+  },
+  "aod_lit_percent": 12.21,
+  "aod_mean_value_percent": 4.7
+ },
+ "stale-replaced": {
+  "active": {
+   "state": "stale-replaced",
+   "chevrons": [],
+   "xlabel_boxes": [
+    [
+     "8am",
+     [
+      135.3,
+      251.6,
+      170.3,
+      266.1
+     ]
+    ],
+    [
+     "9am",
+     [
+      230.0,
+      251.6,
+      265.0,
+      266.1
+     ]
+    ],
+    [
+     "10am",
+     [
+      333.5,
+      251.6,
+      374.8,
+      266.1
+     ]
+    ]
+   ],
+   "ylabel_boxes": [
+    [
+     "70",
+     [
+      58.0,
+      235.1,
+      79.0,
+      248.7
+     ]
+    ],
+    [
+     "180",
+     [
+      51.8,
+      189.4,
+      79.0,
+      203.0
+     ]
+    ]
+   ],
+   "chips": {
+    "bpm": {
+     "glyph_ink": [
+      70.0,
+      106.5,
+      90.0,
+      124.25
+     ],
+     "value_ink": [
+      70.38,
+      128.55,
+      89.62,
+      141.3
+     ],
+     "gap_glyph_to_value": 4.3,
+     "value_width": 19.24,
+     "column_width": 51.6
+    },
+    "IOB": {
+     "glyph_ink": [
+      218.5,
+      340.5,
+      231.5,
+      360.75
+     ],
+     "value_ink": [
+      206.5,
+      365.05,
+      243.5,
+      377.8
+     ],
+     "gap_glyph_to_value": 4.3,
+     "value_width": 37.0,
+     "column_width": 51.6
+    },
+    "steps": {
+     "glyph_ink": [
+      361.0,
+      106.38,
+      380.75,
+      122.62
+     ],
+     "value_ink": [
+      349.25,
+      126.8,
+      390.75,
+      142.3
+     ],
+     "gap_glyph_to_value": 4.18,
+     "value_width": 41.5,
+     "column_width": 51.6
+    }
+   },
+   "num_scale": 1.0,
+   "glucose_kind": "neutral",
+   "number_ink": [
+    176.25,
+    113.5,
+    273.75,
+    124.5
+   ],
+   "number_ink_center_x": 225.0,
+   "time_ink_center_x": 225.0,
+   "time_ink": [
+    146.88,
+    31.62,
+    303.12,
+    78.38
+   ],
+   "status_pill": [
+    154.2,
+    155.5,
+    295.8,
+    182.5
+   ],
+   "status_text_px": 24
+  },
+  "aod": {
+   "state": "stale-replaced",
+   "chevrons": [],
+   "xlabel_boxes": [
+    [
+     "8am",
+     [
+      138.8,
+      253.6,
+      166.8,
+      264.1
+     ]
+    ],
+    [
+     "9am",
+     [
+      233.5,
+      253.6,
+      261.5,
+      264.1
+     ]
+    ],
+    [
+     "10am",
+     [
+      339.0,
+      253.6,
+      373.3,
+      264.1
+     ]
+    ]
+   ],
+   "chips": {
+    "bpm": {
+     "value_width": 19.25,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.25
+    },
+    "IOB": {
+     "value_width": 37.0,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.0
+    },
+    "steps": {
+     "value_width": 41.5,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.25
+    }
+   },
+   "time_ink_center_x": 225.0,
+   "num_scale": 1.0,
+   "glucose_kind": "neutral",
+   "number_ink": [
+    176.25,
+    113.5,
+    273.75,
+    124.5
+   ],
+   "number_ink_center_x": 225.0,
+   "status_ink": [
+    166.2,
+    155.6,
+    283.8,
+    178.4
+   ]
+  },
+  "aod_lit_percent": 11.41,
+  "aod_mean_value_percent": 4.15
+ },
+ "phone-disconnected": {
+  "active": {
+   "state": "phone-disconnected",
+   "chevrons": [],
+   "xlabel_boxes": [
+    [
+     "8am",
+     [
+      135.3,
+      251.6,
+      170.3,
+      266.1
+     ]
+    ],
+    [
+     "9am",
+     [
+      230.0,
+      251.6,
+      265.0,
+      266.1
+     ]
+    ],
+    [
+     "10am",
+     [
+      333.5,
+      251.6,
+      374.8,
+      266.1
+     ]
+    ]
+   ],
+   "ylabel_boxes": [
+    [
+     "70",
+     [
+      58.0,
+      235.1,
+      79.0,
+      248.7
+     ]
+    ],
+    [
+     "180",
+     [
+      51.8,
+      189.4,
+      79.0,
+      203.0
+     ]
+    ]
+   ],
+   "chips": {
+    "bpm": {
+     "glyph_ink": [
+      70.0,
+      106.5,
+      90.0,
+      124.25
+     ],
+     "value_ink": [
+      70.38,
+      128.55,
+      89.62,
+      141.3
+     ],
+     "gap_glyph_to_value": 4.3,
+     "value_width": 19.24,
+     "column_width": 51.6
+    },
+    "IOB": {
+     "glyph_ink": [
+      215.0,
+      340.25,
+      235.0,
+      371.25
+     ],
+     "value_ink": [
+      218.25,
+      375.3,
+      231.75,
+      377.8
+     ],
+     "gap_glyph_to_value": 4.05,
+     "value_width": 13.5,
+     "column_width": 51.6
+    },
+    "steps": {
+     "glyph_ink": [
+      361.0,
+      106.38,
+      380.75,
+      122.62
+     ],
+     "value_ink": [
+      349.25,
+      126.8,
+      390.75,
+      142.3
+     ],
+     "gap_glyph_to_value": 4.18,
+     "value_width": 41.5,
+     "column_width": 51.6
+    }
+   },
+   "num_scale": 1.0,
+   "glucose_kind": "neutral",
+   "number_ink": [
+    176.25,
+    113.5,
+    273.75,
+    124.5
+   ],
+   "number_ink_center_x": 225.0,
+   "time_ink_center_x": 225.0,
+   "time_ink": [
+    146.88,
+    31.62,
+    303.12,
+    78.38
+   ],
+   "status_pill": [
+    161.8,
+    155.5,
+    288.2,
+    182.5
+   ],
+   "status_text_px": 24
+  },
+  "aod": {
+   "state": "phone-disconnected",
+   "chevrons": [],
+   "xlabel_boxes": [
+    [
+     "8am",
+     [
+      138.8,
+      253.6,
+      166.8,
+      264.1
+     ]
+    ],
+    [
+     "9am",
+     [
+      233.5,
+      253.6,
+      261.5,
+      264.1
+     ]
+    ],
+    [
+     "10am",
+     [
+      339.0,
+      253.6,
+      373.3,
+      264.1
+     ]
+    ]
+   ],
+   "chips": {
+    "bpm": {
+     "value_width": 19.25,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.25
+    },
+    "IOB": {
+     "value_width": 13.5,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.12
+    },
+    "steps": {
+     "value_width": 41.5,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.25
+    }
+   },
+   "time_ink_center_x": 225.0,
+   "num_scale": 1.0,
+   "glucose_kind": "neutral",
+   "number_ink": [
+    176.25,
+    113.5,
+    273.75,
+    124.5
+   ],
+   "number_ink_center_x": 225.0,
+   "status_ink": [
+    173.8,
+    158.1,
+    276.2,
+    175.9
+   ]
+  },
+  "aod_lit_percent": 10.58,
+  "aod_mean_value_percent": 3.75
+ },
+ "warmup": {
+  "active": {
+   "state": "warmup",
+   "chevrons": [],
+   "xlabel_boxes": [
+    [
+     "8am",
+     [
+      135.3,
+      251.6,
+      170.3,
+      266.1
+     ]
+    ],
+    [
+     "9am",
+     [
+      230.0,
+      251.6,
+      265.0,
+      266.1
+     ]
+    ],
+    [
+     "10am",
+     [
+      333.5,
+      251.6,
+      374.8,
+      266.1
+     ]
+    ]
+   ],
+   "ylabel_boxes": [
+    [
+     "70",
+     [
+      58.0,
+      235.1,
+      79.0,
+      248.7
+     ]
+    ],
+    [
+     "180",
+     [
+      51.8,
+      189.4,
+      79.0,
+      203.0
+     ]
+    ]
+   ],
+   "chips": {
+    "bpm": {
+     "glyph_ink": [
+      70.0,
+      106.5,
+      90.0,
+      124.25
+     ],
+     "value_ink": [
+      70.38,
+      128.55,
+      89.62,
+      141.3
+     ],
+     "gap_glyph_to_value": 4.3,
+     "value_width": 19.24,
+     "column_width": 51.6
+    },
+    "IOB": {
+     "glyph_ink": [
+      218.5,
+      340.5,
+      231.5,
+      360.75
+     ],
+     "value_ink": [
+      206.5,
+      365.05,
+      243.5,
+      377.8
+     ],
+     "gap_glyph_to_value": 4.3,
+     "value_width": 37.0,
+     "column_width": 51.6
+    },
+    "steps": {
+     "glyph_ink": [
+      361.0,
+      106.38,
+      380.75,
+      122.62
+     ],
+     "value_ink": [
+      349.25,
+      126.8,
+      390.75,
+      142.3
+     ],
+     "gap_glyph_to_value": 4.18,
+     "value_width": 41.5,
+     "column_width": 51.6
+    }
+   },
+   "num_scale": 1.0,
+   "glucose_kind": "neutral",
+   "number_ink": [
+    176.25,
+    113.5,
+    273.75,
+    124.5
+   ],
+   "number_ink_center_x": 225.0,
+   "time_ink_center_x": 225.0,
+   "time_ink": [
+    146.88,
+    31.62,
+    303.12,
+    78.38
+   ],
+   "status_pill": [
+    164.9,
+    155.5,
+    285.1,
+    182.5
+   ],
+   "status_text_px": 24
+  },
+  "aod": {
+   "state": "warmup",
+   "chevrons": [],
+   "xlabel_boxes": [
+    [
+     "8am",
+     [
+      138.8,
+      253.6,
+      166.8,
+      264.1
+     ]
+    ],
+    [
+     "9am",
+     [
+      233.5,
+      253.6,
+      261.5,
+      264.1
+     ]
+    ],
+    [
+     "10am",
+     [
+      339.0,
+      253.6,
+      373.3,
+      264.1
+     ]
+    ]
+   ],
+   "chips": {
+    "bpm": {
+     "value_width": 19.25,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.25
+    },
+    "IOB": {
+     "value_width": 37.0,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.0
+    },
+    "steps": {
+     "value_width": 41.5,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.25
+    }
+   },
+   "time_ink_center_x": 225.0,
+   "num_scale": 1.0,
+   "glucose_kind": "neutral",
+   "number_ink": [
+    176.25,
+    113.5,
+    273.75,
+    124.5
+   ],
+   "number_ink_center_x": 225.0,
+   "status_ink": [
+    176.9,
+    155.8,
+    273.1,
+    178.2
+   ]
+  },
+  "aod_lit_percent": 12.06,
+  "aod_mean_value_percent": 4.98
+ },
+ "low-word": {
+  "active": {
+   "state": "low-word",
+   "chevrons": [],
+   "xlabel_boxes": [
+    [
+     "8am",
+     [
+      135.3,
+      251.6,
+      170.3,
+      266.1
+     ]
+    ],
+    [
+     "9am",
+     [
+      230.0,
+      251.6,
+      265.0,
+      266.1
+     ]
+    ],
+    [
+     "10am",
+     [
+      333.5,
+      251.6,
+      374.8,
+      266.1
+     ]
+    ]
+   ],
+   "ylabel_boxes": [
+    [
+     "70",
+     [
+      58.0,
+      235.1,
+      79.0,
+      248.7
+     ]
+    ],
+    [
+     "180",
+     [
+      51.8,
+      189.4,
+      79.0,
+      203.0
+     ]
+    ]
+   ],
+   "chips": {
+    "bpm": {
+     "glyph_ink": [
+      70.0,
+      106.5,
+      90.0,
+      124.25
+     ],
+     "value_ink": [
+      70.38,
+      128.55,
+      89.62,
+      141.3
+     ],
+     "gap_glyph_to_value": 4.3,
+     "value_width": 19.24,
+     "column_width": 51.6
+    },
+    "IOB": {
+     "glyph_ink": [
+      218.5,
+      340.5,
+      231.5,
+      360.75
+     ],
+     "value_ink": [
+      206.5,
+      365.05,
+      243.5,
+      377.8
+     ],
+     "gap_glyph_to_value": 4.3,
+     "value_width": 37.0,
+     "column_width": 51.6
+    },
+    "steps": {
+     "glyph_ink": [
+      361.0,
+      106.38,
+      380.75,
+      122.62
+     ],
+     "value_ink": [
+      349.25,
+      126.8,
+      390.75,
+      142.3
+     ],
+     "gap_glyph_to_value": 4.18,
+     "value_width": 41.5,
+     "column_width": 51.6
+    }
+   },
+   "num_scale": 1.0,
+   "glucose_kind": "low",
+   "number_ink": [
+    137.75,
+    89.62,
+    312.25,
+    148.38
+   ],
+   "number_ink_center_x": 225.0,
+   "underline_y": [
+    151.8,
+    154.2
+   ],
+   "time_ink_center_x": 225.0,
+   "time_ink": [
+    146.88,
+    31.62,
+    303.12,
+    78.38
+   ],
+   "unit_ink": [
+    179.88,
+    161.62,
+    270.12,
+    177.38
+   ],
+   "unit_ink_center_x": 225.0,
+   "age_pill": [
+    276.12,
+    161.18,
+    322.88,
+    177.82
+   ],
+   "age_clearance_to_chip": 14.12,
+   "age_font_px": 14
+  },
+  "aod": {
+   "state": "low-word",
+   "chevrons": [],
+   "xlabel_boxes": [
+    [
+     "8am",
+     [
+      138.8,
+      253.6,
+      166.8,
+      264.1
+     ]
+    ],
+    [
+     "9am",
+     [
+      233.5,
+      253.6,
+      261.5,
+      264.1
+     ]
+    ],
+    [
+     "10am",
+     [
+      339.0,
+      253.6,
+      373.3,
+      264.1
+     ]
+    ]
+   ],
+   "chips": {
+    "bpm": {
+     "value_width": 19.25,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.25
+    },
+    "IOB": {
+     "value_width": 37.0,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.0
+    },
+    "steps": {
+     "value_width": 41.5,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.25
+    }
+   },
+   "time_ink_center_x": 225.0,
+   "num_scale": 1.0,
+   "glucose_kind": "low",
+   "number_ink": [
+    137.75,
+    89.62,
+    312.25,
+    148.38
+   ],
+   "number_ink_center_x": 225.0,
+   "unit_ink": [
+    179.88,
+    161.62,
+    270.12,
+    177.38
+   ],
+   "unit_ink_center_x": 225.0,
+   "age_pill": [
+    276.12,
+    161.18,
+    322.88,
+    177.82
+   ],
+   "age_clearance_to_chip": 14.12,
+   "age_font_px": 14
+  },
+  "aod_lit_percent": 12.92,
+  "aod_mean_value_percent": 4.58
+ },
+ "high-word": {
+  "active": {
+   "state": "high-word",
+   "chevrons": [
+    {
+     "x": 226.3,
+     "side": "top"
+    },
+    {
+     "x": 262.3,
+     "side": "top"
+    },
+    {
+     "x": 298.3,
+     "side": "top"
+    },
+    {
+     "x": 334.3,
+     "side": "top"
+    },
+    {
+     "x": 358.3,
+     "side": "top"
+    }
+   ],
+   "xlabel_boxes": [
+    [
+     "8am",
+     [
+      135.3,
+      251.6,
+      170.3,
+      266.1
+     ]
+    ],
+    [
+     "9am",
+     [
+      230.0,
+      251.6,
+      265.0,
+      266.1
+     ]
+    ],
+    [
+     "10am",
+     [
+      333.5,
+      251.6,
+      374.8,
+      266.1
+     ]
+    ]
+   ],
+   "ylabel_boxes": [
+    [
+     "70",
+     [
+      58.0,
+      235.1,
+      79.0,
+      248.7
+     ]
+    ],
+    [
+     "180",
+     [
+      51.8,
+      189.4,
+      79.0,
+      203.0
+     ]
+    ]
+   ],
+   "chips": {
+    "bpm": {
+     "glyph_ink": [
+      70.0,
+      106.5,
+      90.0,
+      124.25
+     ],
+     "value_ink": [
+      70.38,
+      128.55,
+      89.62,
+      141.3
+     ],
+     "gap_glyph_to_value": 4.3,
+     "value_width": 19.24,
+     "column_width": 51.6
+    },
+    "IOB": {
+     "glyph_ink": [
+      218.5,
+      340.5,
+      231.5,
+      360.75
+     ],
+     "value_ink": [
+      206.5,
+      365.05,
+      243.5,
+      377.8
+     ],
+     "gap_glyph_to_value": 4.3,
+     "value_width": 37.0,
+     "column_width": 51.6
+    },
+    "steps": {
+     "glyph_ink": [
+      361.0,
+      106.38,
+      380.75,
+      122.62
+     ],
+     "value_ink": [
+      349.25,
+      126.8,
+      390.75,
+      142.3
+     ],
+     "gap_glyph_to_value": 4.18,
+     "value_width": 41.5,
+     "column_width": 51.6
+    }
+   },
+   "num_scale": 1.0,
+   "glucose_kind": "high",
+   "number_ink": [
+    132.25,
+    89.62,
+    317.75,
+    148.38
+   ],
+   "number_ink_center_x": 225.0,
+   "underline_y": [
+    151.8,
+    154.2
+   ],
+   "time_ink_center_x": 225.0,
+   "time_ink": [
+    146.88,
+    31.62,
+    303.12,
+    78.38
+   ],
+   "unit_ink": [
+    172.62,
+    161.62,
+    277.38,
+    177.38
+   ],
+   "unit_ink_center_x": 225.0,
+   "age_pill": [
+    283.38,
+    161.18,
+    330.12,
+    177.82
+   ],
+   "age_clearance_to_chip": 6.88,
+   "age_font_px": 14
+  },
+  "aod": {
+   "state": "high-word",
+   "chevrons": [
+    {
+     "x": 226.3,
+     "side": "top"
+    },
+    {
+     "x": 262.3,
+     "side": "top"
+    },
+    {
+     "x": 298.3,
+     "side": "top"
+    },
+    {
+     "x": 334.3,
+     "side": "top"
+    },
+    {
+     "x": 362.3,
+     "side": "top"
+    }
+   ],
+   "xlabel_boxes": [
+    [
+     "8am",
+     [
+      138.8,
+      253.6,
+      166.8,
+      264.1
+     ]
+    ],
+    [
+     "9am",
+     [
+      233.5,
+      253.6,
+      261.5,
+      264.1
+     ]
+    ],
+    [
+     "10am",
+     [
+      339.0,
+      253.6,
+      373.3,
+      264.1
+     ]
+    ]
+   ],
+   "chips": {
+    "bpm": {
+     "value_width": 19.25,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.25
+    },
+    "IOB": {
+     "value_width": 37.0,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.0
+    },
+    "steps": {
+     "value_width": 41.5,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.25
+    }
+   },
+   "time_ink_center_x": 225.0,
+   "num_scale": 1.0,
+   "glucose_kind": "high",
+   "number_ink": [
+    132.25,
+    89.62,
+    317.75,
+    148.38
+   ],
+   "number_ink_center_x": 225.0,
+   "unit_ink": [
+    172.62,
+    161.62,
+    277.38,
+    177.38
+   ],
+   "unit_ink_center_x": 225.0,
+   "age_pill": [
+    283.38,
+    161.18,
+    330.12,
+    177.82
+   ],
+   "age_clearance_to_chip": 6.88,
+   "age_font_px": 14
+  },
+  "aod_lit_percent": 13.76,
+  "aod_mean_value_percent": 5.53
+ },
+ "high-250": {
+  "active": {
+   "state": "high-250",
+   "chevrons": [
+    {
+     "x": 326.2,
+     "side": "top"
+    },
+    {
+     "x": 358.2,
+     "side": "top"
+    }
+   ],
+   "xlabel_boxes": [
+    [
+     "8am",
+     [
+      135.3,
+      251.6,
+      170.3,
+      266.1
+     ]
+    ],
+    [
+     "9am",
+     [
+      230.0,
+      251.6,
+      265.0,
+      266.1
+     ]
+    ],
+    [
+     "10am",
+     [
+      333.5,
+      251.6,
+      374.8,
+      266.1
+     ]
+    ]
+   ],
+   "ylabel_boxes": [
+    [
+     "70",
+     [
+      58.0,
+      235.1,
+      79.0,
+      248.7
+     ]
+    ],
+    [
+     "180",
+     [
+      51.8,
+      189.4,
+      79.0,
+      203.0
+     ]
+    ]
+   ],
+   "chips": {
+    "bpm": {
+     "glyph_ink": [
+      70.0,
+      106.5,
+      90.0,
+      124.25
+     ],
+     "value_ink": [
+      70.38,
+      128.55,
+      89.62,
+      141.3
+     ],
+     "gap_glyph_to_value": 4.3,
+     "value_width": 19.24,
+     "column_width": 51.6
+    },
+    "IOB": {
+     "glyph_ink": [
+      218.5,
+      340.5,
+      231.5,
+      360.75
+     ],
+     "value_ink": [
+      206.5,
+      365.05,
+      243.5,
+      377.8
+     ],
+     "gap_glyph_to_value": 4.3,
+     "value_width": 37.0,
+     "column_width": 51.6
+    },
+    "steps": {
+     "glyph_ink": [
+      361.0,
+      106.38,
+      380.75,
+      122.62
+     ],
+     "value_ink": [
+      349.25,
+      126.8,
+      390.75,
+      142.3
+     ],
+     "gap_glyph_to_value": 4.18,
+     "value_width": 41.5,
+     "column_width": 51.6
+    }
+   },
+   "num_scale": 1.0,
+   "glucose_kind": "high",
+   "number_ink": [
+    152.62,
+    89.62,
+    297.38,
+    148.38
+   ],
+   "number_ink_center_x": 225.0,
+   "underline_y": [
+    151.8,
+    154.2
+   ],
+   "arrow_scale": 0.76,
+   "arrow_clearance_px": {
+    "chip": 3.33,
+    "number": 3.2,
+    "time": 24.78
+   },
+   "arrow_mid": [
+    320.1,
+    113.5
+   ],
+   "arrow": "Flat",
+   "time_ink_center_x": 225.0,
+   "time_ink": [
+    146.88,
+    31.62,
+    303.12,
+    78.38
+   ],
+   "unit_ink": [
+    193.75,
+    159.25,
+    256.25,
+    179.75
+   ],
+   "unit_ink_center_x": 225.0,
+   "age_pill": [
+    262.25,
+    161.18,
+    309.0,
+    177.82
+   ],
+   "age_clearance_to_chip": 28.0,
+   "age_font_px": 14
+  },
+  "aod": {
+   "state": "high-250",
+   "chevrons": [
+    {
+     "x": 326.2,
+     "side": "top"
+    },
+    {
+     "x": 362.2,
+     "side": "top"
+    }
+   ],
+   "xlabel_boxes": [
+    [
+     "8am",
+     [
+      138.8,
+      253.6,
+      166.8,
+      264.1
+     ]
+    ],
+    [
+     "9am",
+     [
+      233.5,
+      253.6,
+      261.5,
+      264.1
+     ]
+    ],
+    [
+     "10am",
+     [
+      339.0,
+      253.6,
+      373.3,
+      264.1
+     ]
+    ]
+   ],
+   "chips": {
+    "bpm": {
+     "value_width": 19.25,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.25
+    },
+    "IOB": {
+     "value_width": 37.0,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.0
+    },
+    "steps": {
+     "value_width": 41.5,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.25
+    }
+   },
+   "time_ink_center_x": 225.0,
+   "num_scale": 1.0,
+   "glucose_kind": "high",
+   "number_ink": [
+    152.62,
+    89.62,
+    297.38,
+    148.38
+   ],
+   "number_ink_center_x": 225.0,
+   "arrow_scale": 0.76,
+   "arrow_clearance_px": {
+    "chip": 3.33,
+    "number": 3.2,
+    "time": 24.78
+   },
+   "unit_ink": [
+    193.75,
+    159.25,
+    256.25,
+    179.75
+   ],
+   "unit_ink_center_x": 225.0,
+   "age_pill": [
+    262.25,
+    161.18,
+    309.0,
+    177.82
+   ],
+   "age_clearance_to_chip": 28.0,
+   "age_font_px": 14
+  },
+  "aod_lit_percent": 12.92,
+  "aod_mean_value_percent": 5.16
+ },
+ "high-450": {
+  "active": {
+   "state": "high-450",
+   "chevrons": [
+    {
+     "x": 124.4,
+     "side": "top"
+    },
+    {
+     "x": 160.4,
+     "side": "top"
+    },
+    {
+     "x": 196.4,
+     "side": "top"
+    },
+    {
+     "x": 232.4,
+     "side": "top"
+    },
+    {
+     "x": 268.4,
+     "side": "top"
+    },
+    {
+     "x": 304.4,
+     "side": "top"
+    },
+    {
+     "x": 340.4,
+     "side": "top"
+    }
+   ],
+   "xlabel_boxes": [
+    [
+     "8am",
+     [
+      135.3,
+      251.6,
+      170.3,
+      266.1
+     ]
+    ],
+    [
+     "9am",
+     [
+      230.0,
+      251.6,
+      265.0,
+      266.1
+     ]
+    ],
+    [
+     "10am",
+     [
+      333.5,
+      251.6,
+      374.8,
+      266.1
+     ]
+    ]
+   ],
+   "ylabel_boxes": [
+    [
+     "70",
+     [
+      58.0,
+      235.1,
+      79.0,
+      248.7
+     ]
+    ],
+    [
+     "180",
+     [
+      51.8,
+      189.4,
+      79.0,
+      203.0
+     ]
+    ]
+   ],
+   "chips": {
+    "bpm": {
+     "glyph_ink": [
+      70.0,
+      106.5,
+      90.0,
+      124.25
+     ],
+     "value_ink": [
+      70.38,
+      128.55,
+      89.62,
+      141.3
+     ],
+     "gap_glyph_to_value": 4.3,
+     "value_width": 19.24,
+     "column_width": 51.6
+    },
+    "IOB": {
+     "glyph_ink": [
+      218.5,
+      340.5,
+      231.5,
+      360.75
+     ],
+     "value_ink": [
+      206.5,
+      365.05,
+      243.5,
+      377.8
+     ],
+     "gap_glyph_to_value": 4.3,
+     "value_width": 37.0,
+     "column_width": 51.6
+    },
+    "steps": {
+     "glyph_ink": [
+      361.0,
+      106.38,
+      380.75,
+      122.62
+     ],
+     "value_ink": [
+      349.25,
+      126.8,
+      390.75,
+      142.3
+     ],
+     "gap_glyph_to_value": 4.18,
+     "value_width": 41.5,
+     "column_width": 51.6
+    }
+   },
+   "num_scale": 1.0,
+   "glucose_kind": "high",
+   "number_ink": [
+    150.25,
+    89.62,
+    299.75,
+    148.38
+   ],
+   "number_ink_center_x": 225.0,
+   "underline_y": [
+    151.8,
+    154.2
+   ],
+   "arrow_scale": 0.76,
+   "arrow_clearance_px": {
+    "chip": 3.38,
+    "number": 3.2,
+    "time": 23.13
+   },
+   "arrow_mid": [
+    322.4,
+    109.5
+   ],
+   "arrow": "Flat",
+   "time_ink_center_x": 225.0,
+   "time_ink": [
+    146.88,
+    31.62,
+    303.12,
+    78.38
+   ],
+   "unit_ink": [
+    193.75,
+    159.25,
+    256.25,
+    179.75
+   ],
+   "unit_ink_center_x": 225.0,
+   "age_pill": [
+    262.25,
+    161.18,
+    309.0,
+    177.82
+   ],
+   "age_clearance_to_chip": 28.0,
+   "age_font_px": 14
+  },
+  "aod": {
+   "state": "high-450",
+   "chevrons": [
+    {
+     "x": 124.4,
+     "side": "top"
+    },
+    {
+     "x": 160.4,
+     "side": "top"
+    },
+    {
+     "x": 196.4,
+     "side": "top"
+    },
+    {
+     "x": 232.4,
+     "side": "top"
+    },
+    {
+     "x": 268.4,
+     "side": "top"
+    },
+    {
+     "x": 304.4,
+     "side": "top"
+    },
+    {
+     "x": 340.4,
+     "side": "top"
+    }
+   ],
+   "xlabel_boxes": [
+    [
+     "8am",
+     [
+      138.8,
+      253.6,
+      166.8,
+      264.1
+     ]
+    ],
+    [
+     "9am",
+     [
+      233.5,
+      253.6,
+      261.5,
+      264.1
+     ]
+    ],
+    [
+     "10am",
+     [
+      339.0,
+      253.6,
+      373.3,
+      264.1
+     ]
+    ]
+   ],
+   "chips": {
+    "bpm": {
+     "value_width": 19.25,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.25
+    },
+    "IOB": {
+     "value_width": 37.0,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.0
+    },
+    "steps": {
+     "value_width": 41.5,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.25
+    }
+   },
+   "time_ink_center_x": 225.0,
+   "num_scale": 1.0,
+   "glucose_kind": "high",
+   "number_ink": [
+    150.25,
+    89.62,
+    299.75,
+    148.38
+   ],
+   "number_ink_center_x": 225.0,
+   "arrow_scale": 0.76,
+   "arrow_clearance_px": {
+    "chip": 3.38,
+    "number": 3.2,
+    "time": 23.13
+   },
+   "unit_ink": [
+    193.75,
+    159.25,
+    256.25,
+    179.75
+   ],
+   "unit_ink_center_x": 225.0,
+   "age_pill": [
+    262.25,
+    161.18,
+    309.0,
+    177.82
+   ],
+   "age_clearance_to_chip": 28.0,
+   "age_font_px": 14
+  },
+  "aod_lit_percent": 12.76,
+  "aod_mean_value_percent": 5.1
+ },
+ "low-58": {
+  "active": {
+   "state": "low-58",
+   "chevrons": [
+    {
+     "x": 181.9,
+     "side": "bot"
+    },
+    {
+     "x": 209.9,
+     "side": "bot"
+    }
+   ],
+   "xlabel_boxes": [
+    [
+     "8am",
+     [
+      135.3,
+      251.6,
+      170.3,
+      266.1
+     ]
+    ],
+    [
+     "9am",
+     [
+      230.0,
+      251.6,
+      265.0,
+      266.1
+     ]
+    ],
+    [
+     "10am",
+     [
+      333.5,
+      251.6,
+      374.8,
+      266.1
+     ]
+    ]
+   ],
+   "ylabel_boxes": [
+    [
+     "70",
+     [
+      58.0,
+      235.1,
+      79.0,
+      248.7
+     ]
+    ],
+    [
+     "180",
+     [
+      51.8,
+      189.4,
+      79.0,
+      203.0
+     ]
+    ]
+   ],
+   "chips": {
+    "bpm": {
+     "glyph_ink": [
+      70.0,
+      106.5,
+      90.0,
+      124.25
+     ],
+     "value_ink": [
+      70.38,
+      128.55,
+      89.62,
+      141.3
+     ],
+     "gap_glyph_to_value": 4.3,
+     "value_width": 19.24,
+     "column_width": 51.6
+    },
+    "IOB": {
+     "glyph_ink": [
+      218.5,
+      340.5,
+      231.5,
+      360.75
+     ],
+     "value_ink": [
+      206.5,
+      365.05,
+      243.5,
+      377.8
+     ],
+     "gap_glyph_to_value": 4.3,
+     "value_width": 37.0,
+     "column_width": 51.6
+    },
+    "steps": {
+     "glyph_ink": [
+      361.0,
+      106.38,
+      380.75,
+      122.62
+     ],
+     "value_ink": [
+      349.25,
+      126.8,
+      390.75,
+      142.3
+     ],
+     "gap_glyph_to_value": 4.18,
+     "value_width": 41.5,
+     "column_width": 51.6
+    }
+   },
+   "num_scale": 1.0,
+   "glucose_kind": "low",
+   "number_ink": [
+    177.88,
+    89.62,
+    272.12,
+    148.38
+   ],
+   "number_ink_center_x": 225.0,
+   "underline_y": [
+    151.8,
+    154.2
+   ],
+   "arrow_scale": 1.0,
+   "arrow_clearance_px": {
+    "chip": 16.06,
+    "number": 10.61,
+    "time": 20.08
+   },
+   "arrow_mid": [
+    303.8,
+    119.5
+   ],
+   "arrow": "FortyFiveDown",
+   "time_ink_center_x": 225.0,
+   "time_ink": [
+    146.88,
+    31.62,
+    303.12,
+    78.38
+   ],
+   "unit_ink": [
+    193.75,
+    159.25,
+    256.25,
+    179.75
+   ],
+   "unit_ink_center_x": 225.0,
+   "age_pill": [
+    262.25,
+    161.18,
+    309.0,
+    177.82
+   ],
+   "age_clearance_to_chip": 28.0,
+   "age_font_px": 14
+  },
+  "aod": {
+   "state": "low-58",
+   "chevrons": [
+    {
+     "x": 177.9,
+     "side": "bot"
+    },
+    {
+     "x": 209.9,
+     "side": "bot"
+    }
+   ],
+   "xlabel_boxes": [
+    [
+     "8am",
+     [
+      138.8,
+      253.6,
+      166.8,
+      264.1
+     ]
+    ],
+    [
+     "9am",
+     [
+      233.5,
+      253.6,
+      261.5,
+      264.1
+     ]
+    ],
+    [
+     "10am",
+     [
+      339.0,
+      253.6,
+      373.3,
+      264.1
+     ]
+    ]
+   ],
+   "chips": {
+    "bpm": {
+     "value_width": 19.25,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.25
+    },
+    "IOB": {
+     "value_width": 37.0,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.0
+    },
+    "steps": {
+     "value_width": 41.5,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.25
+    }
+   },
+   "time_ink_center_x": 225.0,
+   "num_scale": 1.0,
+   "glucose_kind": "low",
+   "number_ink": [
+    177.88,
+    89.62,
+    272.12,
+    148.38
+   ],
+   "number_ink_center_x": 225.0,
+   "arrow_scale": 1.0,
+   "arrow_clearance_px": {
+    "chip": 16.06,
+    "number": 10.61,
+    "time": 20.08
+   },
+   "unit_ink": [
+    193.75,
+    159.25,
+    256.25,
+    179.75
+   ],
+   "unit_ink_center_x": 225.0,
+   "age_pill": [
+    262.25,
+    161.18,
+    309.0,
+    177.82
+   ],
+   "age_clearance_to_chip": 28.0,
+   "age_font_px": 14
+  },
+  "aod_lit_percent": 12.31,
+  "aod_mean_value_percent": 4.33
+ },
+ "in-range-132": {
+  "active": {
+   "state": "in-range-132",
+   "chevrons": [],
+   "xlabel_boxes": [
+    [
+     "8am",
+     [
+      135.3,
+      251.6,
+      170.3,
+      266.1
+     ]
+    ],
+    [
+     "9am",
+     [
+      230.0,
+      251.6,
+      265.0,
+      266.1
+     ]
+    ],
+    [
+     "10am",
+     [
+      333.5,
+      251.6,
+      374.8,
+      266.1
+     ]
+    ]
+   ],
+   "ylabel_boxes": [
+    [
+     "70",
+     [
+      58.0,
+      235.1,
+      79.0,
+      248.7
+     ]
+    ],
+    [
+     "180",
+     [
+      51.8,
+      189.4,
+      79.0,
+      203.0
+     ]
+    ]
+   ],
+   "chips": {
+    "bpm": {
+     "glyph_ink": [
+      70.0,
+      106.5,
+      90.0,
+      124.25
+     ],
+     "value_ink": [
+      70.38,
+      128.55,
+      89.62,
+      141.3
+     ],
+     "gap_glyph_to_value": 4.3,
+     "value_width": 19.24,
+     "column_width": 51.6
+    },
+    "IOB": {
+     "glyph_ink": [
+      218.5,
+      340.5,
+      231.5,
+      360.75
+     ],
+     "value_ink": [
+      206.5,
+      365.05,
+      243.5,
+      377.8
+     ],
+     "gap_glyph_to_value": 4.3,
+     "value_width": 37.0,
+     "column_width": 51.6
+    },
+    "steps": {
+     "glyph_ink": [
+      361.0,
+      106.38,
+      380.75,
+      122.62
+     ],
+     "value_ink": [
+      349.25,
+      126.8,
+      390.75,
+      142.3
+     ],
+     "gap_glyph_to_value": 4.18,
+     "value_width": 41.5,
+     "column_width": 51.6
+    }
+   },
+   "num_scale": 1.0,
+   "glucose_kind": "in-range",
+   "number_ink": [
+    162.12,
+    89.62,
+    287.88,
+    148.38
+   ],
+   "number_ink_center_x": 225.0,
+   "arrow_scale": 0.92,
+   "arrow_clearance_px": {
+    "chip": 3.07,
+    "number": 4.0,
+    "time": 25.41
+   },
+   "arrow_mid": [
+    314.6,
+    119.5
+   ],
+   "arrow": "Flat",
+   "time_ink_center_x": 225.0,
+   "time_ink": [
+    146.88,
+    31.62,
+    303.12,
+    78.38
+   ],
+   "unit_ink": [
+    193.75,
+    156.75,
+    256.25,
+    177.25
+   ],
+   "unit_ink_center_x": 225.0,
+   "age_pill": [
+    262.25,
+    158.68,
+    309.0,
+    175.32
+   ],
+   "age_clearance_to_chip": 28.0,
+   "age_font_px": 14
+  },
+  "aod": {
+   "state": "in-range-132",
+   "chevrons": [],
+   "xlabel_boxes": [
+    [
+     "8am",
+     [
+      138.8,
+      253.6,
+      166.8,
+      264.1
+     ]
+    ],
+    [
+     "9am",
+     [
+      233.5,
+      253.6,
+      261.5,
+      264.1
+     ]
+    ],
+    [
+     "10am",
+     [
+      339.0,
+      253.6,
+      373.3,
+      264.1
+     ]
+    ]
+   ],
+   "chips": {
+    "bpm": {
+     "value_width": 19.25,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.25
+    },
+    "IOB": {
+     "value_width": 37.0,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.0
+    },
+    "steps": {
+     "value_width": 41.5,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.25
+    }
+   },
+   "time_ink_center_x": 225.0,
+   "num_scale": 1.0,
+   "glucose_kind": "in-range",
+   "number_ink": [
+    162.12,
+    89.62,
+    287.88,
+    148.38
+   ],
+   "number_ink_center_x": 225.0,
+   "arrow_scale": 0.92,
+   "arrow_clearance_px": {
+    "chip": 3.07,
+    "number": 4.0,
+    "time": 25.41
+   },
+   "unit_ink": [
+    193.75,
+    156.75,
+    256.25,
+    177.25
+   ],
+   "unit_ink_center_x": 225.0,
+   "age_pill": [
+    262.25,
+    158.68,
+    309.0,
+    175.32
+   ],
+   "age_clearance_to_chip": 28.0,
+   "age_font_px": 14
+  },
+  "aod_lit_percent": 12.52,
+  "aod_mean_value_percent": 4.68
+ },
+ "in-range-98-down": {
+  "active": {
+   "state": "in-range-98-down",
+   "chevrons": [],
+   "xlabel_boxes": [
+    [
+     "8am",
+     [
+      135.3,
+      251.6,
+      170.3,
+      266.1
+     ]
+    ],
+    [
+     "9am",
+     [
+      230.0,
+      251.6,
+      265.0,
+      266.1
+     ]
+    ],
+    [
+     "10am",
+     [
+      333.5,
+      251.6,
+      374.8,
+      266.1
+     ]
+    ]
+   ],
+   "ylabel_boxes": [
+    [
+     "70",
+     [
+      58.0,
+      235.1,
+      79.0,
+      248.7
+     ]
+    ],
+    [
+     "180",
+     [
+      51.8,
+      189.4,
+      79.0,
+      203.0
+     ]
+    ]
+   ],
+   "chips": {
+    "bpm": {
+     "glyph_ink": [
+      70.0,
+      106.5,
+      90.0,
+      124.25
+     ],
+     "value_ink": [
+      70.38,
+      128.55,
+      89.62,
+      141.3
+     ],
+     "gap_glyph_to_value": 4.3,
+     "value_width": 19.24,
+     "column_width": 51.6
+    },
+    "IOB": {
+     "glyph_ink": [
+      218.5,
+      340.5,
+      231.5,
+      360.75
+     ],
+     "value_ink": [
+      206.5,
+      365.05,
+      243.5,
+      377.8
+     ],
+     "gap_glyph_to_value": 4.3,
+     "value_width": 37.0,
+     "column_width": 51.6
+    },
+    "steps": {
+     "glyph_ink": [
+      361.0,
+      106.38,
+      380.75,
+      122.62
+     ],
+     "value_ink": [
+      349.25,
+      126.8,
+      390.75,
+      142.3
+     ],
+     "gap_glyph_to_value": 4.18,
+     "value_width": 41.5,
+     "column_width": 51.6
+    }
+   },
+   "num_scale": 1.0,
+   "glucose_kind": "in-range",
+   "number_ink": [
+    177.12,
+    89.62,
+    272.88,
+    148.38
+   ],
+   "number_ink_center_x": 225.0,
+   "arrow_scale": 1.0,
+   "arrow_clearance_px": {
+    "chip": 16.51,
+    "number": 12.78,
+    "time": 16.86
+   },
+   "arrow_mid": [
+    304.6,
+    119.5
+   ],
+   "arrow": "SingleDown",
+   "time_ink_center_x": 225.0,
+   "time_ink": [
+    146.88,
+    31.62,
+    303.12,
+    78.38
+   ],
+   "unit_ink": [
+    193.75,
+    156.75,
+    256.25,
+    177.25
+   ],
+   "unit_ink_center_x": 225.0,
+   "age_pill": [
+    262.25,
+    158.68,
+    309.0,
+    175.32
+   ],
+   "age_clearance_to_chip": 28.0,
+   "age_font_px": 14
+  },
+  "aod": {
+   "state": "in-range-98-down",
+   "chevrons": [],
+   "xlabel_boxes": [
+    [
+     "8am",
+     [
+      138.8,
+      253.6,
+      166.8,
+      264.1
+     ]
+    ],
+    [
+     "9am",
+     [
+      233.5,
+      253.6,
+      261.5,
+      264.1
+     ]
+    ],
+    [
+     "10am",
+     [
+      339.0,
+      253.6,
+      373.3,
+      264.1
+     ]
+    ]
+   ],
+   "chips": {
+    "bpm": {
+     "value_width": 19.25,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.25
+    },
+    "IOB": {
+     "value_width": 37.0,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.0
+    },
+    "steps": {
+     "value_width": 41.5,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.25
+    }
+   },
+   "time_ink_center_x": 225.0,
+   "num_scale": 1.0,
+   "glucose_kind": "in-range",
+   "number_ink": [
+    177.12,
+    89.62,
+    272.88,
+    148.38
+   ],
+   "number_ink_center_x": 225.0,
+   "arrow_scale": 1.0,
+   "arrow_clearance_px": {
+    "chip": 16.51,
+    "number": 12.78,
+    "time": 16.86
+   },
+   "unit_ink": [
+    193.75,
+    156.75,
+    256.25,
+    177.25
+   ],
+   "unit_ink_center_x": 225.0,
+   "age_pill": [
+    262.25,
+    158.68,
+    309.0,
+    175.32
+   ],
+   "age_clearance_to_chip": 28.0,
+   "age_font_px": 14
+  },
+  "aod_lit_percent": 12.22,
+  "aod_mean_value_percent": 4.49
+ },
+ "urgent-low-example": {
+  "active": {
+   "state": "urgent-low-example",
+   "chevrons": [],
+   "xlabel_boxes": [
+    [
+     "8am",
+     [
+      135.3,
+      251.6,
+      170.3,
+      266.1
+     ]
+    ],
+    [
+     "9am",
+     [
+      230.0,
+      251.6,
+      265.0,
+      266.1
+     ]
+    ],
+    [
+     "10am",
+     [
+      333.5,
+      251.6,
+      374.8,
+      266.1
+     ]
+    ]
+   ],
+   "ylabel_boxes": [
+    [
+     "70",
+     [
+      58.0,
+      235.1,
+      79.0,
+      248.7
+     ]
+    ],
+    [
+     "180",
+     [
+      51.8,
+      189.4,
+      79.0,
+      203.0
+     ]
+    ]
+   ],
+   "chips": {
+    "bpm": {
+     "glyph_ink": [
+      70.0,
+      106.5,
+      90.0,
+      124.25
+     ],
+     "value_ink": [
+      70.38,
+      128.55,
+      89.62,
+      141.3
+     ],
+     "gap_glyph_to_value": 4.3,
+     "value_width": 19.24,
+     "column_width": 51.6
+    },
+    "IOB": {
+     "glyph_ink": [
+      218.5,
+      340.5,
+      231.5,
+      360.75
+     ],
+     "value_ink": [
+      206.5,
+      365.05,
+      243.5,
+      377.8
+     ],
+     "gap_glyph_to_value": 4.3,
+     "value_width": 37.0,
+     "column_width": 51.6
+    },
+    "steps": {
+     "glyph_ink": [
+      361.0,
+      106.38,
+      380.75,
+      122.62
+     ],
+     "value_ink": [
+      349.25,
+      126.8,
+      390.75,
+      142.3
+     ],
+     "gap_glyph_to_value": 4.18,
+     "value_width": 41.5,
+     "column_width": 51.6
+    }
+   },
+   "num_scale": 1.0,
+   "glucose_kind": "urgent-low",
+   "pill": [
+    170.5,
+    85.12,
+    279.5,
+    152.88
+   ],
+   "pill_radius": 33.88,
+   "pill_outline_px": 1.8,
+   "pill_fill": "#FFFFFF",
+   "pill_digits": "#D0234D",
+   "number_ink": [
+    176.5,
+    90.12,
+    273.5,
+    147.88
+   ],
+   "number_ink_center_x": 225.0,
+   "arrow_scale": 1.0,
+   "arrow_clearance_px": {
+    "chip": 14.69,
+    "number": 10.61,
+    "time": 20.08
+   },
+   "arrow_mid": [
+    305.2,
+    119.5
+   ],
+   "arrow": "FortyFiveDown",
+   "time_ink_center_x": 225.0,
+   "time_ink": [
+    146.88,
+    31.62,
+    303.12,
+    78.38
+   ],
+   "unit_ink": [
+    193.75,
+    159.25,
+    256.25,
+    179.75
+   ],
+   "unit_ink_center_x": 225.0,
+   "age_pill": [
+    262.25,
+    161.18,
+    309.0,
+    177.82
+   ],
+   "age_clearance_to_chip": 28.0,
+   "age_font_px": 14
+  },
+  "aod": {
+   "state": "urgent-low-example",
+   "chevrons": [],
+   "xlabel_boxes": [
+    [
+     "8am",
+     [
+      138.8,
+      253.6,
+      166.8,
+      264.1
+     ]
+    ],
+    [
+     "9am",
+     [
+      233.5,
+      253.6,
+      261.5,
+      264.1
+     ]
+    ],
+    [
+     "10am",
+     [
+      339.0,
+      253.6,
+      373.3,
+      264.1
+     ]
+    ]
+   ],
+   "chips": {
+    "bpm": {
+     "value_width": 19.25,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.25
+    },
+    "IOB": {
+     "value_width": 37.0,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.0
+    },
+    "steps": {
+     "value_width": 41.5,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.25
+    }
+   },
+   "time_ink_center_x": 225.0,
+   "num_scale": 1.0,
+   "glucose_kind": "urgent-low",
+   "pill": [
+    170.5,
+    85.12,
+    279.5,
+    152.88
+   ],
+   "pill_radius": 33.88,
+   "pill_mode": "fill-dim",
+   "pill_outline_px": 0,
+   "number_ink": [
+    176.5,
+    90.12,
+    273.5,
+    147.88
+   ],
+   "number_ink_center_x": 225.0,
+   "arrow_scale": 1.0,
+   "arrow_clearance_px": {
+    "chip": 14.69,
+    "number": 10.61,
+    "time": 20.08
+   },
+   "unit_ink": [
+    193.75,
+    159.25,
+    256.25,
+    179.75
+   ],
+   "unit_ink_center_x": 225.0,
+   "age_pill": [
+    262.25,
+    161.18,
+    309.0,
+    177.82
+   ],
+   "age_clearance_to_chip": 28.0,
+   "age_font_px": 14,
+   "pill_dim_factor": 0.85
+  },
+  "aod_lit_percent": 14.75,
+  "aod_mean_value_percent": 5.83
+ },
+ "window-peak-250": {
+  "active": {
+   "state": "window-peak-250",
+   "chevrons": [
+    {
+     "x": 213.4,
+     "side": "top"
+    },
+    {
+     "x": 249.4,
+     "side": "top"
+    },
+    {
+     "x": 285.4,
+     "side": "top"
+    },
+    {
+     "x": 321.4,
+     "side": "top"
+    }
+   ],
+   "xlabel_boxes": [
+    [
+     "8am",
+     [
+      135.3,
+      251.6,
+      170.3,
+      266.1
+     ]
+    ],
+    [
+     "9am",
+     [
+      230.0,
+      251.6,
+      265.0,
+      266.1
+     ]
+    ],
+    [
+     "10am",
+     [
+      333.5,
+      251.6,
+      374.8,
+      266.1
+     ]
+    ]
+   ],
+   "ylabel_boxes": [
+    [
+     "70",
+     [
+      58.0,
+      235.1,
+      79.0,
+      248.7
+     ]
+    ],
+    [
+     "180",
+     [
+      51.8,
+      189.4,
+      79.0,
+      203.0
+     ]
+    ]
+   ],
+   "chips": {
+    "bpm": {
+     "glyph_ink": [
+      70.0,
+      106.5,
+      90.0,
+      124.25
+     ],
+     "value_ink": [
+      70.38,
+      128.55,
+      89.62,
+      141.3
+     ],
+     "gap_glyph_to_value": 4.3,
+     "value_width": 19.24,
+     "column_width": 51.6
+    },
+    "IOB": {
+     "glyph_ink": [
+      218.5,
+      340.5,
+      231.5,
+      360.75
+     ],
+     "value_ink": [
+      206.5,
+      365.05,
+      243.5,
+      377.8
+     ],
+     "gap_glyph_to_value": 4.3,
+     "value_width": 37.0,
+     "column_width": 51.6
+    },
+    "steps": {
+     "glyph_ink": [
+      361.0,
+      106.38,
+      380.75,
+      122.62
+     ],
+     "value_ink": [
+      349.25,
+      126.8,
+      390.75,
+      142.3
+     ],
+     "gap_glyph_to_value": 4.18,
+     "value_width": 41.5,
+     "column_width": 51.6
+    }
+   },
+   "num_scale": 1.0,
+   "glucose_kind": "in-range",
+   "number_ink": [
+    161.0,
+    89.62,
+    289.0,
+    148.38
+   ],
+   "number_ink_center_x": 225.0,
+   "arrow_scale": 1.0,
+   "arrow_clearance_px": {
+    "chip": 3.2,
+    "number": 6.61,
+    "time": 20.17
+   },
+   "arrow_mid": [
+    316.7,
+    119.5
+   ],
+   "arrow": "FortyFiveDown",
+   "time_ink_center_x": 225.0,
+   "time_ink": [
+    146.88,
+    31.62,
+    303.12,
+    78.38
+   ],
+   "unit_ink": [
+    193.75,
+    156.75,
+    256.25,
+    177.25
+   ],
+   "unit_ink_center_x": 225.0,
+   "age_pill": [
+    262.25,
+    158.68,
+    309.0,
+    175.32
+   ],
+   "age_clearance_to_chip": 28.0,
+   "age_font_px": 14
+  },
+  "aod": {
+   "state": "window-peak-250",
+   "chevrons": [
+    {
+     "x": 213.4,
+     "side": "top"
+    },
+    {
+     "x": 249.4,
+     "side": "top"
+    },
+    {
+     "x": 285.4,
+     "side": "top"
+    },
+    {
+     "x": 321.4,
+     "side": "top"
+    }
+   ],
+   "xlabel_boxes": [
+    [
+     "8am",
+     [
+      138.8,
+      253.6,
+      166.8,
+      264.1
+     ]
+    ],
+    [
+     "9am",
+     [
+      233.5,
+      253.6,
+      261.5,
+      264.1
+     ]
+    ],
+    [
+     "10am",
+     [
+      339.0,
+      253.6,
+      373.3,
+      264.1
+     ]
+    ]
+   ],
+   "chips": {
+    "bpm": {
+     "value_width": 19.25,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.25
+    },
+    "IOB": {
+     "value_width": 37.0,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.0
+    },
+    "steps": {
+     "value_width": 41.5,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.25
+    }
+   },
+   "time_ink_center_x": 225.0,
+   "num_scale": 1.0,
+   "glucose_kind": "in-range",
+   "number_ink": [
+    161.0,
+    89.62,
+    289.0,
+    148.38
+   ],
+   "number_ink_center_x": 225.0,
+   "arrow_scale": 1.0,
+   "arrow_clearance_px": {
+    "chip": 3.2,
+    "number": 6.61,
+    "time": 20.17
+   },
+   "unit_ink": [
+    193.75,
+    156.75,
+    256.25,
+    177.25
+   ],
+   "unit_ink_center_x": 225.0,
+   "age_pill": [
+    262.25,
+    158.68,
+    309.0,
+    175.32
+   ],
+   "age_clearance_to_chip": 28.0,
+   "age_font_px": 14
+  },
+  "aod_lit_percent": 12.4,
+  "aod_mean_value_percent": 4.68
+ },
+ "window-dip-40": {
+  "active": {
+   "state": "window-dip-40",
+   "chevrons": [
+    {
+     "x": 182.0,
+     "side": "bot"
+    },
+    {
+     "x": 214.0,
+     "side": "bot"
+    }
+   ],
+   "xlabel_boxes": [
+    [
+     "8am",
+     [
+      135.3,
+      251.6,
+      170.3,
+      266.1
+     ]
+    ],
+    [
+     "9am",
+     [
+      230.0,
+      251.6,
+      265.0,
+      266.1
+     ]
+    ],
+    [
+     "10am",
+     [
+      333.5,
+      251.6,
+      374.8,
+      266.1
+     ]
+    ]
+   ],
+   "ylabel_boxes": [
+    [
+     "70",
+     [
+      58.0,
+      235.1,
+      79.0,
+      248.7
+     ]
+    ],
+    [
+     "180",
+     [
+      51.8,
+      189.4,
+      79.0,
+      203.0
+     ]
+    ]
+   ],
+   "chips": {
+    "bpm": {
+     "glyph_ink": [
+      70.0,
+      106.5,
+      90.0,
+      124.25
+     ],
+     "value_ink": [
+      70.38,
+      128.55,
+      89.62,
+      141.3
+     ],
+     "gap_glyph_to_value": 4.3,
+     "value_width": 19.24,
+     "column_width": 51.6
+    },
+    "IOB": {
+     "glyph_ink": [
+      218.5,
+      340.5,
+      231.5,
+      360.75
+     ],
+     "value_ink": [
+      206.5,
+      365.05,
+      243.5,
+      377.8
+     ],
+     "gap_glyph_to_value": 4.3,
+     "value_width": 37.0,
+     "column_width": 51.6
+    },
+    "steps": {
+     "glyph_ink": [
+      361.0,
+      106.38,
+      380.75,
+      122.62
+     ],
+     "value_ink": [
+      349.25,
+      126.8,
+      390.75,
+      142.3
+     ],
+     "gap_glyph_to_value": 4.18,
+     "value_width": 41.5,
+     "column_width": 51.6
+    }
+   },
+   "num_scale": 1.0,
+   "glucose_kind": "in-range",
+   "number_ink": [
+    171.0,
+    90.12,
+    279.0,
+    147.88
+   ],
+   "number_ink_center_x": 225.0,
+   "arrow_scale": 1.0,
+   "arrow_clearance_px": {
+    "chip": 13.06,
+    "number": 10.61,
+    "time": 26.05
+   },
+   "arrow_mid": [
+    310.7,
+    119.5
+   ],
+   "arrow": "FortyFiveUp",
+   "time_ink_center_x": 225.0,
+   "time_ink": [
+    146.88,
+    31.62,
+    303.12,
+    78.38
+   ],
+   "unit_ink": [
+    193.75,
+    156.75,
+    256.25,
+    177.25
+   ],
+   "unit_ink_center_x": 225.0,
+   "age_pill": [
+    262.25,
+    158.68,
+    309.0,
+    175.32
+   ],
+   "age_clearance_to_chip": 28.0,
+   "age_font_px": 14
+  },
+  "aod": {
+   "state": "window-dip-40",
+   "chevrons": [
+    {
+     "x": 178.0,
+     "side": "bot"
+    },
+    {
+     "x": 214.0,
+     "side": "bot"
+    }
+   ],
+   "xlabel_boxes": [
+    [
+     "8am",
+     [
+      138.8,
+      253.6,
+      166.8,
+      264.1
+     ]
+    ],
+    [
+     "9am",
+     [
+      233.5,
+      253.6,
+      261.5,
+      264.1
+     ]
+    ],
+    [
+     "10am",
+     [
+      339.0,
+      253.6,
+      373.3,
+      264.1
+     ]
+    ]
+   ],
+   "chips": {
+    "bpm": {
+     "value_width": 19.25,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.25
+    },
+    "IOB": {
+     "value_width": 37.0,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.0
+    },
+    "steps": {
+     "value_width": 41.5,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.25
+    }
+   },
+   "time_ink_center_x": 225.0,
+   "num_scale": 1.0,
+   "glucose_kind": "in-range",
+   "number_ink": [
+    171.0,
+    90.12,
+    279.0,
+    147.88
+   ],
+   "number_ink_center_x": 225.0,
+   "arrow_scale": 1.0,
+   "arrow_clearance_px": {
+    "chip": 13.06,
+    "number": 10.61,
+    "time": 26.05
+   },
+   "unit_ink": [
+    193.75,
+    156.75,
+    256.25,
+    177.25
+   ],
+   "unit_ink_center_x": 225.0,
+   "age_pill": [
+    262.25,
+    158.68,
+    309.0,
+    175.32
+   ],
+   "age_clearance_to_chip": 28.0,
+   "age_font_px": 14
+  },
+  "aod_lit_percent": 12.24,
+  "aod_mean_value_percent": 4.53
+ },
+ "large-font": {
+  "active": {
+   "state": "large-font",
+   "chevrons": [],
+   "xlabel_boxes": [
+    [
+     "8am",
+     [
+      132.4,
+      251.9,
+      173.2,
+      268.9
+     ]
+    ],
+    [
+     "10am",
+     [
+      334.9,
+      252.0,
+      383.4,
+      268.7
+     ]
+    ]
+   ],
+   "ylabel_boxes": [
+    [
+     "70",
+     [
+      54.2,
+      234.1,
+      79.0,
+      249.7
+     ]
+    ],
+    [
+     "180",
+     [
+      46.8,
+      188.4,
+      79.0,
+      204.0
+     ]
+    ]
+   ],
+   "chips": {
+    "bpm": {
+     "glyph_ink": [
+      66.75,
+      110.62,
+      93.25,
+      134.62
+     ],
+     "value_ink": [
+      68.75,
+      138.62,
+      91.25,
+      153.38
+     ],
+     "gap_glyph_to_value": 4.0,
+     "value_width": 22.5,
+     "column_width": 51.6
+    },
+    "IOB": {
+     "glyph_ink": [
+      217.25,
+      344.62,
+      232.75,
+      368.62
+     ],
+     "value_ink": [
+      203.0,
+      372.62,
+      247.0,
+      387.38
+     ],
+     "gap_glyph_to_value": 4.0,
+     "value_width": 44.0,
+     "column_width": 51.6
+    },
+    "steps": {
+     "glyph_ink": [
+      356.75,
+      109.12,
+      386.0,
+      132.88
+     ],
+     "value_ink": [
+      345.5,
+      136.88,
+      394.5,
+      154.88
+     ],
+     "gap_glyph_to_value": 4.0,
+     "value_width": 49.0,
+     "column_width": 51.6
+    }
+   },
+   "num_scale": 1.0,
+   "glucose_kind": "tiedye",
+   "number_ink": [
+    177.12,
+    89.62,
+    272.88,
+    148.38
+   ],
+   "number_ink_center_x": 225.0,
+   "arrow_mid": [
+    304.9,
+    123.0
+   ],
+   "arrow": "Flat",
+   "time_ink_center_x": 225.0,
+   "time_ink": [
+    146.88,
+    31.62,
+    303.12,
+    78.38
+   ],
+   "unit_ink": [
+    186.38,
+    154.25,
+    263.62,
+    179.75
+   ],
+   "unit_ink_center_x": 225.0,
+   "age_pill": [
+    269.62,
+    158.68,
+    316.38,
+    175.32
+   ],
+   "age_clearance_to_chip": 20.62,
+   "age_font_px": 14
+  },
+  "aod": {
+   "state": "large-font",
+   "chevrons": [],
+   "xlabel_boxes": [
+    [
+     "8am",
+     [
+      135.9,
+      253.9,
+      169.7,
+      266.9
+     ]
+    ],
+    [
+     "10am",
+     [
+      340.4,
+      254.0,
+      381.9,
+      266.7
+     ]
+    ]
+   ],
+   "chips": {
+    "bpm": {
+     "value_width": 22.5,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.0
+    },
+    "IOB": {
+     "value_width": 44.0,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.0
+    },
+    "steps": {
+     "value_width": 49.0,
+     "column_width": 53.0,
+     "gap_glyph_to_value": 4.0
+    }
+   },
+   "time_ink_center_x": 225.0,
+   "num_scale": 1.0,
+   "glucose_kind": "tiedye",
+   "number_ink": [
+    177.12,
+    89.62,
+    272.88,
+    148.38
+   ],
+   "number_ink_center_x": 225.0,
+   "unit_ink": [
+    186.38,
+    154.25,
+    263.62,
+    179.75
+   ],
+   "unit_ink_center_x": 225.0,
+   "age_pill": [
+    269.62,
+    158.68,
+    316.38,
+    175.32
+   ],
+   "age_clearance_to_chip": 20.62,
+   "age_font_px": 14
+  },
+  "aod_lit_percent": 12.28,
+  "aod_mean_value_percent": 4.58
+ }
+}

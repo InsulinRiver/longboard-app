@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Longboard</string>
+    <string name="full_name">Longboard by Insulin River</string>
+    <string name="tagline">Longboard rides the wave.</string>
+    <string name="guardrail">Research software. Not FDA-cleared. Longboard doesn\'t dose; your loop does. Check every number.</string>
+    <string name="order_time_accessibility_description">Longboard helps you read your own order on your screen. It can read the item names and amounts already shown on the order confirmation screen in certain restaurant apps, so it can show official carbohydrate counts on your phone. You can see and dismiss what was read. It reads only and does not tap or move around in other apps. It does not dose insulin. Research software; not FDA-cleared or approved.</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/order_time_accessibility_description"
+    android:isAccessibilityTool="false"
+    android:canPerformGestures="false"
+    android:canRetrieveWindowContent="true"
+    android:accessibilityEventTypes="typeWindowStateChanged|typeWindowContentChanged|typeViewTextChanged"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagReportViewIds"
+    android:notificationTimeout="100"
+    android:packageNames="com.mcdonalds.app,com.wendys.nutritiontool,com.sonic.sonicdrivein,com.chickfila.cfaflagship" />

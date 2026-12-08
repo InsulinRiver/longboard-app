@@ -1,0 +1,9 @@
+{
+  "_note": "Backtest only. Copy to local/simulated_answers.json (git-ignored). Write ONLY facts the user stated. 'rules' cover many receipts (e.g. 'my weekday lunches at these stores are all mine'); 'receipts' covers single receipts by message id (true = all mine, false = not all mine). Receipts no fact covers get no simulated answer.",
+  "user_id": "example-user",
+  "rules": [
+    {"days": ["Mon", "Tue"], "start": "11:00", "end": "13:00", "all_mine": true,
+     "stores": [{"chain": "mcdonalds", "store": "EXAMPLE TOWN, 123 EXAMPLE ST"}]}
+  ],
+  "receipts": {"example-message-id": false}
+}

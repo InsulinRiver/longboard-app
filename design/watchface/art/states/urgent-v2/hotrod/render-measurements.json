@@ -1,0 +1,293 @@
+{
+ "urgent": {
+  "kind": "urgent-low",
+  "aod_kind": "urgent-low",
+  "aod_lit": 14.18,
+  "aod_mean": 6.25,
+  "num_scale": 1.0,
+  "arrow": "FortyFiveDown",
+  "arrow_scale": 1.0,
+  "arrow_clear": {
+   "chip": 3.7,
+   "number": 9.61,
+   "time": 20.13
+  },
+  "number_ink": [
+   176.5,
+   90.12,
+   273.5,
+   147.88
+  ],
+  "geo": {
+   "plate": [
+    171.5,
+    87.42,
+    278.5,
+    150.57
+   ],
+   "outer": [
+    166.0,
+    81.92,
+    284.0,
+    156.07
+   ],
+   "key": [
+    164.5,
+    80.42,
+    285.5,
+    157.57
+   ],
+   "w": 5.5,
+   "c": 11.0,
+   "kind": "oct",
+   "k": 1.5
+  },
+  "tag": [
+   128.25,
+   160.5,
+   187.75,
+   183.5
+  ],
+  "age_pill": [
+   262.25,
+   163.68,
+   309.0,
+   180.32
+  ],
+  "unit_ink": [
+   193.75,
+   161.75,
+   256.25,
+   182.25
+  ],
+  "time_ink": [
+   146.88,
+   31.62,
+   303.12,
+   78.38
+  ],
+  "badge_dim": 1.0,
+  "unit": "mg/dL",
+  "status": null,
+  "age": "2 min",
+  "age_min": 2,
+  "number": "45",
+  "future": false
+ },
+ "lowflag": {
+  "kind": "urgent-low",
+  "aod_kind": "urgent-low",
+  "aod_lit": 14.8,
+  "aod_mean": 6.71,
+  "num_scale": 1.0,
+  "arrow": null,
+  "arrow_scale": null,
+  "arrow_clear": null,
+  "number_ink": [
+   137.75,
+   89.62,
+   312.25,
+   148.38
+  ],
+  "geo": {
+   "plate": [
+    132.75,
+    86.92,
+    317.25,
+    151.07
+   ],
+   "outer": [
+    127.25,
+    81.42,
+    322.75,
+    156.57
+   ],
+   "key": [
+    125.75,
+    79.92,
+    324.25,
+    158.07
+   ],
+   "w": 5.5,
+   "c": 11.0,
+   "kind": "oct",
+   "k": 1.5
+  },
+  "tag": null,
+  "age_pill": [
+   276.12,
+   163.68,
+   322.88,
+   180.32
+  ],
+  "unit_ink": [
+   179.88,
+   164.12,
+   270.12,
+   179.88
+  ],
+  "time_ink": [
+   146.88,
+   31.62,
+   303.12,
+   78.38
+  ],
+  "badge_dim": 1.0,
+  "unit": "below 40",
+  "status": null,
+  "age": "2 min",
+  "age_min": 2,
+  "number": "LOW",
+  "future": false
+ },
+ "10min": {
+  "kind": "urgent-low",
+  "aod_kind": "urgent-low",
+  "aod_lit": 14.22,
+  "aod_mean": 6.19,
+  "num_scale": 1.0,
+  "arrow": "FortyFiveDown",
+  "arrow_scale": 1.0,
+  "arrow_clear": {
+   "chip": 3.7,
+   "number": 9.61,
+   "time": 20.13
+  },
+  "number_ink": [
+   176.5,
+   90.12,
+   273.5,
+   147.88
+  ],
+  "geo": {
+   "plate": [
+    171.5,
+    87.42,
+    278.5,
+    150.57
+   ],
+   "outer": [
+    166.0,
+    81.92,
+    284.0,
+    156.07
+   ],
+   "key": [
+    164.5,
+    80.42,
+    285.5,
+    157.57
+   ],
+   "w": 5.5,
+   "c": 11.0,
+   "kind": "oct",
+   "k": 1.5
+  },
+  "tag": [
+   128.25,
+   160.5,
+   187.75,
+   183.5
+  ],
+  "age_pill": [
+   262.25,
+   163.55,
+   315.5,
+   180.45
+  ],
+  "unit_ink": [
+   193.75,
+   161.75,
+   256.25,
+   182.25
+  ],
+  "time_ink": [
+   146.88,
+   31.62,
+   303.12,
+   78.38
+  ],
+  "badge_dim": 0.62,
+  "unit": "mg/dL",
+  "status": null,
+  "age": "10 min",
+  "age_min": 10,
+  "number": "45",
+  "future": false
+ },
+ "stale": {
+  "kind": "neutral",
+  "aod_kind": "neutral",
+  "aod_lit": 11.21,
+  "aod_mean": 4.08,
+  "num_scale": 1.0,
+  "arrow": null,
+  "arrow_scale": null,
+  "arrow_clear": null,
+  "number_ink": [
+   176.25,
+   113.5,
+   273.75,
+   124.5
+  ],
+  "geo": null,
+  "tag": null,
+  "age_pill": null,
+  "unit_ink": null,
+  "time_ink": [
+   146.88,
+   31.62,
+   303.12,
+   78.38
+  ],
+  "badge_dim": null,
+  "unit": "mg/dL",
+  "status": "15 min ago",
+  "age": null,
+  "age_min": 15,
+  "number": "---",
+  "future": false
+ },
+ "future": {
+  "kind": "low",
+  "aod_kind": "low",
+  "aod_lit": 11.76,
+  "aod_mean": 4.06,
+  "num_scale": 1.0,
+  "arrow": "FortyFiveDown",
+  "arrow_scale": 1.0,
+  "arrow_clear": {
+   "chip": 14.69,
+   "number": 10.61,
+   "time": 20.08
+  },
+  "number_ink": [
+   176.5,
+   90.12,
+   273.5,
+   147.88
+  ],
+  "geo": null,
+  "tag": null,
+  "age_pill": null,
+  "unit_ink": [
+   193.75,
+   161.75,
+   256.25,
+   182.25
+  ],
+  "time_ink": [
+   146.88,
+   31.62,
+   303.12,
+   78.38
+  ],
+  "badge_dim": null,
+  "unit": "mg/dL",
+  "status": null,
+  "age": null,
+  "age_min": -3,
+  "number": "45",
+  "future": true
+ }
+}

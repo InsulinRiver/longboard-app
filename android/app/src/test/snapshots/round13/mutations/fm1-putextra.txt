@@ -1,0 +1,12 @@
+diff --git a/android/app/src/main/java/io/insulinriver/cairn/test/aaps/AapsOpener.kt b/android/app/src/main/java/io/insulinriver/cairn/test/aaps/AapsOpener.kt
+index e8138b8..7f88c91 100644
+--- a/android/app/src/main/java/io/insulinriver/cairn/test/aaps/AapsOpener.kt
++++ b/android/app/src/main/java/io/insulinriver/cairn/test/aaps/AapsOpener.kt
+@@ -52,6 +52,7 @@ fun aapsLaunchIntent(context: Context, packageName: String? = null): Intent? {
+     for (category in spec.categories) intent.addCategory(category)
+     intent.setPackage(spec.packageName)
+     intent.setClassName(activity.packageName, className)
++    intent.putExtra("carbs", 45)
+     return intent
+ }
+ 

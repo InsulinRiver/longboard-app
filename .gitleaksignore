@@ -1,0 +1,10 @@
+# Menu-item ids in a JSON field named "key". Not credentials.
+android/app/src/main/assets/nutrition/nutrition.json:generic-api-key:11
+android/app/src/main/assets/nutrition/nutrition.json:generic-api-key:19
+android/app/src/main/assets/nutrition/nutrition.json:generic-api-key:27
+android/app/src/main/assets/nutrition/nutrition.json:generic-api-key:155
+android/app/src/main/assets/nutrition/nutrition.json:generic-api-key:163
+android/app/src/main/assets/nutrition/nutrition.json:generic-api-key:171
+android/app/src/main/assets/nutrition/nutrition.json:generic-api-key:187
+# SHA-1 of the word "test", used as a fake read token in a unit test.
+tests/test_behavior.py:generic-api-key:342

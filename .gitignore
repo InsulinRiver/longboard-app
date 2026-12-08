@@ -1,0 +1,65 @@
+data/
+# Scraped chain HTML, PDFs, and API JSON. Derived catalog JSON is what ships.
+catalog/official/raw/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.sqlite
+.venv/
+# Private, never in git (Insulin River legal/CISO conditions, 2026-10-28)
+local/
+*.env
+.env*
+*.token
+*token*.txt
+*.secret
+secrets/
+*.log
+logs/
+exports/
+export/
+*.export
+out/
+# Repo-wide additions for InsulinRiver/cairn (2026-10-31)
+local.properties
+signing.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+.gradle/
+build/
+*.apk
+*.aab
+*secret*
+*credential*
+
+# From the repo's initial GitHub commit
+# Gradle files
+.kotlin/
+
+# Local configuration file (sdk path, etc)
+
+# Log/OS Files
+
+# Android Studio generated files and folders
+captures/
+.externalNativeBuild/
+.cxx/
+output-metadata.json
+
+# IntelliJ
+*.iml
+.idea/
+misc.xml
+deploymentTargetDropDown.xml
+render.experimental.xml
+
+# Keystore files
+
+# Google Services (e.g. APIs or Firebase)
+google-services.json
+
+# Android Profiling
+*.hprof

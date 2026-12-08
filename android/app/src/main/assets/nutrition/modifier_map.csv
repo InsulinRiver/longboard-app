@@ -1,0 +1,34 @@
+chain,modifier,class,nutrition_key,status,note
+mcdonalds,NO Mustard,negligible,,needs_review,removing a topping/condiment can only lower carbs slightly; no official per-topping value snapshotted
+mcdonalds,NO Ketchup,negligible,,needs_review,removing a topping/condiment can only lower carbs slightly; no official per-topping value snapshotted
+mcdonalds,NO Diced Onions,negligible,,needs_review,removing a topping/condiment can only lower carbs slightly; no official per-topping value snapshotted
+mcdonalds,NO Slivered Onions,negligible,,needs_review,removing a topping/condiment can only lower carbs slightly; no official per-topping value snapshotted
+mcdonalds,NO Pickle,negligible,,needs_review,removing a topping/condiment can only lower carbs slightly; no official per-topping value snapshotted
+mcdonalds,ADD Plain,negligible,,needs_review,printed alongside the NO lines; read as 'make it plain'
+mcdonalds,Tangy BBQ Dipping Sauce,known,mcd.tangy_bbq,needs_review,one line per packet
+wendys,No mayo,negligible,,needs_review,EXISTING class left unchanged on purpose. 'No X' $0.00 modifiers must not be treated as an official 0 g carb change unless Wendy's publishes a per-topping value. negligible is a policy class
+wendys,No shredded lettuce,negligible,,needs_review,EXISTING class left unchanged on purpose. Map to 0 g carb change only if an official per-topping value exists. None was found 2026-11-14.
+wendys,No tomato,negligible,,needs_review,EXISTING class left unchanged on purpose. Map to 0 g carb change only if an official per-topping value exists. None was found 2026-11-14.
+wendys,No pickle,negligible,,needs_review,EXISTING class left unchanged on purpose. Map to 0 g carb change only if an official per-topping value exists. None was found 2026-11-14.
+chick_fil_a,No Pickles,negligible,,needs_review,removing a topping/condiment can only lower carbs slightly; no official per-topping value snapshotted
+chick_fil_a,Remove Pickles,negligible,,needs_review,removing a topping/condiment can only lower carbs slightly; no official per-topping value snapshotted
+chick_fil_a,Classic Syrup,unknown_could_matter,cfa.classic_syrup,needs_review,"official syrup = 16 g, but the page doesn't say if the sandwich value already includes it"
+burger_king,No Pickle,negligible,,needs_review,removing a topping/condiment can only lower carbs slightly; no official per-topping value snapshotted
+burger_king,No Ketchup,negligible,,needs_review,removing a topping/condiment can only lower carbs slightly; no official per-topping value snapshotted
+burger_king,No Mustard,negligible,,needs_review,removing a topping/condiment can only lower carbs slightly; no official per-topping value snapshotted
+burger_king,Regular BBQ Dipping Sauce,known,bk.bbq_sauce,needs_review,1 oz cup
+burger_king,Regular Honey Mustard Dipping Sauce,known,bk.honey_mustard_sauce,needs_review,1 oz cup
+burger_king,Regular Zesty Dipping Sauce,known,bk.zesty_sauce,needs_review,1 oz cup
+burger_king,Regular Hidden Valley Ranch Dip Cup,unknown_could_matter,,needs_review,"PDF lists 'Ranch Dipping Sauce', not this product name"
+sonic,Remove Diced Onions,negligible,,needs_review,removing a topping/condiment can only lower carbs slightly; no official per-topping value snapshotted
+sonic,Remove Lettuce,negligible,,needs_review,removing a topping/condiment can only lower carbs slightly; no official per-topping value snapshotted
+sonic,Remove Pickles,negligible,,needs_review,removing a topping/condiment can only lower carbs slightly; no official per-topping value snapshotted
+sonic,Remove Tomato,negligible,,needs_review,removing a topping/condiment can only lower carbs slightly; no official per-topping value snapshotted
+sonic,Remove Ketchup,negligible,,needs_review,removing a topping/condiment can only lower carbs slightly; no official per-topping value snapshotted
+sonic,Remove Mayo,negligible,,needs_review,removing a topping/condiment can only lower carbs slightly; no official per-topping value snapshotted
+sonic,Add Regular Bacon,known,sonic.bacon_addon,needs_review,
+sonic,Add Easy Ice,negligible,,needs_review,less ice
+sonic,Add Regular Lime Fruit,unknown_could_matter,,needs_review,not in the official brochure; on a diet/zero-sugar drink the engine's zero_sugar_drink_addon rule counts it as 0 g
+sonic,Add Extra Diet Cherry Flavor,unknown_could_matter,sonic.cherry_addin_rt44_upper_bound,needs_review,brochure has Cherry Add-In and Cherry Zero Sugar Add-In; which one this is isn't stated. On a diet/zero-sugar drink the engine's zero_sugar_drink_addon rule counts it as 0 g (receipt says 'Diet')
+sonic,Add Extra Lime Flavor,known,sonic.lime_addin_rt44,needs_review,
+wendys,Add bcn 3pc,unknown_could_matter,,needs_review,
